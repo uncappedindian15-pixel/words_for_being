@@ -20424,6 +20424,436 @@
         "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a pollen key at https:"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261122-001",
+      "date": "2026-11-22",
+      "created": "2026-11-22T18:59:19.131523+05:30",
+      "status": "READY_TO_PUBLISH",
+      "concept": {
+        "id": "A-03",
+        "formula": 8,
+        "emotional_core": "the myth of being ready",
+        "visual_concept": "the first clumsy brushstroke on a blank canvas",
+        "physical_action": "one rough brushstroke landing on a blank canvas",
+        "hook": "To you waiting for ready: paint anyway.",
+        "subline": "the first stroke is always ugly",
+        "cta": "Save this for later.",
+        "caption": "You have seen a thousand finished things and convinced yourself they started finished.\n\nThey did not. Every artist has a first ugly stroke somewhere in the drawer. Your first draft, your first workout, your first honest conversation — none of them will look like the highlight reel.\n\nDo them badly. Do them.\n\nShare this with someone who is overthinking a first step.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#selfgrowth",
+          "#beginnings",
+          "#showup",
+          "#courage"
+        ],
+        "image_prompt": "a small blank canvas lying flat with one single rough dark brushstroke across it, a small paintbrush resting beside it, isolated on plain white, soft light",
+        "category": "A"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "A-03",
+          "formula": 8,
+          "emotional_core": "the myth of being ready",
+          "visual_concept": "the first clumsy brushstroke on a blank canvas",
+          "physical_action": "one rough brushstroke landing on a blank canvas",
+          "hook": "To you waiting for ready: paint anyway.",
+          "subline": "the first stroke is always ugly",
+          "cta": "Save this for later.",
+          "caption": "You have seen a thousand finished things and convinced yourself they started finished.\n\nThey did not. Every artist has a first ugly stroke somewhere in the drawer. Your first draft, your first workout, your first honest conversation — none of them will look like the highlight reel.\n\nDo them badly. Do them.\n\nShare this with someone who is overthinking a first step.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#selfgrowth",
+            "#beginnings",
+            "#showup",
+            "#courage"
+          ],
+          "image_prompt": "a small blank canvas lying flat with one single rough dark brushstroke across it, a small paintbrush resting beside it, isolated on plain white, soft light",
+          "category": "A",
+          "_source": "A"
+        },
+        "score": -180,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "similar to A-02 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "A-14",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "A-15",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "A-16",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "similar to B-02 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "B-14",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "B-15",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "B-16",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "similar to C-02 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "C-14",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "C-15",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "C-16",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "similar to D-02 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "D-14",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "D-15",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "D-16",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -180,
+            "A-03"
+          ],
+          [
+            -180,
+            "A-04"
+          ],
+          [
+            -180,
+            "A-05"
+          ],
+          [
+            -180,
+            "A-06"
+          ],
+          [
+            -180,
+            "A-07"
+          ],
+          [
+            -180,
+            "A-08"
+          ],
+          [
+            -180,
+            "A-09"
+          ],
+          [
+            -180,
+            "A-10"
+          ],
+          [
+            -180,
+            "A-11"
+          ],
+          [
+            -180,
+            "A-12"
+          ],
+          [
+            -180,
+            "A-13"
+          ],
+          [
+            -180,
+            "B-03"
+          ],
+          [
+            -180,
+            "B-04"
+          ],
+          [
+            -180,
+            "B-05"
+          ],
+          [
+            -180,
+            "B-06"
+          ],
+          [
+            -180,
+            "B-07"
+          ],
+          [
+            -180,
+            "B-08"
+          ],
+          [
+            -180,
+            "B-09"
+          ],
+          [
+            -180,
+            "B-10"
+          ],
+          [
+            -180,
+            "B-11"
+          ],
+          [
+            -180,
+            "B-12"
+          ],
+          [
+            -180,
+            "B-13"
+          ],
+          [
+            -180,
+            "C-03"
+          ],
+          [
+            -180,
+            "C-04"
+          ],
+          [
+            -180,
+            "C-05"
+          ],
+          [
+            -180,
+            "C-06"
+          ],
+          [
+            -180,
+            "C-07"
+          ],
+          [
+            -180,
+            "C-08"
+          ],
+          [
+            -180,
+            "C-09"
+          ],
+          [
+            -180,
+            "C-10"
+          ],
+          [
+            -180,
+            "C-11"
+          ],
+          [
+            -180,
+            "C-12"
+          ],
+          [
+            -180,
+            "C-13"
+          ],
+          [
+            -180,
+            "D-03"
+          ],
+          [
+            -180,
+            "D-04"
+          ],
+          [
+            -180,
+            "D-05"
+          ],
+          [
+            -180,
+            "D-06"
+          ],
+          [
+            -180,
+            "D-07"
+          ],
+          [
+            -180,
+            "D-08"
+          ],
+          [
+            -180,
+            "D-09"
+          ],
+          [
+            -180,
+            "D-10"
+          ],
+          [
+            -180,
+            "D-11"
+          ],
+          [
+            -180,
+            "D-12"
+          ],
+          [
+            -180,
+            "D-13"
+          ]
+        ]
+      },
+      "image": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261122-001-base.jpg",
+        "final_path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261122-001.jpg",
+        "provider": "pollinations",
+        "retries": 0,
+        "bg_luminance_avg": 248.0,
+        "bg_corners": [
+          251.0,
+          249.0,
+          248.0,
+          251.0
+        ],
+        "subject_top_frac": 0.0,
+        "subject_bbox_top_frac": 0.591,
+        "subject_bbox_height_frac": 0.348,
+        "ocr_words": 0,
+        "watermark_zone_words": 0
+      },
+      "video": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/videos/wfB-20261122-001.mp4",
+        "duration": 5.0,
+        "width": 1080,
+        "height": 1920,
+        "vcodec": "h264",
+        "acodec": "aac",
+        "size_mb": 0.15
+      },
+      "caption": {
+        "path": "/home/runner/work/words_for_being/words_for_being/captions/wfB-20261122-001.txt",
+        "text": "You have seen a thousand finished things and convinced yourself they started finished.\n\nThey did not. Every artist has a first ugly stroke somewhere in the drawer. Your first draft, your first workout, your first honest conversation — none of them will look like the highlight reel.\n\nDo them badly. Do them.\n\nShare this with someone who is overthinking a first step.\n\n#wordsforbeing #selfgrowth #beginnings #showup #courage"
+      },
+      "quality": {
+        "content": "PASS",
+        "base_image": 248.0,
+        "ocr_words": 0,
+        "video": 5.0,
+        "checked_at": "2026-11-22T18:59:33.912862+05:30"
+      },
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-11-22T18:59:19.155570+05:30",
+          "msg": "selected A-03 (cat A / formula 8: Direct address, rejections=20)"
+        },
+        {
+          "stage": "image",
+          "ok": true,
+          "ts": "2026-11-22T18:59:31.258425+05:30",
+          "msg": "image ready (retries=0, bg=248.0, ocr_words=0)"
+        },
+        {
+          "stage": "video",
+          "ok": true,
+          "ts": "2026-11-22T18:59:33.898632+05:30",
+          "msg": "video ready: 5.0s 1080x1920 0.15MB"
+        },
+        {
+          "stage": "caption",
+          "ok": true,
+          "ts": "2026-11-22T18:59:33.912870+05:30",
+          "msg": "caption ready (423 chars)"
+        },
+        {
+          "stage": "publish",
+          "ok": true,
+          "ts": "2026-11-22T18:59:33.926482+05:30",
+          "msg": "SAFE MODE: waiting for human review before publishing"
+        }
+      ],
+      "errors": [],
+      "retries_total": 0
     }
   ],
   "meta": {
