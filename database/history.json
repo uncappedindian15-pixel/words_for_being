@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-22T18:59:33.939403+05:30",
-  "count": 73,
+  "updated": "2026-11-23T21:57:26.233315+05:30",
+  "count": 74,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -585,6 +585,14 @@
       "category": "A",
       "formula": 8,
       "hook": "To you waiting for ready: paint anyway."
+    },
+    {
+      "post_id": "wfB-20261123-001",
+      "date": "2026-11-23",
+      "status": "FAILED",
+      "category": "B",
+      "formula": 8,
+      "hook": "To the one who still holds my hand:"
     }
   ]
 }

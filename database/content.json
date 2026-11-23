@@ -20854,6 +20854,428 @@
       ],
       "errors": [],
       "retries_total": 0
+    },
+    {
+      "post_id": "wfB-20261123-001",
+      "date": "2026-11-23",
+      "created": "2026-11-23T21:51:02.950039+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "B-03",
+        "formula": 8,
+        "emotional_core": "the miracle of a loved small gesture",
+        "visual_concept": "a knitted scarf wrapped around a single teacup",
+        "physical_action": "a scarf knitted around a cup, keeping it warm",
+        "hook": "To the one who still holds my hand:",
+        "subline": "never let anyone call that boring",
+        "cta": "Tag someone who needs this.",
+        "caption": "There is a specific kind of love that never gets comfortable with itself — the hand that still holds like day one, the drive-safe text that still feels like a promise.\n\nPeople call it settling. It is not. It is a person choosing the miracle on purpose, every single morning, without a camera rolling.\n\nIf someone does that with you, guard it like the rare thing it is.\n\nTo everyone who is still new on year seven: you are the main character.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#couples",
+          "#love",
+          "#relationships",
+          "#marriage"
+        ],
+        "image_prompt": "a soft knitted scarf wrapped neatly around a single warm teacup, the cup steaming gently, on a plain surface",
+        "category": "B"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "B-03",
+          "formula": 8,
+          "emotional_core": "the miracle of a loved small gesture",
+          "visual_concept": "a knitted scarf wrapped around a single teacup",
+          "physical_action": "a scarf knitted around a cup, keeping it warm",
+          "hook": "To the one who still holds my hand:",
+          "subline": "never let anyone call that boring",
+          "cta": "Tag someone who needs this.",
+          "caption": "There is a specific kind of love that never gets comfortable with itself — the hand that still holds like day one, the drive-safe text that still feels like a promise.\n\nPeople call it settling. It is not. It is a person choosing the miracle on purpose, every single morning, without a camera rolling.\n\nIf someone does that with you, guard it like the rare thing it is.\n\nTo everyone who is still new on year seven: you are the main character.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#couples",
+            "#love",
+            "#relationships",
+            "#marriage"
+          ],
+          "image_prompt": "a soft knitted scarf wrapped neatly around a single warm teacup, the cup steaming gently, on a plain surface",
+          "category": "B",
+          "_source": "B"
+        },
+        "score": -180,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "similar to A-03 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "A-15",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "A-16",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "similar to B-02 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "B-14",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "B-15",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "B-16",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "similar to C-02 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "C-14",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "C-15",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "C-16",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "similar to D-02 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "D-14",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "D-15",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "D-16",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -190,
+            "A-04"
+          ],
+          [
+            -190,
+            "A-05"
+          ],
+          [
+            -190,
+            "A-06"
+          ],
+          [
+            -190,
+            "A-07"
+          ],
+          [
+            -190,
+            "A-08"
+          ],
+          [
+            -190,
+            "A-09"
+          ],
+          [
+            -190,
+            "A-10"
+          ],
+          [
+            -190,
+            "A-11"
+          ],
+          [
+            -190,
+            "A-12"
+          ],
+          [
+            -190,
+            "A-13"
+          ],
+          [
+            -190,
+            "A-14"
+          ],
+          [
+            -180,
+            "B-03"
+          ],
+          [
+            -180,
+            "B-04"
+          ],
+          [
+            -180,
+            "B-05"
+          ],
+          [
+            -180,
+            "B-06"
+          ],
+          [
+            -180,
+            "B-07"
+          ],
+          [
+            -180,
+            "B-08"
+          ],
+          [
+            -180,
+            "B-09"
+          ],
+          [
+            -180,
+            "B-10"
+          ],
+          [
+            -180,
+            "B-11"
+          ],
+          [
+            -180,
+            "B-12"
+          ],
+          [
+            -180,
+            "B-13"
+          ],
+          [
+            -180,
+            "C-03"
+          ],
+          [
+            -180,
+            "C-04"
+          ],
+          [
+            -180,
+            "C-05"
+          ],
+          [
+            -180,
+            "C-06"
+          ],
+          [
+            -180,
+            "C-07"
+          ],
+          [
+            -180,
+            "C-08"
+          ],
+          [
+            -180,
+            "C-09"
+          ],
+          [
+            -180,
+            "C-10"
+          ],
+          [
+            -180,
+            "C-11"
+          ],
+          [
+            -180,
+            "C-12"
+          ],
+          [
+            -180,
+            "C-13"
+          ],
+          [
+            -180,
+            "D-03"
+          ],
+          [
+            -180,
+            "D-04"
+          ],
+          [
+            -180,
+            "D-05"
+          ],
+          [
+            -180,
+            "D-06"
+          ],
+          [
+            -180,
+            "D-07"
+          ],
+          [
+            -180,
+            "D-08"
+          ],
+          [
+            -180,
+            "D-09"
+          ],
+          [
+            -180,
+            "D-10"
+          ],
+          [
+            -180,
+            "D-11"
+          ],
+          [
+            -180,
+            "D-12"
+          ],
+          [
+            -180,
+            "D-13"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-11-23T21:51:02.970417+05:30",
+          "msg": "selected B-03 (cat B / formula 8: Direct address, rejections=20)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-23T21:51:07.377466+05:30",
+          "msg": "attempt 1 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-23T21:51:27.732037+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 21"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-23T21:52:08.456943+05:30",
+          "msg": "attempt 3 failed: base image failed QC: background not off-white (avg corner luminance 154.0 < 190)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-23T21:53:09.006625+05:30",
+          "msg": "attempt 4 failed: base image failed QC: provider watermark detected in bottom-right zone"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-23T21:54:21.807165+05:30",
+          "msg": "attempt 5 failed: base image failed QC: background not off-white (avg corner luminance 150.0 < 190); subject reaches into the text zone (top edge at 35% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-23T21:55:44.951220+05:30",
+          "msg": "attempt 6 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-23T21:57:26.222611+05:30",
+          "msg": "attempt 7 failed: base image failed QC: background not off-white (avg corner luminance 161.0 < 190)"
+        }
+      ],
+      "errors": [
+        "image attempt 1: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a pollen key at https:",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 21s, or get unlimited images with a pollen key at https://enter.p",
+        "image attempt 3: base image failed QC: background not off-white (avg corner luminance 154.0 < 190)",
+        "image attempt 4: base image failed QC: provider watermark detected in bottom-right zone",
+        "image attempt 5: base image failed QC: background not off-white (avg corner luminance 150.0 < 190); subject reaches into the text zone (top edge at 35% of frame, must be <= 42%); subject too tall (64% of frame height, must be <= 58%)",
+        "image attempt 6: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a pollen key at https:",
+        "image attempt 7: base image failed QC: background not off-white (avg corner luminance 161.0 < 190)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
