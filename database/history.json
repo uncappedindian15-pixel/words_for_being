@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-24T21:38:38.837945+05:30",
-  "count": 75,
+  "updated": "2026-11-25T21:27:16.941035+05:30",
+  "count": 76,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -601,6 +601,14 @@
       "category": "C",
       "formula": 8,
       "hook": "To the one who calls me dramatic:"
+    },
+    {
+      "post_id": "wfB-20261125-001",
+      "date": "2026-11-25",
+      "status": "FAILED",
+      "category": "D",
+      "formula": 1,
+      "hook": "I am not lazy. I am on 3%."
     }
   ]
 }

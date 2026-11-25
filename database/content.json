@@ -21698,6 +21698,428 @@
         "image attempt 7: base image failed QC: subject reaches into the text zone (top edge at 14% of frame, must be <= 42%); subject too tall (70% of frame height, must be <= 58%)"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261125-001",
+      "date": "2026-11-25",
+      "created": "2026-11-25T21:20:37.165145+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "D-03",
+        "formula": 1,
+        "emotional_core": "3 percent battery mode",
+        "visual_concept": "a battery icon at 3 percent, one glowing sliver",
+        "physical_action": "one last sliver holding the charge",
+        "hook": "I am not lazy. I am on 3%.",
+        "subline": "the sliver is still working",
+        "cta": "",
+        "caption": "Let me be clear: I am not lazy. I am on energy-saving mode, and the battery is at 3 percent.\n\nThere is a difference. Lazy is a choice. 3 percent is a condition.\n\nThe screen is dim, the background apps are closed, the social-battery service has been moved to the cloud for the weekend, and the single glowing sliver at the end is doing its absolute best to hold the charge.\n\nDo not ask for a presentation right now. Do ask for chai. The chai is at 100 percent.\n\nWhat is your current percentage? Be honest.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#relatable",
+          "#energy",
+          "#everydaylife",
+          "#humor"
+        ],
+        "image_prompt": "a simple battery icon at 3 percent with one small pale sliver at the end, on a plain surface, minimal shapes",
+        "category": "D"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "D-03",
+          "formula": 1,
+          "emotional_core": "3 percent battery mode",
+          "visual_concept": "a battery icon at 3 percent, one glowing sliver",
+          "physical_action": "one last sliver holding the charge",
+          "hook": "I am not lazy. I am on 3%.",
+          "subline": "the sliver is still working",
+          "cta": "",
+          "caption": "Let me be clear: I am not lazy. I am on energy-saving mode, and the battery is at 3 percent.\n\nThere is a difference. Lazy is a choice. 3 percent is a condition.\n\nThe screen is dim, the background apps are closed, the social-battery service has been moved to the cloud for the weekend, and the single glowing sliver at the end is doing its absolute best to hold the charge.\n\nDo not ask for a presentation right now. Do ask for chai. The chai is at 100 percent.\n\nWhat is your current percentage? Be honest.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#relatable",
+            "#energy",
+            "#everydaylife",
+            "#humor"
+          ],
+          "image_prompt": "a simple battery icon at 3 percent with one small pale sliver at the end, on a plain surface, minimal shapes",
+          "category": "D",
+          "_source": "D"
+        },
+        "score": -180,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "similar to A-03 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "A-15",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "A-16",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "similar to B-03 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "B-15",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "B-16",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "similar to C-03 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "C-15",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "C-16",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "similar to D-02 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "D-14",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "D-15",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "D-16",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -190,
+            "A-04"
+          ],
+          [
+            -190,
+            "A-05"
+          ],
+          [
+            -190,
+            "A-06"
+          ],
+          [
+            -190,
+            "A-07"
+          ],
+          [
+            -190,
+            "A-08"
+          ],
+          [
+            -190,
+            "A-09"
+          ],
+          [
+            -190,
+            "A-10"
+          ],
+          [
+            -190,
+            "A-11"
+          ],
+          [
+            -190,
+            "A-12"
+          ],
+          [
+            -190,
+            "A-13"
+          ],
+          [
+            -190,
+            "A-14"
+          ],
+          [
+            -190,
+            "B-04"
+          ],
+          [
+            -190,
+            "B-05"
+          ],
+          [
+            -190,
+            "B-06"
+          ],
+          [
+            -190,
+            "B-07"
+          ],
+          [
+            -190,
+            "B-08"
+          ],
+          [
+            -190,
+            "B-09"
+          ],
+          [
+            -190,
+            "B-10"
+          ],
+          [
+            -190,
+            "B-11"
+          ],
+          [
+            -190,
+            "B-12"
+          ],
+          [
+            -190,
+            "B-13"
+          ],
+          [
+            -190,
+            "B-14"
+          ],
+          [
+            -190,
+            "C-04"
+          ],
+          [
+            -190,
+            "C-05"
+          ],
+          [
+            -190,
+            "C-06"
+          ],
+          [
+            -190,
+            "C-07"
+          ],
+          [
+            -190,
+            "C-08"
+          ],
+          [
+            -190,
+            "C-09"
+          ],
+          [
+            -190,
+            "C-10"
+          ],
+          [
+            -190,
+            "C-11"
+          ],
+          [
+            -190,
+            "C-12"
+          ],
+          [
+            -190,
+            "C-13"
+          ],
+          [
+            -190,
+            "C-14"
+          ],
+          [
+            -180,
+            "D-03"
+          ],
+          [
+            -180,
+            "D-04"
+          ],
+          [
+            -180,
+            "D-05"
+          ],
+          [
+            -180,
+            "D-06"
+          ],
+          [
+            -180,
+            "D-07"
+          ],
+          [
+            -180,
+            "D-08"
+          ],
+          [
+            -180,
+            "D-09"
+          ],
+          [
+            -180,
+            "D-10"
+          ],
+          [
+            -180,
+            "D-11"
+          ],
+          [
+            -180,
+            "D-12"
+          ],
+          [
+            -180,
+            "D-13"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-11-25T21:20:37.191175+05:30",
+          "msg": "selected D-03 (cat D / formula 1: Blunt ultimatum, rejections=20)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-25T21:20:48.584904+05:30",
+          "msg": "attempt 1 failed: base image failed QC: subject reaches into the text zone (top edge at 24% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-25T21:21:08.842671+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 14"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-25T21:21:46.147316+05:30",
+          "msg": "attempt 3 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-25T21:22:47.048562+05:30",
+          "msg": "attempt 4 failed: base image failed QC: provider watermark detected in bottom-right zone"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-25T21:24:00.831972+05:30",
+          "msg": "attempt 5 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.348 > 0.07); subject reaches into the text zone (top edge at 6% of frame, must be <"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-25T21:25:32.074180+05:30",
+          "msg": "attempt 6 failed: base image failed QC: subject reaches into the text zone (top edge at 17% of frame, must be <= 42%); subject too tall (63% of frame height, must be <= 58%); pro"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-25T21:27:16.926627+05:30",
+          "msg": "attempt 7 failed: base image failed QC: subject reaches into the text zone (top edge at 9% of frame, must be <= 42%); subject too tall (81% of frame height, must be <= 58%); prov"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: subject reaches into the text zone (top edge at 24% of frame, must be <= 42%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 14s, or get unlimited images with a pollen key at https://enter.p",
+        "image attempt 3: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a pollen key at https:",
+        "image attempt 4: base image failed QC: provider watermark detected in bottom-right zone",
+        "image attempt 5: base image failed QC: subject too high in frame (top-zone subject fraction 0.348 > 0.07); subject reaches into the text zone (top edge at 6% of frame, must be <= 42%); subject too tall (87% of frame height, must be <= 58%)",
+        "image attempt 6: base image failed QC: subject reaches into the text zone (top edge at 17% of frame, must be <= 42%); subject too tall (63% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 7: base image failed QC: subject reaches into the text zone (top edge at 9% of frame, must be <= 42%); subject too tall (81% of frame height, must be <= 58%); provider watermark detected in bottom-right zone"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
