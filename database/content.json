@@ -22120,6 +22120,451 @@
         "image attempt 7: base image failed QC: subject reaches into the text zone (top edge at 9% of frame, must be <= 42%); subject too tall (81% of frame height, must be <= 58%); provider watermark detected in bottom-right zone"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261126-001",
+      "date": "2026-11-26",
+      "created": "2026-11-26T20:59:38.645312+05:30",
+      "status": "READY_TO_PUBLISH",
+      "concept": {
+        "id": "A-04",
+        "formula": 3,
+        "emotional_core": "apologising for existence, then stopping",
+        "visual_concept": "a coat laid flat on the floor, taking up space",
+        "physical_action": "a coat laid out full-size on the floor",
+        "hook": "i stopped apologising for taking up space.",
+        "subline": "this coat is taking it. no apology.",
+        "cta": "",
+        "caption": "Funny how we rehearse sorry more than we rehearse our own sentences.\n\nI have been shrinking my volume, my wants, my footprint, and calling it kindness. Turns out it was fear with good manners.\n\nToday the coat goes on the floor, full size, right in the middle. You do not owe anyone a smaller version of yourself.\n\nFollow @words.for.being — daily words for the person you are becoming.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#selfworth",
+          "#boundaries",
+          "#healingjourney",
+          "#selfcare"
+        ],
+        "image_prompt": "a light beige folded winter coat laid flat on a plain white floor in the centre of the frame, taking up space, nothing else around it",
+        "category": "A"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "A-04",
+          "formula": 3,
+          "emotional_core": "apologising for existence, then stopping",
+          "visual_concept": "a coat laid flat on the floor, taking up space",
+          "physical_action": "a coat laid out full-size on the floor",
+          "hook": "i stopped apologising for taking up space.",
+          "subline": "this coat is taking it. no apology.",
+          "cta": "",
+          "caption": "Funny how we rehearse sorry more than we rehearse our own sentences.\n\nI have been shrinking my volume, my wants, my footprint, and calling it kindness. Turns out it was fear with good manners.\n\nToday the coat goes on the floor, full size, right in the middle. You do not owe anyone a smaller version of yourself.\n\nFollow @words.for.being — daily words for the person you are becoming.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#selfworth",
+            "#boundaries",
+            "#healingjourney",
+            "#selfcare"
+          ],
+          "image_prompt": "a light beige folded winter coat laid flat on a plain white floor in the centre of the frame, taking up space, nothing else around it",
+          "category": "A",
+          "_source": "A"
+        },
+        "score": -190,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "similar to A-03 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "A-15",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "A-16",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "similar to B-03 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "B-15",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "B-16",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "similar to C-03 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "C-15",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "C-16",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "similar to D-03 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "D-15",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "D-16",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -190,
+            "A-04"
+          ],
+          [
+            -190,
+            "A-05"
+          ],
+          [
+            -190,
+            "A-06"
+          ],
+          [
+            -190,
+            "A-07"
+          ],
+          [
+            -190,
+            "A-08"
+          ],
+          [
+            -190,
+            "A-09"
+          ],
+          [
+            -190,
+            "A-10"
+          ],
+          [
+            -190,
+            "A-11"
+          ],
+          [
+            -190,
+            "A-12"
+          ],
+          [
+            -190,
+            "A-13"
+          ],
+          [
+            -190,
+            "A-14"
+          ],
+          [
+            -190,
+            "B-04"
+          ],
+          [
+            -190,
+            "B-05"
+          ],
+          [
+            -190,
+            "B-06"
+          ],
+          [
+            -190,
+            "B-07"
+          ],
+          [
+            -190,
+            "B-08"
+          ],
+          [
+            -190,
+            "B-09"
+          ],
+          [
+            -190,
+            "B-10"
+          ],
+          [
+            -190,
+            "B-11"
+          ],
+          [
+            -190,
+            "B-12"
+          ],
+          [
+            -190,
+            "B-13"
+          ],
+          [
+            -190,
+            "B-14"
+          ],
+          [
+            -190,
+            "C-04"
+          ],
+          [
+            -190,
+            "C-05"
+          ],
+          [
+            -190,
+            "C-06"
+          ],
+          [
+            -190,
+            "C-07"
+          ],
+          [
+            -190,
+            "C-08"
+          ],
+          [
+            -190,
+            "C-09"
+          ],
+          [
+            -190,
+            "C-10"
+          ],
+          [
+            -190,
+            "C-11"
+          ],
+          [
+            -190,
+            "C-12"
+          ],
+          [
+            -190,
+            "C-13"
+          ],
+          [
+            -190,
+            "C-14"
+          ],
+          [
+            -190,
+            "D-04"
+          ],
+          [
+            -190,
+            "D-05"
+          ],
+          [
+            -190,
+            "D-06"
+          ],
+          [
+            -190,
+            "D-07"
+          ],
+          [
+            -190,
+            "D-08"
+          ],
+          [
+            -190,
+            "D-09"
+          ],
+          [
+            -190,
+            "D-10"
+          ],
+          [
+            -190,
+            "D-11"
+          ],
+          [
+            -190,
+            "D-12"
+          ],
+          [
+            -190,
+            "D-13"
+          ],
+          [
+            -190,
+            "D-14"
+          ]
+        ]
+      },
+      "image": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261126-001-base.jpg",
+        "final_path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261126-001.jpg",
+        "provider": "pollinations",
+        "retries": 2,
+        "bg_luminance_avg": 240.0,
+        "bg_corners": [
+          249.0,
+          249.0,
+          240.0,
+          255.0
+        ],
+        "subject_top_frac": 0.0,
+        "subject_bbox_top_frac": 0.735,
+        "subject_bbox_height_frac": 0.229,
+        "ocr_words": 0,
+        "watermark_zone_words": 0
+      },
+      "video": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/videos/wfB-20261126-001.mp4",
+        "duration": 5.0,
+        "width": 1080,
+        "height": 1920,
+        "vcodec": "h264",
+        "acodec": "aac",
+        "size_mb": 0.12
+      },
+      "caption": {
+        "path": "/home/runner/work/words_for_being/words_for_being/captions/wfB-20261126-001.txt",
+        "text": "Funny how we rehearse sorry more than we rehearse our own sentences.\n\nI have been shrinking my volume, my wants, my footprint, and calling it kindness. Turns out it was fear with good manners.\n\nToday the coat goes on the floor, full size, right in the middle. You do not owe anyone a smaller version of yourself.\n\nFollow @words.for.being — daily words for the person you are becoming.\n\n#wordsforbeing #selfworth #boundaries #healingjourney #selfcare"
+      },
+      "quality": {
+        "content": "PASS",
+        "base_image": 240.0,
+        "ocr_words": 0,
+        "video": 5.0,
+        "checked_at": "2026-11-26T21:01:01.103575+05:30"
+      },
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-11-26T20:59:38.669681+05:30",
+          "msg": "selected A-04 (cat A / formula 3: Casual raw confession, rejections=20)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-26T20:59:51.731457+05:30",
+          "msg": "attempt 1 failed: base image failed QC: subject reaches into the text zone (top edge at 30% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-26T21:00:11.996340+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 13"
+        },
+        {
+          "stage": "image",
+          "ok": true,
+          "ts": "2026-11-26T21:00:59.056516+05:30",
+          "msg": "image ready (retries=2, bg=240.0, ocr_words=0)"
+        },
+        {
+          "stage": "video",
+          "ok": true,
+          "ts": "2026-11-26T21:01:01.084277+05:30",
+          "msg": "video ready: 5.0s 1080x1920 0.12MB"
+        },
+        {
+          "stage": "caption",
+          "ok": true,
+          "ts": "2026-11-26T21:01:01.103587+05:30",
+          "msg": "caption ready (449 chars)"
+        },
+        {
+          "stage": "publish",
+          "ok": true,
+          "ts": "2026-11-26T21:01:01.121850+05:30",
+          "msg": "SAFE MODE: waiting for human review before publishing"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: subject reaches into the text zone (top edge at 30% of frame, must be <= 42%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 13s, or get unlimited images with a Pollinations API key at https"
+      ],
+      "retries_total": 2
     }
   ],
   "meta": {
