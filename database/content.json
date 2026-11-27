@@ -22565,6 +22565,428 @@
         "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 13s, or get unlimited images with a Pollinations API key at https"
       ],
       "retries_total": 2
+    },
+    {
+      "post_id": "wfB-20261127-001",
+      "date": "2026-11-27",
+      "created": "2026-11-27T20:52:51.899467+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "B-04",
+        "formula": 3,
+        "emotional_core": "loving across tenses",
+        "visual_concept": "a calendar page with three dates circled in three colours",
+        "physical_action": "three dates circled on one calendar page",
+        "hook": "i love him past, present, and future.",
+        "subline": "every tense counts, even the rehearsed one",
+        "cta": "",
+        "caption": "I catch myself loving him in all three tenses at once.\n\nPast: the way he laughed at my bad joke in 2019. Present: the way he steals the blanket and apologises with breakfast. Future: the kitchen we will never finish renovating, the trips we will finally take.\n\nMost people only love in the present tense. You cannot. That is the problem, and it is the gift.\n\nWhich tense are you stuck in today?",
+        "hashtags": [
+          "#wordsforbeing",
+          "#couples",
+          "#lovestory",
+          "#longdistance",
+          "#relationshipgoals"
+        ],
+        "image_prompt": "a single calendar page lying flat with three dates circled in three different coloured pens, a small heart drawn in the corner",
+        "category": "B"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "B-04",
+          "formula": 3,
+          "emotional_core": "loving across tenses",
+          "visual_concept": "a calendar page with three dates circled in three colours",
+          "physical_action": "three dates circled on one calendar page",
+          "hook": "i love him past, present, and future.",
+          "subline": "every tense counts, even the rehearsed one",
+          "cta": "",
+          "caption": "I catch myself loving him in all three tenses at once.\n\nPast: the way he laughed at my bad joke in 2019. Present: the way he steals the blanket and apologises with breakfast. Future: the kitchen we will never finish renovating, the trips we will finally take.\n\nMost people only love in the present tense. You cannot. That is the problem, and it is the gift.\n\nWhich tense are you stuck in today?",
+          "hashtags": [
+            "#wordsforbeing",
+            "#couples",
+            "#lovestory",
+            "#longdistance",
+            "#relationshipgoals"
+          ],
+          "image_prompt": "a single calendar page lying flat with three dates circled in three different coloured pens, a small heart drawn in the corner",
+          "category": "B",
+          "_source": "B"
+        },
+        "score": -190,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "similar to A-04 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "A-16",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "similar to B-03 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "B-15",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "B-16",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "similar to C-03 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "C-15",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "C-16",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "similar to D-03 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "D-15",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "D-16",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -200,
+            "A-05"
+          ],
+          [
+            -200,
+            "A-06"
+          ],
+          [
+            -200,
+            "A-07"
+          ],
+          [
+            -200,
+            "A-08"
+          ],
+          [
+            -200,
+            "A-09"
+          ],
+          [
+            -200,
+            "A-10"
+          ],
+          [
+            -200,
+            "A-11"
+          ],
+          [
+            -200,
+            "A-12"
+          ],
+          [
+            -200,
+            "A-13"
+          ],
+          [
+            -200,
+            "A-14"
+          ],
+          [
+            -200,
+            "A-15"
+          ],
+          [
+            -190,
+            "B-04"
+          ],
+          [
+            -190,
+            "B-05"
+          ],
+          [
+            -190,
+            "B-06"
+          ],
+          [
+            -190,
+            "B-07"
+          ],
+          [
+            -190,
+            "B-08"
+          ],
+          [
+            -190,
+            "B-09"
+          ],
+          [
+            -190,
+            "B-10"
+          ],
+          [
+            -190,
+            "B-11"
+          ],
+          [
+            -190,
+            "B-12"
+          ],
+          [
+            -190,
+            "B-13"
+          ],
+          [
+            -190,
+            "B-14"
+          ],
+          [
+            -190,
+            "C-04"
+          ],
+          [
+            -190,
+            "C-05"
+          ],
+          [
+            -190,
+            "C-06"
+          ],
+          [
+            -190,
+            "C-07"
+          ],
+          [
+            -190,
+            "C-08"
+          ],
+          [
+            -190,
+            "C-09"
+          ],
+          [
+            -190,
+            "C-10"
+          ],
+          [
+            -190,
+            "C-11"
+          ],
+          [
+            -190,
+            "C-12"
+          ],
+          [
+            -190,
+            "C-13"
+          ],
+          [
+            -190,
+            "C-14"
+          ],
+          [
+            -190,
+            "D-04"
+          ],
+          [
+            -190,
+            "D-05"
+          ],
+          [
+            -190,
+            "D-06"
+          ],
+          [
+            -190,
+            "D-07"
+          ],
+          [
+            -190,
+            "D-08"
+          ],
+          [
+            -190,
+            "D-09"
+          ],
+          [
+            -190,
+            "D-10"
+          ],
+          [
+            -190,
+            "D-11"
+          ],
+          [
+            -190,
+            "D-12"
+          ],
+          [
+            -190,
+            "D-13"
+          ],
+          [
+            -190,
+            "D-14"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-11-27T20:52:51.924279+05:30",
+          "msg": "selected B-04 (cat B / formula 3: Casual raw confession, rejections=20)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-27T20:53:04.558652+05:30",
+          "msg": "attempt 1 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.119 > 0.07); subject reaches into the text zone (top edge at 14% of frame, must be "
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-27T20:53:24.771063+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 13"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-27T20:54:02.365049+05:30",
+          "msg": "attempt 3 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-27T20:54:56.933238+05:30",
+          "msg": "attempt 4 failed: base image failed QC: background not off-white (avg corner luminance 145.0 < 190); subject reaches into the text zone (top edge at 18% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-27T20:56:04.348963+05:30",
+          "msg": "attempt 5 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-27T20:57:26.784182+05:30",
+          "msg": "attempt 6 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-27T20:59:04.309688+05:30",
+          "msg": "attempt 7 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: subject too high in frame (top-zone subject fraction 0.119 > 0.07); subject reaches into the text zone (top edge at 14% of frame, must be <= 42%); subject too tall (82% of frame height, must be <= 58%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 13s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 4: base image failed QC: background not off-white (avg corner luminance 145.0 < 190); subject reaches into the text zone (top edge at 18% of frame, must be <= 42%); subject too tall (81% of frame height, must be <= 58%)",
+        "image attempt 5: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 6: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {

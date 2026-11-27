@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-26T21:01:01.138700+05:30",
-  "count": 77,
+  "updated": "2026-11-27T20:59:04.328813+05:30",
+  "count": 78,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -617,6 +617,14 @@
       "category": "A",
       "formula": 3,
       "hook": "i stopped apologising for taking up space."
+    },
+    {
+      "post_id": "wfB-20261127-001",
+      "date": "2026-11-27",
+      "status": "FAILED",
+      "category": "B",
+      "formula": 3,
+      "hook": "i love him past, present, and future."
     }
   ]
 }
