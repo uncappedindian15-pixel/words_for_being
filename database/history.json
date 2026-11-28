@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-27T20:59:04.328813+05:30",
-  "count": 78,
+  "updated": "2026-11-28T19:59:27.385042+05:30",
+  "count": 79,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -625,6 +625,14 @@
       "category": "B",
       "formula": 3,
       "hook": "i love him past, present, and future."
+    },
+    {
+      "post_id": "wfB-20261128-001",
+      "date": "2026-11-28",
+      "status": "FAILED",
+      "category": "C",
+      "formula": 3,
+      "hook": "i counted 14 apologies and zero changes."
     }
   ]
 }
