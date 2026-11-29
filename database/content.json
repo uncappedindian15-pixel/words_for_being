@@ -23409,6 +23409,428 @@
         "image attempt 7: base image failed QC: subject reaches into the text zone (top edge at 20% of frame, must be <= 42%); subject too tall (75% of frame height, must be <= 58%); provider watermark detected in bottom-right zone"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261129-001",
+      "date": "2026-11-29",
+      "created": "2026-11-29T19:55:48.424904+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "D-04",
+        "formula": 6,
+        "emotional_core": "the ignored pot makes the best tea",
+        "visual_concept": "a kettle and cups, the forgotten one with the best steam",
+        "physical_action": "steam rising thickest from the forgotten cup",
+        "hook": "Life tip: ignored tea steeps the best.",
+        "subline": "steep in silence",
+        "cta": "Save this for later.",
+        "caption": "Here is a life tip that is also a warning: the best cup of tea is the one you forgot about.\n\nThe forgotten pot, left on the back of the stove, steeps while you are busy — and when you remember it, it is the deepest, the most complex, the one you actually taste.\n\nPeople work the same way. The relationship you check on every hour never develops a flavour. The one you let steep in silence comes back rich.\n\nSo: stop checking the pot. It is fine. It is becoming something.\n\nWhat is a forgotten pot in your life right now?",
+        "hashtags": [
+          "#wordsforbeing",
+          "#patience",
+          "#tea",
+          "#lifelessons",
+          "#relatable"
+        ],
+        "image_prompt": "a small kettle beside three cups, one cup in the back with the richest steam rising, the other two calm and quiet",
+        "category": "D"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "D-04",
+          "formula": 6,
+          "emotional_core": "the ignored pot makes the best tea",
+          "visual_concept": "a kettle and cups, the forgotten one with the best steam",
+          "physical_action": "steam rising thickest from the forgotten cup",
+          "hook": "Life tip: ignored tea steeps the best.",
+          "subline": "steep in silence",
+          "cta": "Save this for later.",
+          "caption": "Here is a life tip that is also a warning: the best cup of tea is the one you forgot about.\n\nThe forgotten pot, left on the back of the stove, steeps while you are busy — and when you remember it, it is the deepest, the most complex, the one you actually taste.\n\nPeople work the same way. The relationship you check on every hour never develops a flavour. The one you let steep in silence comes back rich.\n\nSo: stop checking the pot. It is fine. It is becoming something.\n\nWhat is a forgotten pot in your life right now?",
+          "hashtags": [
+            "#wordsforbeing",
+            "#patience",
+            "#tea",
+            "#lifelessons",
+            "#relatable"
+          ],
+          "image_prompt": "a small kettle beside three cups, one cup in the back with the richest steam rising, the other two calm and quiet",
+          "category": "D",
+          "_source": "D"
+        },
+        "score": -190,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "similar to A-04 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "A-16",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "similar to B-04 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "B-16",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "similar to C-04 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "C-16",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "similar to D-03 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "D-15",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "D-16",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -200,
+            "A-05"
+          ],
+          [
+            -200,
+            "A-06"
+          ],
+          [
+            -200,
+            "A-07"
+          ],
+          [
+            -200,
+            "A-08"
+          ],
+          [
+            -200,
+            "A-09"
+          ],
+          [
+            -200,
+            "A-10"
+          ],
+          [
+            -200,
+            "A-11"
+          ],
+          [
+            -200,
+            "A-12"
+          ],
+          [
+            -200,
+            "A-13"
+          ],
+          [
+            -200,
+            "A-14"
+          ],
+          [
+            -200,
+            "A-15"
+          ],
+          [
+            -200,
+            "B-05"
+          ],
+          [
+            -200,
+            "B-06"
+          ],
+          [
+            -200,
+            "B-07"
+          ],
+          [
+            -200,
+            "B-08"
+          ],
+          [
+            -200,
+            "B-09"
+          ],
+          [
+            -200,
+            "B-10"
+          ],
+          [
+            -200,
+            "B-11"
+          ],
+          [
+            -200,
+            "B-12"
+          ],
+          [
+            -200,
+            "B-13"
+          ],
+          [
+            -200,
+            "B-14"
+          ],
+          [
+            -200,
+            "B-15"
+          ],
+          [
+            -200,
+            "C-05"
+          ],
+          [
+            -200,
+            "C-06"
+          ],
+          [
+            -200,
+            "C-07"
+          ],
+          [
+            -200,
+            "C-08"
+          ],
+          [
+            -200,
+            "C-09"
+          ],
+          [
+            -200,
+            "C-10"
+          ],
+          [
+            -200,
+            "C-11"
+          ],
+          [
+            -200,
+            "C-12"
+          ],
+          [
+            -200,
+            "C-13"
+          ],
+          [
+            -200,
+            "C-14"
+          ],
+          [
+            -200,
+            "C-15"
+          ],
+          [
+            -190,
+            "D-04"
+          ],
+          [
+            -190,
+            "D-05"
+          ],
+          [
+            -190,
+            "D-06"
+          ],
+          [
+            -190,
+            "D-07"
+          ],
+          [
+            -190,
+            "D-08"
+          ],
+          [
+            -190,
+            "D-09"
+          ],
+          [
+            -190,
+            "D-10"
+          ],
+          [
+            -190,
+            "D-11"
+          ],
+          [
+            -190,
+            "D-12"
+          ],
+          [
+            -190,
+            "D-13"
+          ],
+          [
+            -190,
+            "D-14"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-11-29T19:55:48.451534+05:30",
+          "msg": "selected D-04 (cat D / formula 6: Life tip / Rule, rejections=20)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-29T19:55:53.354831+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 156.0 < 190)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-29T19:56:13.523848+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 21"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-29T19:56:49.995799+05:30",
+          "msg": "attempt 3 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-29T19:57:41.809854+05:30",
+          "msg": "attempt 4 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-29T19:58:52.045705+05:30",
+          "msg": "attempt 5 failed: base image failed QC: background not off-white (avg corner luminance 177.0 < 190); subject reaches into the text zone (top edge at 20% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-29T20:00:13.627358+05:30",
+          "msg": "attempt 6 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-29T20:01:50.875483+05:30",
+          "msg": "attempt 7 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 156.0 < 190)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 21s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 4: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 5: base image failed QC: background not off-white (avg corner luminance 177.0 < 190); subject reaches into the text zone (top edge at 20% of frame, must be <= 42%); subject too tall (79% of frame height, must be <= 58%)",
+        "image attempt 6: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
