@@ -23831,6 +23831,428 @@
         "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261130-001",
+      "date": "2026-11-30",
+      "created": "2026-11-30T22:42:29.566069+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "A-05",
+        "formula": 6,
+        "emotional_core": "rest as maintenance, not reward",
+        "visual_concept": "a phone face down, a book face up, a kettle pouring",
+        "physical_action": "a kettle pouring while the phone lies face down",
+        "hook": "Rule: rest is maintenance, not a reward.",
+        "subline": "you do not earn a break",
+        "cta": "",
+        "caption": "We treat rest like a prize at the end of a race that never finishes. So the race never finishes.\n\nRest is not the medal for surviving. It is the oil that keeps the machine from seizing.\n\nA phone face down. A book face up. A kettle on. That is not laziness, that is engineering.\n\nSave this rule for your next I deserve this moment. You do, always.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#rest",
+          "#selfcare",
+          "#burnoutrecovery",
+          "#lifelessons"
+        ],
+        "image_prompt": "a smartphone lying face down on a small table, an open book face up beside it, a kettle pouring into a cup, steam rising in a soft curve",
+        "category": "A"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "A-05",
+          "formula": 6,
+          "emotional_core": "rest as maintenance, not reward",
+          "visual_concept": "a phone face down, a book face up, a kettle pouring",
+          "physical_action": "a kettle pouring while the phone lies face down",
+          "hook": "Rule: rest is maintenance, not a reward.",
+          "subline": "you do not earn a break",
+          "cta": "",
+          "caption": "We treat rest like a prize at the end of a race that never finishes. So the race never finishes.\n\nRest is not the medal for surviving. It is the oil that keeps the machine from seizing.\n\nA phone face down. A book face up. A kettle on. That is not laziness, that is engineering.\n\nSave this rule for your next I deserve this moment. You do, always.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#rest",
+            "#selfcare",
+            "#burnoutrecovery",
+            "#lifelessons"
+          ],
+          "image_prompt": "a smartphone lying face down on a small table, an open book face up beside it, a kettle pouring into a cup, steam rising in a soft curve",
+          "category": "A",
+          "_source": "A"
+        },
+        "score": -200,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "similar to A-04 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "A-16",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "similar to B-04 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "B-16",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "similar to C-04 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "C-16",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "similar to D-04 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "D-16",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -200,
+            "A-05"
+          ],
+          [
+            -200,
+            "A-06"
+          ],
+          [
+            -200,
+            "A-07"
+          ],
+          [
+            -200,
+            "A-08"
+          ],
+          [
+            -200,
+            "A-09"
+          ],
+          [
+            -200,
+            "A-10"
+          ],
+          [
+            -200,
+            "A-11"
+          ],
+          [
+            -200,
+            "A-12"
+          ],
+          [
+            -200,
+            "A-13"
+          ],
+          [
+            -200,
+            "A-14"
+          ],
+          [
+            -200,
+            "A-15"
+          ],
+          [
+            -200,
+            "B-05"
+          ],
+          [
+            -200,
+            "B-06"
+          ],
+          [
+            -200,
+            "B-07"
+          ],
+          [
+            -200,
+            "B-08"
+          ],
+          [
+            -200,
+            "B-09"
+          ],
+          [
+            -200,
+            "B-10"
+          ],
+          [
+            -200,
+            "B-11"
+          ],
+          [
+            -200,
+            "B-12"
+          ],
+          [
+            -200,
+            "B-13"
+          ],
+          [
+            -200,
+            "B-14"
+          ],
+          [
+            -200,
+            "B-15"
+          ],
+          [
+            -200,
+            "C-05"
+          ],
+          [
+            -200,
+            "C-06"
+          ],
+          [
+            -200,
+            "C-07"
+          ],
+          [
+            -200,
+            "C-08"
+          ],
+          [
+            -200,
+            "C-09"
+          ],
+          [
+            -200,
+            "C-10"
+          ],
+          [
+            -200,
+            "C-11"
+          ],
+          [
+            -200,
+            "C-12"
+          ],
+          [
+            -200,
+            "C-13"
+          ],
+          [
+            -200,
+            "C-14"
+          ],
+          [
+            -200,
+            "C-15"
+          ],
+          [
+            -200,
+            "D-05"
+          ],
+          [
+            -200,
+            "D-06"
+          ],
+          [
+            -200,
+            "D-07"
+          ],
+          [
+            -200,
+            "D-08"
+          ],
+          [
+            -200,
+            "D-09"
+          ],
+          [
+            -200,
+            "D-10"
+          ],
+          [
+            -200,
+            "D-11"
+          ],
+          [
+            -200,
+            "D-12"
+          ],
+          [
+            -200,
+            "D-13"
+          ],
+          [
+            -200,
+            "D-14"
+          ],
+          [
+            -200,
+            "D-15"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-11-30T22:42:29.588808+05:30",
+          "msg": "selected A-05 (cat A / formula 6: Life tip / Rule, rejections=20)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-30T22:42:36.626378+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 103.0 < 190); provider watermark detected in bottom-right zone"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-30T22:42:56.884259+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-30T22:43:38.454673+05:30",
+          "msg": "attempt 3 failed: base image failed QC: background not off-white (avg corner luminance 177.0 < 190)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-30T22:44:34.633585+05:30",
+          "msg": "attempt 4 failed: base image failed QC: background not off-white (avg corner luminance 124.0 < 190)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-30T22:45:47.133439+05:30",
+          "msg": "attempt 5 failed: base image failed QC: background not off-white (avg corner luminance 127.0 < 190); subject reaches into the text zone (top edge at 31% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-30T22:47:09.432667+05:30",
+          "msg": "attempt 6 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-11-30T22:48:47.351544+05:30",
+          "msg": "attempt 7 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 103.0 < 190); provider watermark detected in bottom-right zone",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: base image failed QC: background not off-white (avg corner luminance 177.0 < 190)",
+        "image attempt 4: base image failed QC: background not off-white (avg corner luminance 124.0 < 190)",
+        "image attempt 5: base image failed QC: background not off-white (avg corner luminance 127.0 < 190); subject reaches into the text zone (top edge at 31% of frame, must be <= 42%); subject too tall (68% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 6: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
