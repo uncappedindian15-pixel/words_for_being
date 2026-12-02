@@ -24253,6 +24253,426 @@
         "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261202-001",
+      "date": "2026-12-02",
+      "created": "2026-12-02T05:33:07.780157+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "B-05",
+        "formula": 6,
+        "emotional_core": "words lose flavour in silence",
+        "visual_concept": "a jar of preserves with a fresh blank label, a pen beside it",
+        "physical_action": "a fresh label waiting on the jar",
+        "hook": "Rule: say it before it seasons.",
+        "subline": "i love you goes stale in silence",
+        "cta": "",
+        "caption": "Here is a rule I should have learned earlier: I love you is not a feeling, it is a habit.\n\nThe day you stop saying it, it does not die — it seasons. It turns thick, quiet, slightly bitter, like something forgotten in the back of a shelf.\n\nSay it in the small moments, when it is easy, when there is no reason. The jar looks the same either way. The flavour is everything.\n\nSay it today. Out loud. Not in a text.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#lovelanguage",
+          "#relationships",
+          "#wordsmatter",
+          "#couples"
+        ],
+        "image_prompt": "a small glass jar of preserves with a fresh blank paper label tied with string, a pen resting beside it, warm soft light",
+        "category": "B"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "B-05",
+          "formula": 6,
+          "emotional_core": "words lose flavour in silence",
+          "visual_concept": "a jar of preserves with a fresh blank label, a pen beside it",
+          "physical_action": "a fresh label waiting on the jar",
+          "hook": "Rule: say it before it seasons.",
+          "subline": "i love you goes stale in silence",
+          "cta": "",
+          "caption": "Here is a rule I should have learned earlier: I love you is not a feeling, it is a habit.\n\nThe day you stop saying it, it does not die — it seasons. It turns thick, quiet, slightly bitter, like something forgotten in the back of a shelf.\n\nSay it in the small moments, when it is easy, when there is no reason. The jar looks the same either way. The flavour is everything.\n\nSay it today. Out loud. Not in a text.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#lovelanguage",
+            "#relationships",
+            "#wordsmatter",
+            "#couples"
+          ],
+          "image_prompt": "a small glass jar of preserves with a fresh blank paper label tied with string, a pen resting beside it, warm soft light",
+          "category": "B",
+          "_source": "B"
+        },
+        "score": -200,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "similar to A-05 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "similar to B-04 (sim=1.00)",
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "similar to C-04 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "C-16",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "similar to D-04 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "D-16",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -210,
+            "A-06"
+          ],
+          [
+            -210,
+            "A-07"
+          ],
+          [
+            -210,
+            "A-08"
+          ],
+          [
+            -210,
+            "A-09"
+          ],
+          [
+            -210,
+            "A-10"
+          ],
+          [
+            -210,
+            "A-11"
+          ],
+          [
+            -210,
+            "A-12"
+          ],
+          [
+            -210,
+            "A-13"
+          ],
+          [
+            -210,
+            "A-14"
+          ],
+          [
+            -210,
+            "A-15"
+          ],
+          [
+            -210,
+            "A-16"
+          ],
+          [
+            -200,
+            "B-05"
+          ],
+          [
+            -200,
+            "B-06"
+          ],
+          [
+            -200,
+            "B-07"
+          ],
+          [
+            -200,
+            "B-08"
+          ],
+          [
+            -200,
+            "B-09"
+          ],
+          [
+            -200,
+            "B-10"
+          ],
+          [
+            -200,
+            "B-11"
+          ],
+          [
+            -200,
+            "B-12"
+          ],
+          [
+            -200,
+            "B-13"
+          ],
+          [
+            -200,
+            "B-14"
+          ],
+          [
+            -200,
+            "B-15"
+          ],
+          [
+            -200,
+            "B-16"
+          ],
+          [
+            -200,
+            "C-05"
+          ],
+          [
+            -200,
+            "C-06"
+          ],
+          [
+            -200,
+            "C-07"
+          ],
+          [
+            -200,
+            "C-08"
+          ],
+          [
+            -200,
+            "C-09"
+          ],
+          [
+            -200,
+            "C-10"
+          ],
+          [
+            -200,
+            "C-11"
+          ],
+          [
+            -200,
+            "C-12"
+          ],
+          [
+            -200,
+            "C-13"
+          ],
+          [
+            -200,
+            "C-14"
+          ],
+          [
+            -200,
+            "C-15"
+          ],
+          [
+            -200,
+            "D-05"
+          ],
+          [
+            -200,
+            "D-06"
+          ],
+          [
+            -200,
+            "D-07"
+          ],
+          [
+            -200,
+            "D-08"
+          ],
+          [
+            -200,
+            "D-09"
+          ],
+          [
+            -200,
+            "D-10"
+          ],
+          [
+            -200,
+            "D-11"
+          ],
+          [
+            -200,
+            "D-12"
+          ],
+          [
+            -200,
+            "D-13"
+          ],
+          [
+            -200,
+            "D-14"
+          ],
+          [
+            -200,
+            "D-15"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-02T05:33:07.807567+05:30",
+          "msg": "selected B-05 (cat B / formula 6: Life tip / Rule, rejections=19)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-02T05:33:15.043301+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 166.0 < 190); subject reaches into the text zone (top edge at 20% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-02T05:33:35.327941+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-02T05:34:21.338440+05:30",
+          "msg": "attempt 3 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.094 > 0.07); subject reaches into the text zone (top edge at 17% of frame, must be "
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-02T05:35:21.621722+05:30",
+          "msg": "attempt 4 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.203 > 0.07); subject reaches into the text zone (top edge at 13% of frame, must be "
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-02T05:36:29.975586+05:30",
+          "msg": "attempt 5 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-02T05:38:01.957802+05:30",
+          "msg": "attempt 6 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.231 > 0.07); subject reaches into the text zone (top edge at 12% of frame, must be "
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-02T05:39:39.921432+05:30",
+          "msg": "attempt 7 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 166.0 < 190); subject reaches into the text zone (top edge at 20% of frame, must be <= 42%); subject too tall (79% of frame height, must be <= 58%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: base image failed QC: subject too high in frame (top-zone subject fraction 0.094 > 0.07); subject reaches into the text zone (top edge at 17% of frame, must be <= 42%); subject too tall (75% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 4: base image failed QC: subject too high in frame (top-zone subject fraction 0.203 > 0.07); subject reaches into the text zone (top edge at 13% of frame, must be <= 42%); subject too tall (76% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 5: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 6: base image failed QC: subject too high in frame (top-zone subject fraction 0.231 > 0.07); subject reaches into the text zone (top edge at 12% of frame, must be <= 42%); subject too tall (80% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
