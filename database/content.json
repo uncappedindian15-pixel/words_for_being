@@ -24673,6 +24673,426 @@
         "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261203-001",
+      "date": "2026-12-03",
+      "created": "2026-12-03T10:51:08.419407+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "C-05",
+        "formula": 6,
+        "emotional_core": "the person who needs your silence",
+        "visual_concept": "a glass jar with a single stone, a blank label",
+        "physical_action": "a stone kept in a jar, labelled nothing",
+        "hook": "Rule: they want silence because they manage you.",
+        "subline": "quiet is a choice. silence is a tool",
+        "cta": "",
+        "caption": "There is a difference between a quiet person and a person who wants you quiet.\n\nQuiet is a temperament — they choose their words. Controlling is a tool — they choose your absence.\n\nIf your voice is only welcome on their schedule, in their volume, at their convenience, you are not in a calm relationship. You are in a managed one.\n\nQuiet people do not need your silence. They just prefer good conversations.\n\nSay one true sentence this week and watch who flinches.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#boundaries",
+          "#toxicrelationships",
+          "#redflags",
+          "#communication"
+        ],
+        "image_prompt": "a clear glass jar with a single smooth stone resting inside, a small blank paper label taped to the side, on a plain surface",
+        "category": "C"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "C-05",
+          "formula": 6,
+          "emotional_core": "the person who needs your silence",
+          "visual_concept": "a glass jar with a single stone, a blank label",
+          "physical_action": "a stone kept in a jar, labelled nothing",
+          "hook": "Rule: they want silence because they manage you.",
+          "subline": "quiet is a choice. silence is a tool",
+          "cta": "",
+          "caption": "There is a difference between a quiet person and a person who wants you quiet.\n\nQuiet is a temperament — they choose their words. Controlling is a tool — they choose your absence.\n\nIf your voice is only welcome on their schedule, in their volume, at their convenience, you are not in a calm relationship. You are in a managed one.\n\nQuiet people do not need your silence. They just prefer good conversations.\n\nSay one true sentence this week and watch who flinches.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#boundaries",
+            "#toxicrelationships",
+            "#redflags",
+            "#communication"
+          ],
+          "image_prompt": "a clear glass jar with a single smooth stone resting inside, a small blank paper label taped to the side, on a plain surface",
+          "category": "C",
+          "_source": "C"
+        },
+        "score": -200,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "similar to A-05 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "similar to B-05 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "similar to C-04 (sim=1.00)",
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "similar to D-04 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "D-16",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -210,
+            "A-06"
+          ],
+          [
+            -210,
+            "A-07"
+          ],
+          [
+            -210,
+            "A-08"
+          ],
+          [
+            -210,
+            "A-09"
+          ],
+          [
+            -210,
+            "A-10"
+          ],
+          [
+            -210,
+            "A-11"
+          ],
+          [
+            -210,
+            "A-12"
+          ],
+          [
+            -210,
+            "A-13"
+          ],
+          [
+            -210,
+            "A-14"
+          ],
+          [
+            -210,
+            "A-15"
+          ],
+          [
+            -210,
+            "A-16"
+          ],
+          [
+            -210,
+            "B-06"
+          ],
+          [
+            -210,
+            "B-07"
+          ],
+          [
+            -210,
+            "B-08"
+          ],
+          [
+            -210,
+            "B-09"
+          ],
+          [
+            -210,
+            "B-10"
+          ],
+          [
+            -210,
+            "B-11"
+          ],
+          [
+            -210,
+            "B-12"
+          ],
+          [
+            -210,
+            "B-13"
+          ],
+          [
+            -210,
+            "B-14"
+          ],
+          [
+            -210,
+            "B-15"
+          ],
+          [
+            -210,
+            "B-16"
+          ],
+          [
+            -200,
+            "C-05"
+          ],
+          [
+            -200,
+            "C-06"
+          ],
+          [
+            -200,
+            "C-07"
+          ],
+          [
+            -200,
+            "C-08"
+          ],
+          [
+            -200,
+            "C-09"
+          ],
+          [
+            -200,
+            "C-10"
+          ],
+          [
+            -200,
+            "C-11"
+          ],
+          [
+            -200,
+            "C-12"
+          ],
+          [
+            -200,
+            "C-13"
+          ],
+          [
+            -200,
+            "C-14"
+          ],
+          [
+            -200,
+            "C-15"
+          ],
+          [
+            -200,
+            "C-16"
+          ],
+          [
+            -200,
+            "D-05"
+          ],
+          [
+            -200,
+            "D-06"
+          ],
+          [
+            -200,
+            "D-07"
+          ],
+          [
+            -200,
+            "D-08"
+          ],
+          [
+            -200,
+            "D-09"
+          ],
+          [
+            -200,
+            "D-10"
+          ],
+          [
+            -200,
+            "D-11"
+          ],
+          [
+            -200,
+            "D-12"
+          ],
+          [
+            -200,
+            "D-13"
+          ],
+          [
+            -200,
+            "D-14"
+          ],
+          [
+            -200,
+            "D-15"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-03T10:51:08.459244+05:30",
+          "msg": "selected C-05 (cat C / formula 6: Life tip / Rule, rejections=19)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-03T10:51:14.870535+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 167.0 < 190); subject reaches into the text zone (top edge at 18% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-03T10:51:35.082013+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-03T10:52:16.175391+05:30",
+          "msg": "attempt 3 failed: base image failed QC: background not off-white (avg corner luminance 129.0 < 190); subject reaches into the text zone (top edge at 15% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-03T10:53:17.391312+05:30",
+          "msg": "attempt 4 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.08 > 0.07); subject reaches into the text zone (top edge at 15% of frame, must be <"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-03T10:54:33.231101+05:30",
+          "msg": "attempt 5 failed: base image failed QC: subject reaches into the text zone (top edge at 18% of frame, must be <= 42%); subject too tall (64% of frame height, must be <= 58%); pro"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-03T10:56:04.368563+05:30",
+          "msg": "attempt 6 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.136 > 0.07); subject reaches into the text zone (top edge at 9% of frame, must be <"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-03T10:57:45.391809+05:30",
+          "msg": "attempt 7 failed: base image failed QC: background not off-white (avg corner luminance 147.0 < 190); subject too high in frame (top-zone subject fraction 0.348 > 0.07); subject r"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 167.0 < 190); subject reaches into the text zone (top edge at 18% of frame, must be <= 42%); subject too tall (81% of frame height, must be <= 58%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: base image failed QC: background not off-white (avg corner luminance 129.0 < 190); subject reaches into the text zone (top edge at 15% of frame, must be <= 42%); subject too tall (84% of frame height, must be <= 58%)",
+        "image attempt 4: base image failed QC: subject too high in frame (top-zone subject fraction 0.08 > 0.07); subject reaches into the text zone (top edge at 15% of frame, must be <= 42%); subject too tall (79% of frame height, must be <= 58%)",
+        "image attempt 5: base image failed QC: subject reaches into the text zone (top edge at 18% of frame, must be <= 42%); subject too tall (64% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 6: base image failed QC: subject too high in frame (top-zone subject fraction 0.136 > 0.07); subject reaches into the text zone (top edge at 9% of frame, must be <= 42%); subject too tall (83% of frame height, must be <= 58%)",
+        "image attempt 7: base image failed QC: background not off-white (avg corner luminance 147.0 < 190); subject too high in frame (top-zone subject fraction 0.348 > 0.07); subject reaches into the text zone (top edge at 11% of frame, must be <= 42%); subject too tall (88% of frame height, must be <= 58%)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {

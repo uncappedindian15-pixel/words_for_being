@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T05:39:39.938289+05:30",
-  "count": 82,
+  "updated": "2026-12-03T10:57:45.411906+05:30",
+  "count": 83,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -657,6 +657,14 @@
       "category": "B",
       "formula": 6,
       "hook": "Rule: say it before it seasons."
+    },
+    {
+      "post_id": "wfB-20261203-001",
+      "date": "2026-12-03",
+      "status": "FAILED",
+      "category": "C",
+      "formula": 6,
+      "hook": "Rule: they want silence because they manage you."
     }
   ]
 }
