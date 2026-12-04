@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T10:57:45.411906+05:30",
-  "count": 83,
+  "updated": "2026-12-04T11:45:11.566739+05:30",
+  "count": 84,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -665,6 +665,14 @@
       "category": "C",
       "formula": 6,
       "hook": "Rule: they want silence because they manage you."
+    },
+    {
+      "post_id": "wfB-20261204-001",
+      "date": "2026-12-04",
+      "status": "FAILED",
+      "category": "D",
+      "formula": 7,
+      "hook": "I told my plant I am behind."
     }
   ]
 }

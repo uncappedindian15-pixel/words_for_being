@@ -25093,6 +25093,426 @@
         "image attempt 7: base image failed QC: background not off-white (avg corner luminance 147.0 < 190); subject too high in frame (top-zone subject fraction 0.348 > 0.07); subject reaches into the text zone (top edge at 11% of frame, must be <= 42%); subject too tall (88% of frame height, must be <= 58%)"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261204-001",
+      "date": "2026-12-04",
+      "created": "2026-12-04T11:38:45.913230+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "D-05",
+        "formula": 7,
+        "emotional_core": "the plant's indifference",
+        "visual_concept": "a plant by a shelf, a tiny notebook beside it",
+        "physical_action": "a plant growing next to an open notebook",
+        "hook": "I told my plant I am behind.",
+        "subline": "it photosynthesised anyway. i am taking notes.",
+        "cta": "",
+        "caption": "I had a full monologue on my plant last night. Behind on workouts. Behind on calls. Behind on adulting. Behind on the thing I keep meaning to start.\n\nAnd the plant did what plants do. It photosynthesised. Quietly, in its own time, without a spreadsheet, without a streak, without a single apology.\n\nIt is not unbothered. It is just on a different clock.\n\nI am taking notes. The notes are: do the one small thing, daily, in the light.\n\nWhat does your plant teach you?",
+        "hashtags": [
+          "#wordsforbeing",
+          "#plantparent",
+          "#relatable",
+          "#growthmindset",
+          "#everydaylife"
+        ],
+        "image_prompt": "a small potted plant on a tiny white shelf beside a tiny open notebook, one leaf in soft focus, isolated on plain white",
+        "category": "D"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "D-05",
+          "formula": 7,
+          "emotional_core": "the plant's indifference",
+          "visual_concept": "a plant by a shelf, a tiny notebook beside it",
+          "physical_action": "a plant growing next to an open notebook",
+          "hook": "I told my plant I am behind.",
+          "subline": "it photosynthesised anyway. i am taking notes.",
+          "cta": "",
+          "caption": "I had a full monologue on my plant last night. Behind on workouts. Behind on calls. Behind on adulting. Behind on the thing I keep meaning to start.\n\nAnd the plant did what plants do. It photosynthesised. Quietly, in its own time, without a spreadsheet, without a streak, without a single apology.\n\nIt is not unbothered. It is just on a different clock.\n\nI am taking notes. The notes are: do the one small thing, daily, in the light.\n\nWhat does your plant teach you?",
+          "hashtags": [
+            "#wordsforbeing",
+            "#plantparent",
+            "#relatable",
+            "#growthmindset",
+            "#everydaylife"
+          ],
+          "image_prompt": "a small potted plant on a tiny white shelf beside a tiny open notebook, one leaf in soft focus, isolated on plain white",
+          "category": "D",
+          "_source": "D"
+        },
+        "score": -200,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "similar to A-05 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "similar to B-05 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "similar to C-05 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "similar to D-04 (sim=1.00)",
+              "action reused 5d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -210,
+            "A-06"
+          ],
+          [
+            -210,
+            "A-07"
+          ],
+          [
+            -210,
+            "A-08"
+          ],
+          [
+            -210,
+            "A-09"
+          ],
+          [
+            -210,
+            "A-10"
+          ],
+          [
+            -210,
+            "A-11"
+          ],
+          [
+            -210,
+            "A-12"
+          ],
+          [
+            -210,
+            "A-13"
+          ],
+          [
+            -210,
+            "A-14"
+          ],
+          [
+            -210,
+            "A-15"
+          ],
+          [
+            -210,
+            "A-16"
+          ],
+          [
+            -210,
+            "B-06"
+          ],
+          [
+            -210,
+            "B-07"
+          ],
+          [
+            -210,
+            "B-08"
+          ],
+          [
+            -210,
+            "B-09"
+          ],
+          [
+            -210,
+            "B-10"
+          ],
+          [
+            -210,
+            "B-11"
+          ],
+          [
+            -210,
+            "B-12"
+          ],
+          [
+            -210,
+            "B-13"
+          ],
+          [
+            -210,
+            "B-14"
+          ],
+          [
+            -210,
+            "B-15"
+          ],
+          [
+            -210,
+            "B-16"
+          ],
+          [
+            -210,
+            "C-06"
+          ],
+          [
+            -210,
+            "C-07"
+          ],
+          [
+            -210,
+            "C-08"
+          ],
+          [
+            -210,
+            "C-09"
+          ],
+          [
+            -210,
+            "C-10"
+          ],
+          [
+            -210,
+            "C-11"
+          ],
+          [
+            -210,
+            "C-12"
+          ],
+          [
+            -210,
+            "C-13"
+          ],
+          [
+            -210,
+            "C-14"
+          ],
+          [
+            -210,
+            "C-15"
+          ],
+          [
+            -210,
+            "C-16"
+          ],
+          [
+            -200,
+            "D-05"
+          ],
+          [
+            -200,
+            "D-06"
+          ],
+          [
+            -200,
+            "D-07"
+          ],
+          [
+            -200,
+            "D-08"
+          ],
+          [
+            -200,
+            "D-09"
+          ],
+          [
+            -200,
+            "D-10"
+          ],
+          [
+            -200,
+            "D-11"
+          ],
+          [
+            -200,
+            "D-12"
+          ],
+          [
+            -200,
+            "D-13"
+          ],
+          [
+            -200,
+            "D-14"
+          ],
+          [
+            -200,
+            "D-15"
+          ],
+          [
+            -200,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-04T11:38:45.947838+05:30",
+          "msg": "selected D-05 (cat D / formula 7: Micro-story, rejections=19)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-04T11:38:52.321008+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 175.0 < 190); subject reaches into the text zone (top edge at 34% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-04T11:39:12.509006+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-04T11:39:53.579775+05:30",
+          "msg": "attempt 3 failed: base image failed QC: background not off-white (avg corner luminance 175.0 < 190)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-04T11:40:53.806134+05:30",
+          "msg": "attempt 4 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.21 > 0.07); subject reaches into the text zone (top edge at 8% of frame, must be <="
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-04T11:42:00.869304+05:30",
+          "msg": "attempt 5 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-04T11:43:26.357917+05:30",
+          "msg": "attempt 6 failed: base image failed QC: background not off-white (avg corner luminance 151.0 < 190); subject reaches into the text zone (top edge at 32% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-04T11:45:11.546995+05:30",
+          "msg": "attempt 7 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.116 > 0.07); subject reaches into the text zone (top edge at 15% of frame, must be "
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 175.0 < 190); subject reaches into the text zone (top edge at 34% of frame, must be <= 42%); subject too tall (65% of frame height, must be <= 58%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: base image failed QC: background not off-white (avg corner luminance 175.0 < 190)",
+        "image attempt 4: base image failed QC: subject too high in frame (top-zone subject fraction 0.21 > 0.07); subject reaches into the text zone (top edge at 8% of frame, must be <= 42%); subject too tall (80% of frame height, must be <= 58%)",
+        "image attempt 5: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 6: base image failed QC: background not off-white (avg corner luminance 151.0 < 190); subject reaches into the text zone (top edge at 32% of frame, must be <= 42%); subject too tall (67% of frame height, must be <= 58%)",
+        "image attempt 7: base image failed QC: subject too high in frame (top-zone subject fraction 0.116 > 0.07); subject reaches into the text zone (top edge at 15% of frame, must be <= 42%)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
