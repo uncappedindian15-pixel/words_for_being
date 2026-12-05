@@ -25513,6 +25513,449 @@
         "image attempt 7: base image failed QC: subject too high in frame (top-zone subject fraction 0.116 > 0.07); subject reaches into the text zone (top edge at 15% of frame, must be <= 42%)"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261205-001",
+      "date": "2026-12-05",
+      "created": "2026-12-05T20:04:02.111142+05:30",
+      "status": "READY_TO_PUBLISH",
+      "concept": {
+        "id": "A-01",
+        "formula": 5,
+        "emotional_core": "quiet self-reclamation after years of shrinking",
+        "visual_concept": "a green shoot cracking open a concrete block",
+        "physical_action": "a single shoot splitting a concrete block",
+        "hook": "You are the whole year, not a season.",
+        "subline": "spring never apologises for arriving late",
+        "cta": "Save this for later.",
+        "caption": "Somewhere along the way I started treating myself like a phase. A few hard months. A temporary version.\n\nBut you are not a season — you are the whole year, with every kind of weather in it. Late spring counts. Long winters count.\n\nThis one is for every version of you that is still growing.\n\nFollow @words.for.being for daily reminders that you are the long story, not a chapter.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#selfgrowth",
+          "#healingjourney",
+          "#growthmindset",
+          "#personaldevelopment"
+        ],
+        "image_prompt": "a single green shoot with two leaves cracking open the top of a small pale concrete block, the crack visible as a zigzag line, the block sitting alone on a plain surface",
+        "category": "A"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "A-01",
+          "formula": 5,
+          "emotional_core": "quiet self-reclamation after years of shrinking",
+          "visual_concept": "a green shoot cracking open a concrete block",
+          "physical_action": "a single shoot splitting a concrete block",
+          "hook": "You are the whole year, not a season.",
+          "subline": "spring never apologises for arriving late",
+          "cta": "Save this for later.",
+          "caption": "Somewhere along the way I started treating myself like a phase. A few hard months. A temporary version.\n\nBut you are not a season — you are the whole year, with every kind of weather in it. Late spring counts. Long winters count.\n\nThis one is for every version of you that is still growing.\n\nFollow @words.for.being for daily reminders that you are the long story, not a chapter.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#selfgrowth",
+            "#healingjourney",
+            "#growthmindset",
+            "#personaldevelopment"
+          ],
+          "image_prompt": "a single green shoot with two leaves cracking open the top of a small pale concrete block, the crack visible as a zigzag line, the block sitting alone on a plain surface",
+          "category": "A",
+          "_source": "A"
+        },
+        "score": -210,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "similar to A-05 (sim=1.00)",
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "similar to B-05 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "similar to C-05 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "similar to D-05 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -210,
+            "A-01"
+          ],
+          [
+            -210,
+            "A-06"
+          ],
+          [
+            -210,
+            "A-07"
+          ],
+          [
+            -210,
+            "A-08"
+          ],
+          [
+            -210,
+            "A-09"
+          ],
+          [
+            -210,
+            "A-10"
+          ],
+          [
+            -210,
+            "A-11"
+          ],
+          [
+            -210,
+            "A-12"
+          ],
+          [
+            -210,
+            "A-13"
+          ],
+          [
+            -210,
+            "A-14"
+          ],
+          [
+            -210,
+            "A-15"
+          ],
+          [
+            -210,
+            "A-16"
+          ],
+          [
+            -210,
+            "B-06"
+          ],
+          [
+            -210,
+            "B-07"
+          ],
+          [
+            -210,
+            "B-08"
+          ],
+          [
+            -210,
+            "B-09"
+          ],
+          [
+            -210,
+            "B-10"
+          ],
+          [
+            -210,
+            "B-11"
+          ],
+          [
+            -210,
+            "B-12"
+          ],
+          [
+            -210,
+            "B-13"
+          ],
+          [
+            -210,
+            "B-14"
+          ],
+          [
+            -210,
+            "B-15"
+          ],
+          [
+            -210,
+            "B-16"
+          ],
+          [
+            -210,
+            "C-06"
+          ],
+          [
+            -210,
+            "C-07"
+          ],
+          [
+            -210,
+            "C-08"
+          ],
+          [
+            -210,
+            "C-09"
+          ],
+          [
+            -210,
+            "C-10"
+          ],
+          [
+            -210,
+            "C-11"
+          ],
+          [
+            -210,
+            "C-12"
+          ],
+          [
+            -210,
+            "C-13"
+          ],
+          [
+            -210,
+            "C-14"
+          ],
+          [
+            -210,
+            "C-15"
+          ],
+          [
+            -210,
+            "C-16"
+          ],
+          [
+            -210,
+            "D-06"
+          ],
+          [
+            -210,
+            "D-07"
+          ],
+          [
+            -210,
+            "D-08"
+          ],
+          [
+            -210,
+            "D-09"
+          ],
+          [
+            -210,
+            "D-10"
+          ],
+          [
+            -210,
+            "D-11"
+          ],
+          [
+            -210,
+            "D-12"
+          ],
+          [
+            -210,
+            "D-13"
+          ],
+          [
+            -210,
+            "D-14"
+          ],
+          [
+            -210,
+            "D-15"
+          ],
+          [
+            -210,
+            "D-16"
+          ]
+        ]
+      },
+      "image": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261205-001-base.jpg",
+        "final_path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261205-001.jpg",
+        "provider": "pollinations",
+        "retries": 2,
+        "bg_luminance_avg": 234.0,
+        "bg_corners": [
+          237.0,
+          234.0,
+          254.0,
+          254.0
+        ],
+        "subject_top_frac": 0.0,
+        "subject_bbox_top_frac": 0.541,
+        "subject_bbox_height_frac": 0.449,
+        "ocr_words": 0,
+        "watermark_zone_words": 0
+      },
+      "video": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/videos/wfB-20261205-001.mp4",
+        "duration": 5.0,
+        "width": 1080,
+        "height": 1920,
+        "vcodec": "h264",
+        "acodec": "aac",
+        "size_mb": 0.12
+      },
+      "caption": {
+        "path": "/home/runner/work/words_for_being/words_for_being/captions/wfB-20261205-001.txt",
+        "text": "Somewhere along the way I started treating myself like a phase. A few hard months. A temporary version.\n\nBut you are not a season — you are the whole year, with every kind of weather in it. Late spring counts. Long winters count.\n\nThis one is for every version of you that is still growing.\n\nFollow @words.for.being for daily reminders that you are the long story, not a chapter.\n\n#wordsforbeing #selfgrowth #healingjourney #growthmindset #personaldevelopment"
+      },
+      "quality": {
+        "content": "PASS",
+        "base_image": 234.0,
+        "ocr_words": 0,
+        "video": 5.0,
+        "checked_at": "2026-12-05T20:05:16.824797+05:30"
+      },
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-05T20:04:02.142686+05:30",
+          "msg": "selected A-01 (cat A / formula 5: One-line metaphor, rejections=19)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-05T20:04:08.446227+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 120.0 < 190); subject reaches into the text zone (top edge at 25% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-05T20:04:28.880670+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19"
+        },
+        {
+          "stage": "image",
+          "ok": true,
+          "ts": "2026-12-05T20:05:14.802752+05:30",
+          "msg": "image ready (retries=2, bg=234.0, ocr_words=0)"
+        },
+        {
+          "stage": "video",
+          "ok": true,
+          "ts": "2026-12-05T20:05:16.807326+05:30",
+          "msg": "video ready: 5.0s 1080x1920 0.12MB"
+        },
+        {
+          "stage": "caption",
+          "ok": true,
+          "ts": "2026-12-05T20:05:16.824806+05:30",
+          "msg": "caption ready (459 chars)"
+        },
+        {
+          "stage": "publish",
+          "ok": true,
+          "ts": "2026-12-05T20:05:16.841177+05:30",
+          "msg": "SAFE MODE: waiting for human review before publishing"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 120.0 < 190); subject reaches into the text zone (top edge at 25% of frame, must be <= 42%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19s, or get unlimited images with a Pollinations API key at https"
+      ],
+      "retries_total": 2
     }
   ],
   "meta": {

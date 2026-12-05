@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T11:45:11.566739+05:30",
-  "count": 84,
+  "updated": "2026-12-05T20:05:16.856815+05:30",
+  "count": 85,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -673,6 +673,14 @@
       "category": "D",
       "formula": 7,
       "hook": "I told my plant I am behind."
+    },
+    {
+      "post_id": "wfB-20261205-001",
+      "date": "2026-12-05",
+      "status": "READY_TO_PUBLISH",
+      "category": "A",
+      "formula": 5,
+      "hook": "You are the whole year, not a season."
     }
   ]
 }
