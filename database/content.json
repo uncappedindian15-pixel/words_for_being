@@ -25956,6 +25956,426 @@
         "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 19s, or get unlimited images with a Pollinations API key at https"
       ],
       "retries_total": 2
+    },
+    {
+      "post_id": "wfB-20261206-001",
+      "date": "2026-12-06",
+      "created": "2026-12-06T20:03:46.223255+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "B-01",
+        "formula": 5,
+        "emotional_core": "love as steady presence",
+        "visual_concept": "a single open umbrella standing alone in light rain",
+        "physical_action": "an umbrella standing open in falling rain",
+        "hook": "Love is the umbrella, not the thunder.",
+        "subline": "it never leaves when it rains",
+        "cta": "",
+        "caption": "We fall in love with the thunder — the first spark, the chase, the fireworks.\n\nBut a relationship is built in the quiet: the umbrella that stays open on ordinary, grey, nothing-happening days. The person who never once asks you to perform being loved.\n\nIf you have someone who is your steady weather, this is for them. If you do not, this is the standard.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#lovelanguage",
+          "#relationships",
+          "#lovequotes",
+          "#longdistance"
+        ],
+        "image_prompt": "a single open umbrella lying on its side, a few thin minimal rain lines falling around it, isolated on plain white, soft light",
+        "category": "B"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "B-01",
+          "formula": 5,
+          "emotional_core": "love as steady presence",
+          "visual_concept": "a single open umbrella standing alone in light rain",
+          "physical_action": "an umbrella standing open in falling rain",
+          "hook": "Love is the umbrella, not the thunder.",
+          "subline": "it never leaves when it rains",
+          "cta": "",
+          "caption": "We fall in love with the thunder — the first spark, the chase, the fireworks.\n\nBut a relationship is built in the quiet: the umbrella that stays open on ordinary, grey, nothing-happening days. The person who never once asks you to perform being loved.\n\nIf you have someone who is your steady weather, this is for them. If you do not, this is the standard.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#lovelanguage",
+            "#relationships",
+            "#lovequotes",
+            "#longdistance"
+          ],
+          "image_prompt": "a single open umbrella lying on its side, a few thin minimal rain lines falling around it, isolated on plain white, soft light",
+          "category": "B",
+          "_source": "B"
+        },
+        "score": -210,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "similar to A-01 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "similar to B-05 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "similar to C-05 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "similar to D-05 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -220,
+            "A-06"
+          ],
+          [
+            -220,
+            "A-07"
+          ],
+          [
+            -220,
+            "A-08"
+          ],
+          [
+            -220,
+            "A-09"
+          ],
+          [
+            -220,
+            "A-10"
+          ],
+          [
+            -220,
+            "A-11"
+          ],
+          [
+            -220,
+            "A-12"
+          ],
+          [
+            -220,
+            "A-13"
+          ],
+          [
+            -220,
+            "A-14"
+          ],
+          [
+            -220,
+            "A-15"
+          ],
+          [
+            -220,
+            "A-16"
+          ],
+          [
+            -210,
+            "B-01"
+          ],
+          [
+            -210,
+            "B-06"
+          ],
+          [
+            -210,
+            "B-07"
+          ],
+          [
+            -210,
+            "B-08"
+          ],
+          [
+            -210,
+            "B-09"
+          ],
+          [
+            -210,
+            "B-10"
+          ],
+          [
+            -210,
+            "B-11"
+          ],
+          [
+            -210,
+            "B-12"
+          ],
+          [
+            -210,
+            "B-13"
+          ],
+          [
+            -210,
+            "B-14"
+          ],
+          [
+            -210,
+            "B-15"
+          ],
+          [
+            -210,
+            "B-16"
+          ],
+          [
+            -210,
+            "C-06"
+          ],
+          [
+            -210,
+            "C-07"
+          ],
+          [
+            -210,
+            "C-08"
+          ],
+          [
+            -210,
+            "C-09"
+          ],
+          [
+            -210,
+            "C-10"
+          ],
+          [
+            -210,
+            "C-11"
+          ],
+          [
+            -210,
+            "C-12"
+          ],
+          [
+            -210,
+            "C-13"
+          ],
+          [
+            -210,
+            "C-14"
+          ],
+          [
+            -210,
+            "C-15"
+          ],
+          [
+            -210,
+            "C-16"
+          ],
+          [
+            -210,
+            "D-06"
+          ],
+          [
+            -210,
+            "D-07"
+          ],
+          [
+            -210,
+            "D-08"
+          ],
+          [
+            -210,
+            "D-09"
+          ],
+          [
+            -210,
+            "D-10"
+          ],
+          [
+            -210,
+            "D-11"
+          ],
+          [
+            -210,
+            "D-12"
+          ],
+          [
+            -210,
+            "D-13"
+          ],
+          [
+            -210,
+            "D-14"
+          ],
+          [
+            -210,
+            "D-15"
+          ],
+          [
+            -210,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-06T20:03:46.256014+05:30",
+          "msg": "selected B-01 (cat B / formula 5: One-line metaphor, rejections=19)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-06T20:03:47.748458+05:30",
+          "msg": "attempt 1 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-06T20:04:08.104676+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 24"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-06T20:04:44.775492+05:30",
+          "msg": "attempt 3 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-06T20:05:36.520005+05:30",
+          "msg": "attempt 4 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-06T20:06:43.384813+05:30",
+          "msg": "attempt 5 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-06T20:08:05.284765+05:30",
+          "msg": "attempt 6 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-06T20:09:42.103979+05:30",
+          "msg": "attempt 7 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        }
+      ],
+      "errors": [
+        "image attempt 1: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 24s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 4: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 5: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 6: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
