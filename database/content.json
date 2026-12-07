@@ -26376,6 +26376,426 @@
         "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261207-001",
+      "date": "2026-12-07",
+      "created": "2026-12-07T23:03:43.556741+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "C-01",
+        "formula": 5,
+        "emotional_core": "not owing strangers a performance",
+        "visual_concept": "a mask hanging on a wall hook, an empty chair beneath",
+        "physical_action": "a mask hanging, not worn",
+        "hook": "You do not owe strangers your best face.",
+        "subline": "your people see the face. the rest can wait.",
+        "cta": "",
+        "caption": "There is a version of you that exists only for the people who have earned it — the loud laugh, the honest answer, the real face.\n\nYou do not owe strangers that version. You do not owe them your softness as a free sample, your boundaries as a suggestion, your history as entertainment.\n\nThe mask is fine on the hook. You do not have to wear it for everyone.\n\nWho are the people the real version is for?",
+        "hashtags": [
+          "#wordsforbeing",
+          "#boundaries",
+          "#selfrespect",
+          "#personalboundaries",
+          "#truth"
+        ],
+        "image_prompt": "a simple smooth mask hanging from a single hook, an empty chair placed beneath it, isolated on plain white",
+        "category": "C"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "C-01",
+          "formula": 5,
+          "emotional_core": "not owing strangers a performance",
+          "visual_concept": "a mask hanging on a wall hook, an empty chair beneath",
+          "physical_action": "a mask hanging, not worn",
+          "hook": "You do not owe strangers your best face.",
+          "subline": "your people see the face. the rest can wait.",
+          "cta": "",
+          "caption": "There is a version of you that exists only for the people who have earned it — the loud laugh, the honest answer, the real face.\n\nYou do not owe strangers that version. You do not owe them your softness as a free sample, your boundaries as a suggestion, your history as entertainment.\n\nThe mask is fine on the hook. You do not have to wear it for everyone.\n\nWho are the people the real version is for?",
+          "hashtags": [
+            "#wordsforbeing",
+            "#boundaries",
+            "#selfrespect",
+            "#personalboundaries",
+            "#truth"
+          ],
+          "image_prompt": "a simple smooth mask hanging from a single hook, an empty chair placed beneath it, isolated on plain white",
+          "category": "C",
+          "_source": "C"
+        },
+        "score": -210,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "similar to A-01 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "similar to B-01 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "similar to C-05 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "similar to D-05 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -220,
+            "A-06"
+          ],
+          [
+            -220,
+            "A-07"
+          ],
+          [
+            -220,
+            "A-08"
+          ],
+          [
+            -220,
+            "A-09"
+          ],
+          [
+            -220,
+            "A-10"
+          ],
+          [
+            -220,
+            "A-11"
+          ],
+          [
+            -220,
+            "A-12"
+          ],
+          [
+            -220,
+            "A-13"
+          ],
+          [
+            -220,
+            "A-14"
+          ],
+          [
+            -220,
+            "A-15"
+          ],
+          [
+            -220,
+            "A-16"
+          ],
+          [
+            -220,
+            "B-06"
+          ],
+          [
+            -220,
+            "B-07"
+          ],
+          [
+            -220,
+            "B-08"
+          ],
+          [
+            -220,
+            "B-09"
+          ],
+          [
+            -220,
+            "B-10"
+          ],
+          [
+            -220,
+            "B-11"
+          ],
+          [
+            -220,
+            "B-12"
+          ],
+          [
+            -220,
+            "B-13"
+          ],
+          [
+            -220,
+            "B-14"
+          ],
+          [
+            -220,
+            "B-15"
+          ],
+          [
+            -220,
+            "B-16"
+          ],
+          [
+            -210,
+            "C-01"
+          ],
+          [
+            -210,
+            "C-06"
+          ],
+          [
+            -210,
+            "C-07"
+          ],
+          [
+            -210,
+            "C-08"
+          ],
+          [
+            -210,
+            "C-09"
+          ],
+          [
+            -210,
+            "C-10"
+          ],
+          [
+            -210,
+            "C-11"
+          ],
+          [
+            -210,
+            "C-12"
+          ],
+          [
+            -210,
+            "C-13"
+          ],
+          [
+            -210,
+            "C-14"
+          ],
+          [
+            -210,
+            "C-15"
+          ],
+          [
+            -210,
+            "C-16"
+          ],
+          [
+            -210,
+            "D-06"
+          ],
+          [
+            -210,
+            "D-07"
+          ],
+          [
+            -210,
+            "D-08"
+          ],
+          [
+            -210,
+            "D-09"
+          ],
+          [
+            -210,
+            "D-10"
+          ],
+          [
+            -210,
+            "D-11"
+          ],
+          [
+            -210,
+            "D-12"
+          ],
+          [
+            -210,
+            "D-13"
+          ],
+          [
+            -210,
+            "D-14"
+          ],
+          [
+            -210,
+            "D-15"
+          ],
+          [
+            -210,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-07T23:03:43.586483+05:30",
+          "msg": "selected C-01 (cat C / formula 5: One-line metaphor, rejections=19)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-07T23:03:45.905679+05:30",
+          "msg": "attempt 1 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-07T23:04:06.200340+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 23"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-07T23:04:44.428815+05:30",
+          "msg": "attempt 3 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-07T23:05:36.864582+05:30",
+          "msg": "attempt 4 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-07T23:06:48.082466+05:30",
+          "msg": "attempt 5 failed: base image failed QC: background not off-white (avg corner luminance 140.0 < 190)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-07T23:08:13.677288+05:30",
+          "msg": "attempt 6 failed: base image failed QC: background not off-white (avg corner luminance 110.0 < 190); subject reaches into the text zone (top edge at 30% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-07T23:09:55.067499+05:30",
+          "msg": "attempt 7 failed: base image failed QC: background not off-white (avg corner luminance 118.0 < 190); subject reaches into the text zone (top edge at 18% of frame, must be <= 42%)"
+        }
+      ],
+      "errors": [
+        "image attempt 1: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 23s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 4: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 5: base image failed QC: background not off-white (avg corner luminance 140.0 < 190)",
+        "image attempt 6: base image failed QC: background not off-white (avg corner luminance 110.0 < 190); subject reaches into the text zone (top edge at 30% of frame, must be <= 42%); subject too tall (70% of frame height, must be <= 58%)",
+        "image attempt 7: base image failed QC: background not off-white (avg corner luminance 118.0 < 190); subject reaches into the text zone (top edge at 18% of frame, must be <= 42%); subject too tall (82% of frame height, must be <= 58%)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
