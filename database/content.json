@@ -26796,6 +26796,426 @@
         "image attempt 7: base image failed QC: background not off-white (avg corner luminance 118.0 < 190); subject reaches into the text zone (top edge at 18% of frame, must be <= 42%); subject too tall (82% of frame height, must be <= 58%)"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261208-001",
+      "date": "2026-12-08",
+      "created": "2026-12-08T22:26:58.876299+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "D-01",
+        "formula": 4,
+        "emotional_core": "the drama of money",
+        "visual_concept": "a piggy bank with a heart-shaped crack, one coin beside",
+        "physical_action": "a crack forming across a piggy bank",
+        "hook": "my bank account and i are toxic together.",
+        "subline": "all drama, no growth",
+        "cta": "Tag someone who needs this.",
+        "caption": "My bank account and I have a situation.\n\nWe had a good run — there was trust, there were funds, there was a specific era where impulse-buy was a compliment. Now? Drama. Ghosting. A low-balance notification at the worst possible time.\n\nI have tried therapy (spreadsheets). I have tried no contact (cash only). It is a toxic relationship, and for once, I am not the problem. I am the victim.\n\nThe victim of the swipe.\n\nDrop your bank account's zodiac sign. I need data.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#funnymoney",
+          "#relatable",
+          "#everydaylife",
+          "#adulting"
+        ],
+        "image_prompt": "a small ceramic piggy bank with one heart-shaped crack across its side, a single coin beside it, a calm surface",
+        "category": "D"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "D-01",
+          "formula": 4,
+          "emotional_core": "the drama of money",
+          "visual_concept": "a piggy bank with a heart-shaped crack, one coin beside",
+          "physical_action": "a crack forming across a piggy bank",
+          "hook": "my bank account and i are toxic together.",
+          "subline": "all drama, no growth",
+          "cta": "Tag someone who needs this.",
+          "caption": "My bank account and I have a situation.\n\nWe had a good run — there was trust, there were funds, there was a specific era where impulse-buy was a compliment. Now? Drama. Ghosting. A low-balance notification at the worst possible time.\n\nI have tried therapy (spreadsheets). I have tried no contact (cash only). It is a toxic relationship, and for once, I am not the problem. I am the victim.\n\nThe victim of the swipe.\n\nDrop your bank account's zodiac sign. I need data.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#funnymoney",
+            "#relatable",
+            "#everydaylife",
+            "#adulting"
+          ],
+          "image_prompt": "a small ceramic piggy bank with one heart-shaped crack across its side, a single coin beside it, a calm surface",
+          "category": "D",
+          "_source": "D"
+        },
+        "score": -210,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "similar to A-01 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "similar to B-01 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "similar to C-01 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "similar to D-05 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -220,
+            "A-06"
+          ],
+          [
+            -220,
+            "A-07"
+          ],
+          [
+            -220,
+            "A-08"
+          ],
+          [
+            -220,
+            "A-09"
+          ],
+          [
+            -220,
+            "A-10"
+          ],
+          [
+            -220,
+            "A-11"
+          ],
+          [
+            -220,
+            "A-12"
+          ],
+          [
+            -220,
+            "A-13"
+          ],
+          [
+            -220,
+            "A-14"
+          ],
+          [
+            -220,
+            "A-15"
+          ],
+          [
+            -220,
+            "A-16"
+          ],
+          [
+            -220,
+            "B-06"
+          ],
+          [
+            -220,
+            "B-07"
+          ],
+          [
+            -220,
+            "B-08"
+          ],
+          [
+            -220,
+            "B-09"
+          ],
+          [
+            -220,
+            "B-10"
+          ],
+          [
+            -220,
+            "B-11"
+          ],
+          [
+            -220,
+            "B-12"
+          ],
+          [
+            -220,
+            "B-13"
+          ],
+          [
+            -220,
+            "B-14"
+          ],
+          [
+            -220,
+            "B-15"
+          ],
+          [
+            -220,
+            "B-16"
+          ],
+          [
+            -220,
+            "C-06"
+          ],
+          [
+            -220,
+            "C-07"
+          ],
+          [
+            -220,
+            "C-08"
+          ],
+          [
+            -220,
+            "C-09"
+          ],
+          [
+            -220,
+            "C-10"
+          ],
+          [
+            -220,
+            "C-11"
+          ],
+          [
+            -220,
+            "C-12"
+          ],
+          [
+            -220,
+            "C-13"
+          ],
+          [
+            -220,
+            "C-14"
+          ],
+          [
+            -220,
+            "C-15"
+          ],
+          [
+            -220,
+            "C-16"
+          ],
+          [
+            -210,
+            "D-01"
+          ],
+          [
+            -210,
+            "D-06"
+          ],
+          [
+            -210,
+            "D-07"
+          ],
+          [
+            -210,
+            "D-08"
+          ],
+          [
+            -210,
+            "D-09"
+          ],
+          [
+            -210,
+            "D-10"
+          ],
+          [
+            -210,
+            "D-11"
+          ],
+          [
+            -210,
+            "D-12"
+          ],
+          [
+            -210,
+            "D-13"
+          ],
+          [
+            -210,
+            "D-14"
+          ],
+          [
+            -210,
+            "D-15"
+          ],
+          [
+            -210,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-08T22:26:58.908579+05:30",
+          "msg": "selected D-01 (cat D / formula 4: Internet-native meme phrasing, rejections=19)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-08T22:27:02.019080+05:30",
+          "msg": "attempt 1 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-08T22:27:22.505042+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 23"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-08T22:28:04.478777+05:30",
+          "msg": "attempt 3 failed: base image failed QC: background not off-white (avg corner luminance 163.0 < 190)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-08T22:29:01.964154+05:30",
+          "msg": "attempt 4 failed: base image failed QC: background not off-white (avg corner luminance 147.0 < 190); subject reaches into the text zone (top edge at 30% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-08T22:30:14.148698+05:30",
+          "msg": "attempt 5 failed: base image failed QC: background not off-white (avg corner luminance 156.0 < 190); subject reaches into the text zone (top edge at 22% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-08T22:31:41.173216+05:30",
+          "msg": "attempt 6 failed: base image failed QC: background not off-white (avg corner luminance 164.0 < 190)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-08T22:33:22.588155+05:30",
+          "msg": "attempt 7 failed: base image failed QC: background not off-white (avg corner luminance 144.0 < 190)"
+        }
+      ],
+      "errors": [
+        "image attempt 1: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 23s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: base image failed QC: background not off-white (avg corner luminance 163.0 < 190)",
+        "image attempt 4: base image failed QC: background not off-white (avg corner luminance 147.0 < 190); subject reaches into the text zone (top edge at 30% of frame, must be <= 42%); subject too tall (69% of frame height, must be <= 58%)",
+        "image attempt 5: base image failed QC: background not off-white (avg corner luminance 156.0 < 190); subject reaches into the text zone (top edge at 22% of frame, must be <= 42%); subject too tall (78% of frame height, must be <= 58%)",
+        "image attempt 6: base image failed QC: background not off-white (avg corner luminance 164.0 < 190)",
+        "image attempt 7: base image failed QC: background not off-white (avg corner luminance 144.0 < 190)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
