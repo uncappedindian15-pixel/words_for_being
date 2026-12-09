@@ -27216,6 +27216,424 @@
         "image attempt 7: base image failed QC: background not off-white (avg corner luminance 144.0 < 190)"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261210-001",
+      "date": "2026-12-10",
+      "created": "2026-12-10T00:40:06.887219+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "A-02",
+        "formula": 1,
+        "emotional_core": "the cost of postponing your own life",
+        "visual_concept": "one seed beside a closed stack of someday notebooks",
+        "physical_action": "a seed waiting beside closed notebooks",
+        "hook": "Either start today, or keep explaining.",
+        "subline": "a seed does not wait for perfect",
+        "cta": "",
+        "caption": "We do not lack plans. We lack one small act we actually did.\n\nOne page. One rep. One honest message. The excuse machine is louder than the starting gun, and you know which one you have been listening to.\n\nStart smaller than you are comfortable with. Start today.\n\nSave this for the day you almost again.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#selfgrowth",
+          "#startsmall",
+          "#discipline",
+          "#mindsetshift"
+        ],
+        "image_prompt": "one small brown seed resting on a round wooden dish, next to it a neat closed stack of three plain notebooks, all objects on a plain surface",
+        "category": "A"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "A-02",
+          "formula": 1,
+          "emotional_core": "the cost of postponing your own life",
+          "visual_concept": "one seed beside a closed stack of someday notebooks",
+          "physical_action": "a seed waiting beside closed notebooks",
+          "hook": "Either start today, or keep explaining.",
+          "subline": "a seed does not wait for perfect",
+          "cta": "",
+          "caption": "We do not lack plans. We lack one small act we actually did.\n\nOne page. One rep. One honest message. The excuse machine is louder than the starting gun, and you know which one you have been listening to.\n\nStart smaller than you are comfortable with. Start today.\n\nSave this for the day you almost again.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#selfgrowth",
+            "#startsmall",
+            "#discipline",
+            "#mindsetshift"
+          ],
+          "image_prompt": "one small brown seed resting on a round wooden dish, next to it a neat closed stack of three plain notebooks, all objects on a plain surface",
+          "category": "A",
+          "_source": "A"
+        },
+        "score": -220,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "similar to A-01 (sim=1.00)",
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "similar to B-01 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "similar to C-01 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "similar to D-01 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -220,
+            "A-02"
+          ],
+          [
+            -220,
+            "A-06"
+          ],
+          [
+            -220,
+            "A-07"
+          ],
+          [
+            -220,
+            "A-08"
+          ],
+          [
+            -220,
+            "A-09"
+          ],
+          [
+            -220,
+            "A-10"
+          ],
+          [
+            -220,
+            "A-11"
+          ],
+          [
+            -220,
+            "A-12"
+          ],
+          [
+            -220,
+            "A-13"
+          ],
+          [
+            -220,
+            "A-14"
+          ],
+          [
+            -220,
+            "A-15"
+          ],
+          [
+            -220,
+            "A-16"
+          ],
+          [
+            -220,
+            "B-02"
+          ],
+          [
+            -220,
+            "B-06"
+          ],
+          [
+            -220,
+            "B-07"
+          ],
+          [
+            -220,
+            "B-08"
+          ],
+          [
+            -220,
+            "B-09"
+          ],
+          [
+            -220,
+            "B-10"
+          ],
+          [
+            -220,
+            "B-11"
+          ],
+          [
+            -220,
+            "B-12"
+          ],
+          [
+            -220,
+            "B-13"
+          ],
+          [
+            -220,
+            "B-14"
+          ],
+          [
+            -220,
+            "B-15"
+          ],
+          [
+            -220,
+            "B-16"
+          ],
+          [
+            -220,
+            "C-06"
+          ],
+          [
+            -220,
+            "C-07"
+          ],
+          [
+            -220,
+            "C-08"
+          ],
+          [
+            -220,
+            "C-09"
+          ],
+          [
+            -220,
+            "C-10"
+          ],
+          [
+            -220,
+            "C-11"
+          ],
+          [
+            -220,
+            "C-12"
+          ],
+          [
+            -220,
+            "C-13"
+          ],
+          [
+            -220,
+            "C-14"
+          ],
+          [
+            -220,
+            "C-15"
+          ],
+          [
+            -220,
+            "C-16"
+          ],
+          [
+            -220,
+            "D-06"
+          ],
+          [
+            -220,
+            "D-07"
+          ],
+          [
+            -220,
+            "D-08"
+          ],
+          [
+            -220,
+            "D-09"
+          ],
+          [
+            -220,
+            "D-10"
+          ],
+          [
+            -220,
+            "D-11"
+          ],
+          [
+            -220,
+            "D-12"
+          ],
+          [
+            -220,
+            "D-13"
+          ],
+          [
+            -220,
+            "D-14"
+          ],
+          [
+            -220,
+            "D-15"
+          ],
+          [
+            -220,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-10T00:40:06.917423+05:30",
+          "msg": "selected A-02 (cat A / formula 1: Blunt ultimatum, rejections=18)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-10T00:40:24.141904+05:30",
+          "msg": "attempt 1 failed: base image failed QC: subject reaches into the text zone (top edge at 17% of frame, must be <= 42%); subject too tall (75% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-10T00:40:44.986727+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 9s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-10T00:41:27.415121+05:30",
+          "msg": "attempt 3 failed: base image failed QC: background not off-white (avg corner luminance 174.0 < 190); subject too high in frame (top-zone subject fraction 0.146 > 0.07); subject r"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-10T00:42:26.912885+05:30",
+          "msg": "attempt 4 failed: base image failed QC: background not off-white (avg corner luminance 114.0 < 190); subject reaches into the text zone (top edge at 33% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-10T00:43:45.055491+05:30",
+          "msg": "attempt 5 failed: base image failed QC: background not off-white (avg corner luminance 126.0 < 190); subject reaches into the text zone (top edge at 22% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-10T00:45:21.587016+05:30",
+          "msg": "attempt 6 failed: base image failed QC: subject reaches into the text zone (top edge at 33% of frame, must be <= 42%); subject too tall (65% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-10T00:47:04.617284+05:30",
+          "msg": "attempt 7 failed: base image failed QC: background not off-white (avg corner luminance 140.0 < 190); subject too high in frame (top-zone subject fraction 0.114 > 0.07); subject r"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: subject reaches into the text zone (top edge at 17% of frame, must be <= 42%); subject too tall (75% of frame height, must be <= 58%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 9s, or get unlimited images with a Pollinations API key at https:",
+        "image attempt 3: base image failed QC: background not off-white (avg corner luminance 174.0 < 190); subject too high in frame (top-zone subject fraction 0.146 > 0.07); subject reaches into the text zone (top edge at 16% of frame, must be <= 42%); subject too tall (83% of frame height, must be <= 58%)",
+        "image attempt 4: base image failed QC: background not off-white (avg corner luminance 114.0 < 190); subject reaches into the text zone (top edge at 33% of frame, must be <= 42%); subject too tall (67% of frame height, must be <= 58%)",
+        "image attempt 5: base image failed QC: background not off-white (avg corner luminance 126.0 < 190); subject reaches into the text zone (top edge at 22% of frame, must be <= 42%); subject too tall (77% of frame height, must be <= 58%)",
+        "image attempt 6: base image failed QC: subject reaches into the text zone (top edge at 33% of frame, must be <= 42%); subject too tall (65% of frame height, must be <= 58%)",
+        "image attempt 7: base image failed QC: background not off-white (avg corner luminance 140.0 < 190); subject too high in frame (top-zone subject fraction 0.114 > 0.07); subject reaches into the text zone (top edge at 22% of frame, must be <= 42%); subject too tall (78% of frame height, must be <= 58%)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
