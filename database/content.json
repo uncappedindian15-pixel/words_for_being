@@ -28103,6 +28103,424 @@
         "image attempt 6: base image failed QC: background not off-white (avg corner luminance 139.0 < 190)"
       ],
       "retries_total": 6
+    },
+    {
+      "post_id": "wfB-20261212-001",
+      "date": "2026-12-12",
+      "created": "2026-12-12T03:40:52.845386+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "C-02",
+        "formula": 1,
+        "emotional_core": "one warning, then absence",
+        "visual_concept": "a key on the floor outside a closed door",
+        "physical_action": "a key left on the floor, the door closed",
+        "hook": "One warning given. The door is closed now.",
+        "subline": "i will not be a lesson at my expense",
+        "cta": "",
+        "caption": "You have already had the conversation. The signs were not subtle — you just kept interpreting them as temporary.\n\nSo here is the warning, once, clearly, without drama: I am not a lesson. I am not a phase. I am not a mistake you get to study. I will not be the person who pays the tuition for your growth.\n\nThe key is on the floor and the door is closed, and this time there is no we-need-to-talk behind it. There is just the door.\n\nTo everyone who finally became the boundary: well done.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#boundaries",
+          "#leaving",
+          "#selfworth",
+          "#relationshiptruths"
+        ],
+        "image_prompt": "a single key lying in front of a simple closed door standing upright, its shadow small and soft, nothing else in the frame, isolated on plain white",
+        "category": "C"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "C-02",
+          "formula": 1,
+          "emotional_core": "one warning, then absence",
+          "visual_concept": "a key on the floor outside a closed door",
+          "physical_action": "a key left on the floor, the door closed",
+          "hook": "One warning given. The door is closed now.",
+          "subline": "i will not be a lesson at my expense",
+          "cta": "",
+          "caption": "You have already had the conversation. The signs were not subtle — you just kept interpreting them as temporary.\n\nSo here is the warning, once, clearly, without drama: I am not a lesson. I am not a phase. I am not a mistake you get to study. I will not be the person who pays the tuition for your growth.\n\nThe key is on the floor and the door is closed, and this time there is no we-need-to-talk behind it. There is just the door.\n\nTo everyone who finally became the boundary: well done.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#boundaries",
+            "#leaving",
+            "#selfworth",
+            "#relationshiptruths"
+          ],
+          "image_prompt": "a single key lying in front of a simple closed door standing upright, its shadow small and soft, nothing else in the frame, isolated on plain white",
+          "category": "C",
+          "_source": "C"
+        },
+        "score": -220,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "similar to A-02 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "similar to B-02 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "similar to C-01 (sim=1.00)",
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "similar to D-01 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -230,
+            "A-06"
+          ],
+          [
+            -230,
+            "A-07"
+          ],
+          [
+            -230,
+            "A-08"
+          ],
+          [
+            -230,
+            "A-09"
+          ],
+          [
+            -230,
+            "A-10"
+          ],
+          [
+            -230,
+            "A-11"
+          ],
+          [
+            -230,
+            "A-12"
+          ],
+          [
+            -230,
+            "A-13"
+          ],
+          [
+            -230,
+            "A-14"
+          ],
+          [
+            -230,
+            "A-15"
+          ],
+          [
+            -230,
+            "A-16"
+          ],
+          [
+            -230,
+            "B-06"
+          ],
+          [
+            -230,
+            "B-07"
+          ],
+          [
+            -230,
+            "B-08"
+          ],
+          [
+            -230,
+            "B-09"
+          ],
+          [
+            -230,
+            "B-10"
+          ],
+          [
+            -230,
+            "B-11"
+          ],
+          [
+            -230,
+            "B-12"
+          ],
+          [
+            -230,
+            "B-13"
+          ],
+          [
+            -230,
+            "B-14"
+          ],
+          [
+            -230,
+            "B-15"
+          ],
+          [
+            -230,
+            "B-16"
+          ],
+          [
+            -220,
+            "C-02"
+          ],
+          [
+            -220,
+            "C-06"
+          ],
+          [
+            -220,
+            "C-07"
+          ],
+          [
+            -220,
+            "C-08"
+          ],
+          [
+            -220,
+            "C-09"
+          ],
+          [
+            -220,
+            "C-10"
+          ],
+          [
+            -220,
+            "C-11"
+          ],
+          [
+            -220,
+            "C-12"
+          ],
+          [
+            -220,
+            "C-13"
+          ],
+          [
+            -220,
+            "C-14"
+          ],
+          [
+            -220,
+            "C-15"
+          ],
+          [
+            -220,
+            "C-16"
+          ],
+          [
+            -220,
+            "D-02"
+          ],
+          [
+            -220,
+            "D-06"
+          ],
+          [
+            -220,
+            "D-07"
+          ],
+          [
+            -220,
+            "D-08"
+          ],
+          [
+            -220,
+            "D-09"
+          ],
+          [
+            -220,
+            "D-10"
+          ],
+          [
+            -220,
+            "D-11"
+          ],
+          [
+            -220,
+            "D-12"
+          ],
+          [
+            -220,
+            "D-13"
+          ],
+          [
+            -220,
+            "D-14"
+          ],
+          [
+            -220,
+            "D-15"
+          ],
+          [
+            -220,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-12T03:40:52.870271+05:30",
+          "msg": "selected C-02 (cat C / formula 1: Blunt ultimatum, rejections=18)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-12T03:40:58.610770+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 161.0 < 190); subject reaches into the text zone (top edge at 12% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-12T03:41:18.861353+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 20"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-12T03:41:58.506979+05:30",
+          "msg": "attempt 3 failed: base image failed QC: background not off-white (avg corner luminance 138.0 < 190); subject reaches into the text zone (top edge at 7% of frame, must be <= 42%);"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-12T03:42:51.641010+05:30",
+          "msg": "attempt 4 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-12T03:44:02.151387+05:30",
+          "msg": "attempt 5 failed: base image failed QC: background not off-white (avg corner luminance 144.0 < 190); subject reaches into the text zone (top edge at 11% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-12T03:45:30.505525+05:30",
+          "msg": "attempt 6 failed: base image failed QC: subject reaches into the text zone (top edge at 13% of frame, must be <= 42%); subject too tall (76% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-12T03:47:12.749807+05:30",
+          "msg": "attempt 7 failed: base image failed QC: background not off-white (avg corner luminance 130.0 < 190)"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 161.0 < 190); subject reaches into the text zone (top edge at 12% of frame, must be <= 42%); subject too tall (87% of frame height, must be <= 58%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 20s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: base image failed QC: background not off-white (avg corner luminance 138.0 < 190); subject reaches into the text zone (top edge at 7% of frame, must be <= 42%); subject too tall (92% of frame height, must be <= 58%)",
+        "image attempt 4: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 5: base image failed QC: background not off-white (avg corner luminance 144.0 < 190); subject reaches into the text zone (top edge at 11% of frame, must be <= 42%); subject too tall (88% of frame height, must be <= 58%)",
+        "image attempt 6: base image failed QC: subject reaches into the text zone (top edge at 13% of frame, must be <= 42%); subject too tall (76% of frame height, must be <= 58%)",
+        "image attempt 7: base image failed QC: background not off-white (avg corner luminance 130.0 < 190)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
