@@ -28521,6 +28521,424 @@
         "image attempt 7: base image failed QC: background not off-white (avg corner luminance 130.0 < 190)"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261213-001",
+      "date": "2026-12-13",
+      "created": "2026-12-13T02:25:00.717911+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "D-02",
+        "formula": 5,
+        "emotional_core": "quiet presence as a vibe",
+        "visual_concept": "an open book with a bookmark and a tiny moth",
+        "physical_action": "a moth resting on an open page",
+        "hook": "Your vibe is a library, not a billboard.",
+        "subline": "quiet, but everyone finds something",
+        "cta": "",
+        "caption": "Some people are a stadium. Loud, bright, everyone sees the same show.\n\nYou are a library. Quieter at the door, but walk in and every person finds a different shelf — a joke that is only for them, a silence that is only for them, a sentence they will carry for years.\n\nYou do not perform. You are stocked. And the people who find their thing? They do not leave. They become regulars.\n\nWhat is the shelf you would put yourself on?",
+        "hashtags": [
+          "#wordsforbeing",
+          "#quietvibes",
+          "#personality",
+          "#lovequotes",
+          "#relatable"
+        ],
+        "image_prompt": "a small open book on a plain surface with a single bookmark, a tiny moth resting on one corner of the page",
+        "category": "D"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "D-02",
+          "formula": 5,
+          "emotional_core": "quiet presence as a vibe",
+          "visual_concept": "an open book with a bookmark and a tiny moth",
+          "physical_action": "a moth resting on an open page",
+          "hook": "Your vibe is a library, not a billboard.",
+          "subline": "quiet, but everyone finds something",
+          "cta": "",
+          "caption": "Some people are a stadium. Loud, bright, everyone sees the same show.\n\nYou are a library. Quieter at the door, but walk in and every person finds a different shelf — a joke that is only for them, a silence that is only for them, a sentence they will carry for years.\n\nYou do not perform. You are stocked. And the people who find their thing? They do not leave. They become regulars.\n\nWhat is the shelf you would put yourself on?",
+          "hashtags": [
+            "#wordsforbeing",
+            "#quietvibes",
+            "#personality",
+            "#lovequotes",
+            "#relatable"
+          ],
+          "image_prompt": "a small open book on a plain surface with a single bookmark, a tiny moth resting on one corner of the page",
+          "category": "D",
+          "_source": "D"
+        },
+        "score": -220,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "similar to A-02 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "similar to B-02 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "similar to C-02 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "similar to D-01 (sim=1.00)",
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -230,
+            "A-03"
+          ],
+          [
+            -230,
+            "A-06"
+          ],
+          [
+            -230,
+            "A-07"
+          ],
+          [
+            -230,
+            "A-08"
+          ],
+          [
+            -230,
+            "A-09"
+          ],
+          [
+            -230,
+            "A-10"
+          ],
+          [
+            -230,
+            "A-11"
+          ],
+          [
+            -230,
+            "A-12"
+          ],
+          [
+            -230,
+            "A-13"
+          ],
+          [
+            -230,
+            "A-14"
+          ],
+          [
+            -230,
+            "A-15"
+          ],
+          [
+            -230,
+            "A-16"
+          ],
+          [
+            -230,
+            "B-06"
+          ],
+          [
+            -230,
+            "B-07"
+          ],
+          [
+            -230,
+            "B-08"
+          ],
+          [
+            -230,
+            "B-09"
+          ],
+          [
+            -230,
+            "B-10"
+          ],
+          [
+            -230,
+            "B-11"
+          ],
+          [
+            -230,
+            "B-12"
+          ],
+          [
+            -230,
+            "B-13"
+          ],
+          [
+            -230,
+            "B-14"
+          ],
+          [
+            -230,
+            "B-15"
+          ],
+          [
+            -230,
+            "B-16"
+          ],
+          [
+            -230,
+            "C-06"
+          ],
+          [
+            -230,
+            "C-07"
+          ],
+          [
+            -230,
+            "C-08"
+          ],
+          [
+            -230,
+            "C-09"
+          ],
+          [
+            -230,
+            "C-10"
+          ],
+          [
+            -230,
+            "C-11"
+          ],
+          [
+            -230,
+            "C-12"
+          ],
+          [
+            -230,
+            "C-13"
+          ],
+          [
+            -230,
+            "C-14"
+          ],
+          [
+            -230,
+            "C-15"
+          ],
+          [
+            -230,
+            "C-16"
+          ],
+          [
+            -220,
+            "D-02"
+          ],
+          [
+            -220,
+            "D-06"
+          ],
+          [
+            -220,
+            "D-07"
+          ],
+          [
+            -220,
+            "D-08"
+          ],
+          [
+            -220,
+            "D-09"
+          ],
+          [
+            -220,
+            "D-10"
+          ],
+          [
+            -220,
+            "D-11"
+          ],
+          [
+            -220,
+            "D-12"
+          ],
+          [
+            -220,
+            "D-13"
+          ],
+          [
+            -220,
+            "D-14"
+          ],
+          [
+            -220,
+            "D-15"
+          ],
+          [
+            -220,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-13T02:25:00.749757+05:30",
+          "msg": "selected D-02 (cat D / formula 5: One-line metaphor, rejections=18)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-13T02:25:05.461454+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 29.0 < 190); subject too high in frame (top-zone subject fraction 0.678 > 0.07); subject re"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-13T02:25:25.633781+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 21"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-13T02:26:10.961821+05:30",
+          "msg": "attempt 3 failed: base image failed QC: subject reaches into the text zone (top edge at 7% of frame, must be <= 42%); subject too tall (90% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-13T02:27:10.028616+05:30",
+          "msg": "attempt 4 failed: base image failed QC: subject reaches into the text zone (top edge at 9% of frame, must be <= 42%); subject too tall (88% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-13T02:28:25.073547+05:30",
+          "msg": "attempt 5 failed: base image failed QC: subject reaches into the text zone (top edge at 22% of frame, must be <= 42%); subject too tall (77% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-13T02:29:49.597937+05:30",
+          "msg": "attempt 6 failed: base image failed QC: background not off-white (avg corner luminance 19.0 < 190); subject reaches into the text zone (top edge at 0% of frame, must be <= 42%); "
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-13T02:31:30.076549+05:30",
+          "msg": "attempt 7 failed: base image failed QC: background not off-white (avg corner luminance 175.0 < 190); subject reaches into the text zone (top edge at 0% of frame, must be <= 42%);"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 29.0 < 190); subject too high in frame (top-zone subject fraction 0.678 > 0.07); subject reaches into the text zone (top edge at 0% of frame, must be <= 42%); subject too tall (100% of frame height, must be <= 58%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per IP. Retry after 21s, or get unlimited images with a Pollinations API key at https",
+        "image attempt 3: base image failed QC: subject reaches into the text zone (top edge at 7% of frame, must be <= 42%); subject too tall (90% of frame height, must be <= 58%)",
+        "image attempt 4: base image failed QC: subject reaches into the text zone (top edge at 9% of frame, must be <= 42%); subject too tall (88% of frame height, must be <= 58%)",
+        "image attempt 5: base image failed QC: subject reaches into the text zone (top edge at 22% of frame, must be <= 42%); subject too tall (77% of frame height, must be <= 58%)",
+        "image attempt 6: base image failed QC: background not off-white (avg corner luminance 19.0 < 190); subject reaches into the text zone (top edge at 0% of frame, must be <= 42%); subject too tall (100% of frame height, must be <= 58%)",
+        "image attempt 7: base image failed QC: background not off-white (avg corner luminance 175.0 < 190); subject reaches into the text zone (top edge at 0% of frame, must be <= 42%); subject too tall (99% of frame height, must be <= 58%)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
