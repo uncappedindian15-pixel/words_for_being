@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T02:31:30.095379+05:30",
-  "count": 92,
+  "updated": "2026-12-14T01:37:29.867488+05:30",
+  "count": 93,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -737,6 +737,14 @@
       "category": "D",
       "formula": 5,
       "hook": "Your vibe is a library, not a billboard."
+    },
+    {
+      "post_id": "wfB-20261214-001",
+      "date": "2026-12-14",
+      "status": "READY_TO_PUBLISH",
+      "category": "A",
+      "formula": 8,
+      "hook": "To you waiting for ready: paint anyway."
     }
   ]
 }
