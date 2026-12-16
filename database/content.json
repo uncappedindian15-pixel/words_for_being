@@ -29783,6 +29783,424 @@
         "image attempt 7: base image failed QC: provider watermark detected in bottom-right zone"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261216-001",
+      "date": "2026-12-16",
+      "created": "2026-12-16T06:54:48.959963+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "C-03",
+        "formula": 8,
+        "emotional_core": "naming the pattern",
+        "visual_concept": "repeated loops on a page, one circled in red",
+        "physical_action": "a red circle around one repeated loop",
+        "hook": "To the one who calls me dramatic:",
+        "subline": "the pattern was your handwriting",
+        "cta": "",
+        "caption": "There is a specific trick: you repeat the same behaviour until the person describing it sounds like the problem.\n\nLate again — you are so dramatic. Unkind again — you are so sensitive. It works, for a while.\n\nBut I have read the handwriting. I have seen the loops. The pattern was yours, it is always been yours, and naming it is not drama — it is just literacy.\n\nYou were never too much. You were just seen.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#toxicrelationships",
+          "#gaslighting",
+          "#redflags",
+          "#realtalk"
+        ],
+        "image_prompt": "a sheet of paper with repeated neat loops drawn in ink, a red pen circling one single loop, on a plain surface",
+        "category": "C"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "C-03",
+          "formula": 8,
+          "emotional_core": "naming the pattern",
+          "visual_concept": "repeated loops on a page, one circled in red",
+          "physical_action": "a red circle around one repeated loop",
+          "hook": "To the one who calls me dramatic:",
+          "subline": "the pattern was your handwriting",
+          "cta": "",
+          "caption": "There is a specific trick: you repeat the same behaviour until the person describing it sounds like the problem.\n\nLate again — you are so dramatic. Unkind again — you are so sensitive. It works, for a while.\n\nBut I have read the handwriting. I have seen the loops. The pattern was yours, it is always been yours, and naming it is not drama — it is just literacy.\n\nYou were never too much. You were just seen.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#toxicrelationships",
+            "#gaslighting",
+            "#redflags",
+            "#realtalk"
+          ],
+          "image_prompt": "a sheet of paper with repeated neat loops drawn in ink, a red pen circling one single loop, on a plain surface",
+          "category": "C",
+          "_source": "C"
+        },
+        "score": -230,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "similar to A-03 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "similar to B-03 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "similar to C-02 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "similar to D-02 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -240,
+            "A-06"
+          ],
+          [
+            -240,
+            "A-07"
+          ],
+          [
+            -240,
+            "A-08"
+          ],
+          [
+            -240,
+            "A-09"
+          ],
+          [
+            -240,
+            "A-10"
+          ],
+          [
+            -240,
+            "A-11"
+          ],
+          [
+            -240,
+            "A-12"
+          ],
+          [
+            -240,
+            "A-13"
+          ],
+          [
+            -240,
+            "A-14"
+          ],
+          [
+            -240,
+            "A-15"
+          ],
+          [
+            -240,
+            "A-16"
+          ],
+          [
+            -240,
+            "B-06"
+          ],
+          [
+            -240,
+            "B-07"
+          ],
+          [
+            -240,
+            "B-08"
+          ],
+          [
+            -240,
+            "B-09"
+          ],
+          [
+            -240,
+            "B-10"
+          ],
+          [
+            -240,
+            "B-11"
+          ],
+          [
+            -240,
+            "B-12"
+          ],
+          [
+            -240,
+            "B-13"
+          ],
+          [
+            -240,
+            "B-14"
+          ],
+          [
+            -240,
+            "B-15"
+          ],
+          [
+            -240,
+            "B-16"
+          ],
+          [
+            -230,
+            "C-03"
+          ],
+          [
+            -230,
+            "C-06"
+          ],
+          [
+            -230,
+            "C-07"
+          ],
+          [
+            -230,
+            "C-08"
+          ],
+          [
+            -230,
+            "C-09"
+          ],
+          [
+            -230,
+            "C-10"
+          ],
+          [
+            -230,
+            "C-11"
+          ],
+          [
+            -230,
+            "C-12"
+          ],
+          [
+            -230,
+            "C-13"
+          ],
+          [
+            -230,
+            "C-14"
+          ],
+          [
+            -230,
+            "C-15"
+          ],
+          [
+            -230,
+            "C-16"
+          ],
+          [
+            -230,
+            "D-03"
+          ],
+          [
+            -230,
+            "D-06"
+          ],
+          [
+            -230,
+            "D-07"
+          ],
+          [
+            -230,
+            "D-08"
+          ],
+          [
+            -230,
+            "D-09"
+          ],
+          [
+            -230,
+            "D-10"
+          ],
+          [
+            -230,
+            "D-11"
+          ],
+          [
+            -230,
+            "D-12"
+          ],
+          [
+            -230,
+            "D-13"
+          ],
+          [
+            -230,
+            "D-14"
+          ],
+          [
+            -230,
+            "D-15"
+          ],
+          [
+            -230,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-16T06:54:48.995729+05:30",
+          "msg": "selected C-03 (cat C / formula 8: Direct address, rejections=18)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T06:55:00.813700+05:30",
+          "msg": "attempt 1 failed: base image failed QC: subject reaches into the text zone (top edge at 19% of frame, must be <= 42%); subject too tall (60% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T06:55:21.021718+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry aft"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T06:56:08.148286+05:30",
+          "msg": "attempt 3 failed: base image failed QC: subject reaches into the text zone (top edge at 25% of frame, must be <= 42%); subject too tall (70% of frame height, must be <= 58%); ima"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T06:57:09.840036+05:30",
+          "msg": "attempt 4 failed: base image failed QC: subject reaches into the text zone (top edge at 21% of frame, must be <= 42%); subject too tall (79% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T06:58:26.663887+05:30",
+          "msg": "attempt 5 failed: base image failed QC: subject reaches into the text zone (top edge at 21% of frame, must be <= 42%); subject too tall (71% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T06:59:59.971780+05:30",
+          "msg": "attempt 6 failed: base image failed QC: subject reaches into the text zone (top edge at 10% of frame, must be <= 42%); subject too tall (85% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T07:01:40.760544+05:30",
+          "msg": "attempt 7 failed: base image failed QC: background not off-white (avg corner luminance 155.0 < 190); subject reaches into the text zone (top edge at 23% of frame, must be <= 42%)"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: subject reaches into the text zone (top edge at 19% of frame, must be <= 42%); subject too tall (60% of frame height, must be <= 58%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 14s, or get unlimited images with a Pollinations API key at ",
+        "image attempt 3: base image failed QC: subject reaches into the text zone (top edge at 25% of frame, must be <= 42%); subject too tall (70% of frame height, must be <= 58%); image model appears to have drawn text (4 words by OCR)",
+        "image attempt 4: base image failed QC: subject reaches into the text zone (top edge at 21% of frame, must be <= 42%); subject too tall (79% of frame height, must be <= 58%)",
+        "image attempt 5: base image failed QC: subject reaches into the text zone (top edge at 21% of frame, must be <= 42%); subject too tall (71% of frame height, must be <= 58%)",
+        "image attempt 6: base image failed QC: subject reaches into the text zone (top edge at 10% of frame, must be <= 42%); subject too tall (85% of frame height, must be <= 58%)",
+        "image attempt 7: base image failed QC: background not off-white (avg corner luminance 155.0 < 190); subject reaches into the text zone (top edge at 23% of frame, must be <= 42%); subject too tall (67% of frame height, must be <= 58%)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
