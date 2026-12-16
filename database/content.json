@@ -30189,6 +30189,48 @@
           "ok": false,
           "ts": "2026-12-16T07:01:40.760544+05:30",
           "msg": "attempt 7 failed: base image failed QC: background not off-white (avg corner luminance 155.0 < 190); subject reaches into the text zone (top edge at 23% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T21:40:12.361069+05:30",
+          "msg": "attempt 1 failed: base image failed QC: subject reaches into the text zone (top edge at 19% of frame, must be <= 42%); subject too tall (60% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T21:40:43.566607+05:30",
+          "msg": "attempt 2 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.075 > 0.07); subject reaches into the text zone (top edge at 13% of frame, must be "
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T21:41:27.890242+05:30",
+          "msg": "attempt 3 failed: base image failed QC: subject reaches into the text zone (top edge at 25% of frame, must be <= 42%); subject too tall (70% of frame height, must be <= 58%); ima"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T21:42:24.143045+05:30",
+          "msg": "attempt 4 failed: base image failed QC: subject reaches into the text zone (top edge at 21% of frame, must be <= 42%); subject too tall (79% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T21:43:35.508288+05:30",
+          "msg": "attempt 5 failed: base image failed QC: subject reaches into the text zone (top edge at 21% of frame, must be <= 42%); subject too tall (71% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T21:45:01.835069+05:30",
+          "msg": "attempt 6 failed: base image failed QC: subject reaches into the text zone (top edge at 10% of frame, must be <= 42%); subject too tall (85% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-16T21:46:38.304770+05:30",
+          "msg": "attempt 7 failed: base image failed QC: background not off-white (avg corner luminance 155.0 < 190); subject reaches into the text zone (top edge at 23% of frame, must be <= 42%)"
         }
       ],
       "errors": [
@@ -30198,9 +30240,16 @@
         "image attempt 4: base image failed QC: subject reaches into the text zone (top edge at 21% of frame, must be <= 42%); subject too tall (79% of frame height, must be <= 58%)",
         "image attempt 5: base image failed QC: subject reaches into the text zone (top edge at 21% of frame, must be <= 42%); subject too tall (71% of frame height, must be <= 58%)",
         "image attempt 6: base image failed QC: subject reaches into the text zone (top edge at 10% of frame, must be <= 42%); subject too tall (85% of frame height, must be <= 58%)",
+        "image attempt 7: base image failed QC: background not off-white (avg corner luminance 155.0 < 190); subject reaches into the text zone (top edge at 23% of frame, must be <= 42%); subject too tall (67% of frame height, must be <= 58%)",
+        "image attempt 1: base image failed QC: subject reaches into the text zone (top edge at 19% of frame, must be <= 42%); subject too tall (60% of frame height, must be <= 58%)",
+        "image attempt 2: base image failed QC: subject too high in frame (top-zone subject fraction 0.075 > 0.07); subject reaches into the text zone (top edge at 13% of frame, must be <= 42%)",
+        "image attempt 3: base image failed QC: subject reaches into the text zone (top edge at 25% of frame, must be <= 42%); subject too tall (70% of frame height, must be <= 58%); image model appears to have drawn text (4 words by OCR)",
+        "image attempt 4: base image failed QC: subject reaches into the text zone (top edge at 21% of frame, must be <= 42%); subject too tall (79% of frame height, must be <= 58%)",
+        "image attempt 5: base image failed QC: subject reaches into the text zone (top edge at 21% of frame, must be <= 42%); subject too tall (71% of frame height, must be <= 58%)",
+        "image attempt 6: base image failed QC: subject reaches into the text zone (top edge at 10% of frame, must be <= 42%); subject too tall (85% of frame height, must be <= 58%)",
         "image attempt 7: base image failed QC: background not off-white (avg corner luminance 155.0 < 190); subject reaches into the text zone (top edge at 23% of frame, must be <= 42%); subject too tall (67% of frame height, must be <= 58%)"
       ],
-      "retries_total": 7
+      "retries_total": 14
     }
   ],
   "meta": {
