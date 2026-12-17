@@ -30250,6 +30250,447 @@
         "image attempt 7: base image failed QC: background not off-white (avg corner luminance 155.0 < 190); subject reaches into the text zone (top edge at 23% of frame, must be <= 42%); subject too tall (67% of frame height, must be <= 58%)"
       ],
       "retries_total": 14
+    },
+    {
+      "post_id": "wfB-20261217-001",
+      "date": "2026-12-17",
+      "created": "2026-12-17T17:18:44.566887+05:30",
+      "status": "READY_TO_PUBLISH",
+      "concept": {
+        "id": "D-03",
+        "formula": 1,
+        "emotional_core": "3 percent battery mode",
+        "visual_concept": "a battery icon at 3 percent, one glowing sliver",
+        "physical_action": "one last sliver holding the charge",
+        "hook": "I am not lazy. I am on 3%.",
+        "subline": "the sliver is still working",
+        "cta": "",
+        "caption": "Let me be clear: I am not lazy. I am on energy-saving mode, and the battery is at 3 percent.\n\nThere is a difference. Lazy is a choice. 3 percent is a condition.\n\nThe screen is dim, the background apps are closed, the social-battery service has been moved to the cloud for the weekend, and the single glowing sliver at the end is doing its absolute best to hold the charge.\n\nDo not ask for a presentation right now. Do ask for chai. The chai is at 100 percent.\n\nWhat is your current percentage? Be honest.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#relatable",
+          "#energy",
+          "#everydaylife",
+          "#humor"
+        ],
+        "image_prompt": "a simple battery icon at 3 percent with one small pale sliver at the end, on a plain surface, minimal shapes",
+        "category": "D"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "D-03",
+          "formula": 1,
+          "emotional_core": "3 percent battery mode",
+          "visual_concept": "a battery icon at 3 percent, one glowing sliver",
+          "physical_action": "one last sliver holding the charge",
+          "hook": "I am not lazy. I am on 3%.",
+          "subline": "the sliver is still working",
+          "cta": "",
+          "caption": "Let me be clear: I am not lazy. I am on energy-saving mode, and the battery is at 3 percent.\n\nThere is a difference. Lazy is a choice. 3 percent is a condition.\n\nThe screen is dim, the background apps are closed, the social-battery service has been moved to the cloud for the weekend, and the single glowing sliver at the end is doing its absolute best to hold the charge.\n\nDo not ask for a presentation right now. Do ask for chai. The chai is at 100 percent.\n\nWhat is your current percentage? Be honest.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#relatable",
+            "#energy",
+            "#everydaylife",
+            "#humor"
+          ],
+          "image_prompt": "a simple battery icon at 3 percent with one small pale sliver at the end, on a plain surface, minimal shapes",
+          "category": "D",
+          "_source": "D"
+        },
+        "score": -230,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "similar to A-03 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "similar to B-03 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "similar to C-03 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "similar to D-02 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -240,
+            "A-04"
+          ],
+          [
+            -240,
+            "A-06"
+          ],
+          [
+            -240,
+            "A-07"
+          ],
+          [
+            -240,
+            "A-08"
+          ],
+          [
+            -240,
+            "A-09"
+          ],
+          [
+            -240,
+            "A-10"
+          ],
+          [
+            -240,
+            "A-11"
+          ],
+          [
+            -240,
+            "A-12"
+          ],
+          [
+            -240,
+            "A-13"
+          ],
+          [
+            -240,
+            "A-14"
+          ],
+          [
+            -240,
+            "A-15"
+          ],
+          [
+            -240,
+            "A-16"
+          ],
+          [
+            -240,
+            "B-06"
+          ],
+          [
+            -240,
+            "B-07"
+          ],
+          [
+            -240,
+            "B-08"
+          ],
+          [
+            -240,
+            "B-09"
+          ],
+          [
+            -240,
+            "B-10"
+          ],
+          [
+            -240,
+            "B-11"
+          ],
+          [
+            -240,
+            "B-12"
+          ],
+          [
+            -240,
+            "B-13"
+          ],
+          [
+            -240,
+            "B-14"
+          ],
+          [
+            -240,
+            "B-15"
+          ],
+          [
+            -240,
+            "B-16"
+          ],
+          [
+            -240,
+            "C-06"
+          ],
+          [
+            -240,
+            "C-07"
+          ],
+          [
+            -240,
+            "C-08"
+          ],
+          [
+            -240,
+            "C-09"
+          ],
+          [
+            -240,
+            "C-10"
+          ],
+          [
+            -240,
+            "C-11"
+          ],
+          [
+            -240,
+            "C-12"
+          ],
+          [
+            -240,
+            "C-13"
+          ],
+          [
+            -240,
+            "C-14"
+          ],
+          [
+            -240,
+            "C-15"
+          ],
+          [
+            -240,
+            "C-16"
+          ],
+          [
+            -230,
+            "D-03"
+          ],
+          [
+            -230,
+            "D-06"
+          ],
+          [
+            -230,
+            "D-07"
+          ],
+          [
+            -230,
+            "D-08"
+          ],
+          [
+            -230,
+            "D-09"
+          ],
+          [
+            -230,
+            "D-10"
+          ],
+          [
+            -230,
+            "D-11"
+          ],
+          [
+            -230,
+            "D-12"
+          ],
+          [
+            -230,
+            "D-13"
+          ],
+          [
+            -230,
+            "D-14"
+          ],
+          [
+            -230,
+            "D-15"
+          ],
+          [
+            -230,
+            "D-16"
+          ]
+        ]
+      },
+      "image": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261217-001-base.jpg",
+        "final_path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261217-001.jpg",
+        "provider": "pollinations",
+        "retries": 2,
+        "bg_luminance_avg": 248.0,
+        "bg_corners": [
+          252.0,
+          248.0,
+          248.0,
+          252.0
+        ],
+        "subject_top_frac": 0.0,
+        "subject_bbox_top_frac": 1.0,
+        "subject_bbox_height_frac": 0.0,
+        "ocr_words": 0,
+        "watermark_zone_words": 0
+      },
+      "video": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/videos/wfB-20261217-001.mp4",
+        "duration": 5.0,
+        "width": 1080,
+        "height": 1920,
+        "vcodec": "h264",
+        "acodec": "aac",
+        "size_mb": 0.15
+      },
+      "caption": {
+        "path": "/home/runner/work/words_for_being/words_for_being/captions/wfB-20261217-001.txt",
+        "text": "Let me be clear: I am not lazy. I am on energy-saving mode, and the battery is at 3 percent.\n\nThere is a difference. Lazy is a choice. 3 percent is a condition.\n\nThe screen is dim, the background apps are closed, the social-battery service has been moved to the cloud for the weekend, and the single glowing sliver at the end is doing its absolute best to hold the charge.\n\nDo not ask for a presentation right now. Do ask for chai. The chai is at 100 percent.\n\nWhat is your current percentage? Be honest.\n\n#wordsforbeing #relatable #energy #everydaylife #humor"
+      },
+      "quality": {
+        "content": "PASS",
+        "base_image": 248.0,
+        "ocr_words": 0,
+        "video": 5.0,
+        "checked_at": "2026-12-17T17:19:54.541935+05:30"
+      },
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-17T17:18:44.593080+05:30",
+          "msg": "selected D-03 (cat D / formula 1: Blunt ultimatum, rejections=18)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-17T17:18:46.944767+05:30",
+          "msg": "attempt 1 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-17T17:19:07.201203+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry aft"
+        },
+        {
+          "stage": "image",
+          "ok": true,
+          "ts": "2026-12-17T17:19:52.545932+05:30",
+          "msg": "image ready (retries=2, bg=248.0, ocr_words=0)"
+        },
+        {
+          "stage": "video",
+          "ok": true,
+          "ts": "2026-12-17T17:19:54.523843+05:30",
+          "msg": "video ready: 5.0s 1080x1920 0.15MB"
+        },
+        {
+          "stage": "caption",
+          "ok": true,
+          "ts": "2026-12-17T17:19:54.541947+05:30",
+          "msg": "caption ready (560 chars)"
+        },
+        {
+          "stage": "publish",
+          "ok": true,
+          "ts": "2026-12-17T17:19:54.559057+05:30",
+          "msg": "SAFE MODE: waiting for human review before publishing"
+        }
+      ],
+      "errors": [
+        "image attempt 1: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 23s, or get unlimited images with a Pollinations API key at "
+      ],
+      "retries_total": 2
     }
   ],
   "meta": {
