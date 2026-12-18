@@ -30691,6 +30691,424 @@
         "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 23s, or get unlimited images with a Pollinations API key at "
       ],
       "retries_total": 2
+    },
+    {
+      "post_id": "wfB-20261218-001",
+      "date": "2026-12-18",
+      "created": "2026-12-18T16:59:22.965744+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "A-04",
+        "formula": 3,
+        "emotional_core": "apologising for existence, then stopping",
+        "visual_concept": "a coat laid flat on the floor, taking up space",
+        "physical_action": "a coat laid out full-size on the floor",
+        "hook": "i stopped apologising for taking up space.",
+        "subline": "this coat is taking it. no apology.",
+        "cta": "",
+        "caption": "Funny how we rehearse sorry more than we rehearse our own sentences.\n\nI have been shrinking my volume, my wants, my footprint, and calling it kindness. Turns out it was fear with good manners.\n\nToday the coat goes on the floor, full size, right in the middle. You do not owe anyone a smaller version of yourself.\n\nFollow @words.for.being — daily words for the person you are becoming.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#selfworth",
+          "#boundaries",
+          "#healingjourney",
+          "#selfcare"
+        ],
+        "image_prompt": "a light beige folded winter coat laid flat on a plain white floor in the centre of the frame, taking up space, nothing else around it",
+        "category": "A"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "A-04",
+          "formula": 3,
+          "emotional_core": "apologising for existence, then stopping",
+          "visual_concept": "a coat laid flat on the floor, taking up space",
+          "physical_action": "a coat laid out full-size on the floor",
+          "hook": "i stopped apologising for taking up space.",
+          "subline": "this coat is taking it. no apology.",
+          "cta": "",
+          "caption": "Funny how we rehearse sorry more than we rehearse our own sentences.\n\nI have been shrinking my volume, my wants, my footprint, and calling it kindness. Turns out it was fear with good manners.\n\nToday the coat goes on the floor, full size, right in the middle. You do not owe anyone a smaller version of yourself.\n\nFollow @words.for.being — daily words for the person you are becoming.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#selfworth",
+            "#boundaries",
+            "#healingjourney",
+            "#selfcare"
+          ],
+          "image_prompt": "a light beige folded winter coat laid flat on a plain white floor in the centre of the frame, taking up space, nothing else around it",
+          "category": "A",
+          "_source": "A"
+        },
+        "score": -240,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "similar to A-03 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "similar to B-03 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "similar to C-03 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "similar to D-03 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -240,
+            "A-04"
+          ],
+          [
+            -240,
+            "A-06"
+          ],
+          [
+            -240,
+            "A-07"
+          ],
+          [
+            -240,
+            "A-08"
+          ],
+          [
+            -240,
+            "A-09"
+          ],
+          [
+            -240,
+            "A-10"
+          ],
+          [
+            -240,
+            "A-11"
+          ],
+          [
+            -240,
+            "A-12"
+          ],
+          [
+            -240,
+            "A-13"
+          ],
+          [
+            -240,
+            "A-14"
+          ],
+          [
+            -240,
+            "A-15"
+          ],
+          [
+            -240,
+            "A-16"
+          ],
+          [
+            -240,
+            "B-04"
+          ],
+          [
+            -240,
+            "B-06"
+          ],
+          [
+            -240,
+            "B-07"
+          ],
+          [
+            -240,
+            "B-08"
+          ],
+          [
+            -240,
+            "B-09"
+          ],
+          [
+            -240,
+            "B-10"
+          ],
+          [
+            -240,
+            "B-11"
+          ],
+          [
+            -240,
+            "B-12"
+          ],
+          [
+            -240,
+            "B-13"
+          ],
+          [
+            -240,
+            "B-14"
+          ],
+          [
+            -240,
+            "B-15"
+          ],
+          [
+            -240,
+            "B-16"
+          ],
+          [
+            -240,
+            "C-06"
+          ],
+          [
+            -240,
+            "C-07"
+          ],
+          [
+            -240,
+            "C-08"
+          ],
+          [
+            -240,
+            "C-09"
+          ],
+          [
+            -240,
+            "C-10"
+          ],
+          [
+            -240,
+            "C-11"
+          ],
+          [
+            -240,
+            "C-12"
+          ],
+          [
+            -240,
+            "C-13"
+          ],
+          [
+            -240,
+            "C-14"
+          ],
+          [
+            -240,
+            "C-15"
+          ],
+          [
+            -240,
+            "C-16"
+          ],
+          [
+            -240,
+            "D-06"
+          ],
+          [
+            -240,
+            "D-07"
+          ],
+          [
+            -240,
+            "D-08"
+          ],
+          [
+            -240,
+            "D-09"
+          ],
+          [
+            -240,
+            "D-10"
+          ],
+          [
+            -240,
+            "D-11"
+          ],
+          [
+            -240,
+            "D-12"
+          ],
+          [
+            -240,
+            "D-13"
+          ],
+          [
+            -240,
+            "D-14"
+          ],
+          [
+            -240,
+            "D-15"
+          ],
+          [
+            -240,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-18T16:59:23.010558+05:30",
+          "msg": "selected A-04 (cat A / formula 3: Casual raw confession, rejections=18)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-18T16:59:25.983823+05:30",
+          "msg": "attempt 1 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-18T16:59:46.233202+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry aft"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-18T17:00:33.730113+05:30",
+          "msg": "attempt 3 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.215 > 0.07); subject reaches into the text zone (top edge at 4% of frame, must be <"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-18T17:01:25.212425+05:30",
+          "msg": "attempt 4 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-18T17:02:42.454195+05:30",
+          "msg": "attempt 5 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.183 > 0.07); subject reaches into the text zone (top edge at 6% of frame, must be <"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-18T17:04:15.362644+05:30",
+          "msg": "attempt 6 failed: base image failed QC: subject reaches into the text zone (top edge at 23% of frame, must be <= 42%); subject too tall (66% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-18T17:06:03.041798+05:30",
+          "msg": "attempt 7 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.089 > 0.07); subject reaches into the text zone (top edge at 15% of frame, must be "
+        }
+      ],
+      "errors": [
+        "image attempt 1: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 23s, or get unlimited images with a Pollinations API key at ",
+        "image attempt 3: base image failed QC: subject too high in frame (top-zone subject fraction 0.215 > 0.07); subject reaches into the text zone (top edge at 4% of frame, must be <= 42%); subject too tall (69% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 4: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 5: base image failed QC: subject too high in frame (top-zone subject fraction 0.183 > 0.07); subject reaches into the text zone (top edge at 6% of frame, must be <= 42%); subject too tall (91% of frame height, must be <= 58%)",
+        "image attempt 6: base image failed QC: subject reaches into the text zone (top edge at 23% of frame, must be <= 42%); subject too tall (66% of frame height, must be <= 58%)",
+        "image attempt 7: base image failed QC: subject too high in frame (top-zone subject fraction 0.089 > 0.07); subject reaches into the text zone (top edge at 15% of frame, must be <= 42%); subject too tall (76% of frame height, must be <= 58%)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {

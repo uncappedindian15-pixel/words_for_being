@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-17T17:19:54.574802+05:30",
-  "count": 96,
+  "updated": "2026-12-18T17:06:03.066209+05:30",
+  "count": 97,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -769,6 +769,14 @@
       "category": "D",
       "formula": 1,
       "hook": "I am not lazy. I am on 3%."
+    },
+    {
+      "post_id": "wfB-20261218-001",
+      "date": "2026-12-18",
+      "status": "FAILED",
+      "category": "A",
+      "formula": 3,
+      "hook": "i stopped apologising for taking up space."
     }
   ]
 }
