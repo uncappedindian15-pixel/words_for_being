@@ -31109,6 +31109,461 @@
         "image attempt 7: base image failed QC: subject too high in frame (top-zone subject fraction 0.089 > 0.07); subject reaches into the text zone (top edge at 15% of frame, must be <= 42%); subject too tall (76% of frame height, must be <= 58%)"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261219-001",
+      "date": "2026-12-19",
+      "created": "2026-12-19T16:24:20.887115+05:30",
+      "status": "READY_TO_PUBLISH",
+      "concept": {
+        "id": "B-04",
+        "formula": 3,
+        "emotional_core": "loving across tenses",
+        "visual_concept": "a calendar page with three dates circled in three colours",
+        "physical_action": "three dates circled on one calendar page",
+        "hook": "i love him past, present, and future.",
+        "subline": "every tense counts, even the rehearsed one",
+        "cta": "",
+        "caption": "I catch myself loving him in all three tenses at once.\n\nPast: the way he laughed at my bad joke in 2019. Present: the way he steals the blanket and apologises with breakfast. Future: the kitchen we will never finish renovating, the trips we will finally take.\n\nMost people only love in the present tense. You cannot. That is the problem, and it is the gift.\n\nWhich tense are you stuck in today?",
+        "hashtags": [
+          "#wordsforbeing",
+          "#couples",
+          "#lovestory",
+          "#longdistance",
+          "#relationshipgoals"
+        ],
+        "image_prompt": "a single calendar page lying flat with three dates circled in three different coloured pens, a small heart drawn in the corner",
+        "category": "B"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "B-04",
+          "formula": 3,
+          "emotional_core": "loving across tenses",
+          "visual_concept": "a calendar page with three dates circled in three colours",
+          "physical_action": "three dates circled on one calendar page",
+          "hook": "i love him past, present, and future.",
+          "subline": "every tense counts, even the rehearsed one",
+          "cta": "",
+          "caption": "I catch myself loving him in all three tenses at once.\n\nPast: the way he laughed at my bad joke in 2019. Present: the way he steals the blanket and apologises with breakfast. Future: the kitchen we will never finish renovating, the trips we will finally take.\n\nMost people only love in the present tense. You cannot. That is the problem, and it is the gift.\n\nWhich tense are you stuck in today?",
+          "hashtags": [
+            "#wordsforbeing",
+            "#couples",
+            "#lovestory",
+            "#longdistance",
+            "#relationshipgoals"
+          ],
+          "image_prompt": "a single calendar page lying flat with three dates circled in three different coloured pens, a small heart drawn in the corner",
+          "category": "B",
+          "_source": "B"
+        },
+        "score": -240,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "similar to A-04 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "similar to B-03 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "similar to C-03 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "similar to D-03 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -250,
+            "A-06"
+          ],
+          [
+            -250,
+            "A-07"
+          ],
+          [
+            -250,
+            "A-08"
+          ],
+          [
+            -250,
+            "A-09"
+          ],
+          [
+            -250,
+            "A-10"
+          ],
+          [
+            -250,
+            "A-11"
+          ],
+          [
+            -250,
+            "A-12"
+          ],
+          [
+            -250,
+            "A-13"
+          ],
+          [
+            -250,
+            "A-14"
+          ],
+          [
+            -250,
+            "A-15"
+          ],
+          [
+            -250,
+            "A-16"
+          ],
+          [
+            -240,
+            "B-04"
+          ],
+          [
+            -240,
+            "B-06"
+          ],
+          [
+            -240,
+            "B-07"
+          ],
+          [
+            -240,
+            "B-08"
+          ],
+          [
+            -240,
+            "B-09"
+          ],
+          [
+            -240,
+            "B-10"
+          ],
+          [
+            -240,
+            "B-11"
+          ],
+          [
+            -240,
+            "B-12"
+          ],
+          [
+            -240,
+            "B-13"
+          ],
+          [
+            -240,
+            "B-14"
+          ],
+          [
+            -240,
+            "B-15"
+          ],
+          [
+            -240,
+            "B-16"
+          ],
+          [
+            -240,
+            "C-04"
+          ],
+          [
+            -240,
+            "C-06"
+          ],
+          [
+            -240,
+            "C-07"
+          ],
+          [
+            -240,
+            "C-08"
+          ],
+          [
+            -240,
+            "C-09"
+          ],
+          [
+            -240,
+            "C-10"
+          ],
+          [
+            -240,
+            "C-11"
+          ],
+          [
+            -240,
+            "C-12"
+          ],
+          [
+            -240,
+            "C-13"
+          ],
+          [
+            -240,
+            "C-14"
+          ],
+          [
+            -240,
+            "C-15"
+          ],
+          [
+            -240,
+            "C-16"
+          ],
+          [
+            -240,
+            "D-06"
+          ],
+          [
+            -240,
+            "D-07"
+          ],
+          [
+            -240,
+            "D-08"
+          ],
+          [
+            -240,
+            "D-09"
+          ],
+          [
+            -240,
+            "D-10"
+          ],
+          [
+            -240,
+            "D-11"
+          ],
+          [
+            -240,
+            "D-12"
+          ],
+          [
+            -240,
+            "D-13"
+          ],
+          [
+            -240,
+            "D-14"
+          ],
+          [
+            -240,
+            "D-15"
+          ],
+          [
+            -240,
+            "D-16"
+          ]
+        ]
+      },
+      "image": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261219-001-base.jpg",
+        "final_path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261219-001.jpg",
+        "provider": "pollinations",
+        "retries": 4,
+        "bg_luminance_avg": 233.0,
+        "bg_corners": [
+          246.0,
+          254.0,
+          233.0,
+          253.0
+        ],
+        "subject_top_frac": 0.002,
+        "subject_bbox_top_frac": 0.481,
+        "subject_bbox_height_frac": 0.428,
+        "ocr_words": 0,
+        "watermark_zone_words": 0
+      },
+      "video": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/videos/wfB-20261219-001.mp4",
+        "duration": 5.0,
+        "width": 1080,
+        "height": 1920,
+        "vcodec": "h264",
+        "acodec": "aac",
+        "size_mb": 0.16
+      },
+      "caption": {
+        "path": "/home/runner/work/words_for_being/words_for_being/captions/wfB-20261219-001.txt",
+        "text": "I catch myself loving him in all three tenses at once.\n\nPast: the way he laughed at my bad joke in 2019. Present: the way he steals the blanket and apologises with breakfast. Future: the kitchen we will never finish renovating, the trips we will finally take.\n\nMost people only love in the present tense. You cannot. That is the problem, and it is the gift.\n\nWhich tense are you stuck in today?\n\n#wordsforbeing #couples #lovestory #longdistance #relationshipgoals"
+      },
+      "quality": {
+        "content": "PASS",
+        "base_image": 233.0,
+        "ocr_words": 0,
+        "video": 5.0,
+        "checked_at": "2026-12-19T16:27:57.552308+05:30"
+      },
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-19T16:24:20.924324+05:30",
+          "msg": "selected B-04 (cat B / formula 3: Casual raw confession, rejections=18)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-19T16:24:27.079975+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 158.0 < 190); subject reaches into the text zone (top edge at 7% of frame, must be <= 42%);"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-19T16:24:47.506937+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry aft"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-19T16:25:35.105532+05:30",
+          "msg": "attempt 3 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.105 > 0.07); subject reaches into the text zone (top edge at 9% of frame, must be <"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-19T16:26:37.490772+05:30",
+          "msg": "attempt 4 failed: base image failed QC: subject reaches into the text zone (top edge at 12% of frame, must be <= 42%); subject too tall (86% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": true,
+          "ts": "2026-12-19T16:27:55.105681+05:30",
+          "msg": "image ready (retries=4, bg=233.0, ocr_words=0)"
+        },
+        {
+          "stage": "video",
+          "ok": true,
+          "ts": "2026-12-19T16:27:57.526148+05:30",
+          "msg": "video ready: 5.0s 1080x1920 0.16MB"
+        },
+        {
+          "stage": "caption",
+          "ok": true,
+          "ts": "2026-12-19T16:27:57.552320+05:30",
+          "msg": "caption ready (463 chars)"
+        },
+        {
+          "stage": "publish",
+          "ok": true,
+          "ts": "2026-12-19T16:27:57.576912+05:30",
+          "msg": "SAFE MODE: waiting for human review before publishing"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 158.0 < 190); subject reaches into the text zone (top edge at 7% of frame, must be <= 42%); subject too tall (93% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 19s, or get unlimited images with a Pollinations API key at ",
+        "image attempt 3: base image failed QC: subject too high in frame (top-zone subject fraction 0.105 > 0.07); subject reaches into the text zone (top edge at 9% of frame, must be <= 42%); subject too tall (86% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 4: base image failed QC: subject reaches into the text zone (top edge at 12% of frame, must be <= 42%); subject too tall (86% of frame height, must be <= 58%)"
+      ],
+      "retries_total": 4
     }
   ],
   "meta": {
