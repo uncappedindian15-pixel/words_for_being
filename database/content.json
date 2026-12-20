@@ -31564,6 +31564,424 @@
         "image attempt 4: base image failed QC: subject reaches into the text zone (top edge at 12% of frame, must be <= 42%); subject too tall (86% of frame height, must be <= 58%)"
       ],
       "retries_total": 4
+    },
+    {
+      "post_id": "wfB-20261220-001",
+      "date": "2026-12-20",
+      "created": "2026-12-20T16:27:46.564215+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "C-04",
+        "formula": 3,
+        "emotional_core": "counting apologies, not changes",
+        "visual_concept": "a small open ledger with tidy tally marks",
+        "physical_action": "tally marks counted and recorded in a ledger",
+        "hook": "i counted 14 apologies and zero changes.",
+        "subline": "the math does not lie",
+        "cta": "Tag someone who needs this.",
+        "caption": "There is a specific kind of sorry that costs nothing — said quickly, said often, said like a coin in a meter.\n\nFourteen of them this year. Fourteen doors that opened and closed the same way.\n\nI stopped counting the words and started counting the receipts: the same behaviour, the same day, the same it-will-not-happen-again.\n\nThe math was never close. Apology without change is just a better-sounding version of the same wound.\n\nYou have earned your silence now. Use it well.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#toxicrelationships",
+          "#patterns",
+          "#selfworth",
+          "#recovery"
+        ],
+        "image_prompt": "a small open ledger with neat rows of tally marks, a pencil resting across the open pages, a calm desk corner",
+        "category": "C"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "C-04",
+          "formula": 3,
+          "emotional_core": "counting apologies, not changes",
+          "visual_concept": "a small open ledger with tidy tally marks",
+          "physical_action": "tally marks counted and recorded in a ledger",
+          "hook": "i counted 14 apologies and zero changes.",
+          "subline": "the math does not lie",
+          "cta": "Tag someone who needs this.",
+          "caption": "There is a specific kind of sorry that costs nothing — said quickly, said often, said like a coin in a meter.\n\nFourteen of them this year. Fourteen doors that opened and closed the same way.\n\nI stopped counting the words and started counting the receipts: the same behaviour, the same day, the same it-will-not-happen-again.\n\nThe math was never close. Apology without change is just a better-sounding version of the same wound.\n\nYou have earned your silence now. Use it well.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#toxicrelationships",
+            "#patterns",
+            "#selfworth",
+            "#recovery"
+          ],
+          "image_prompt": "a small open ledger with neat rows of tally marks, a pencil resting across the open pages, a calm desk corner",
+          "category": "C",
+          "_source": "C"
+        },
+        "score": -240,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "similar to A-04 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "similar to B-04 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "similar to C-03 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "similar to D-03 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -250,
+            "A-06"
+          ],
+          [
+            -250,
+            "A-07"
+          ],
+          [
+            -250,
+            "A-08"
+          ],
+          [
+            -250,
+            "A-09"
+          ],
+          [
+            -250,
+            "A-10"
+          ],
+          [
+            -250,
+            "A-11"
+          ],
+          [
+            -250,
+            "A-12"
+          ],
+          [
+            -250,
+            "A-13"
+          ],
+          [
+            -250,
+            "A-14"
+          ],
+          [
+            -250,
+            "A-15"
+          ],
+          [
+            -250,
+            "A-16"
+          ],
+          [
+            -250,
+            "B-06"
+          ],
+          [
+            -250,
+            "B-07"
+          ],
+          [
+            -250,
+            "B-08"
+          ],
+          [
+            -250,
+            "B-09"
+          ],
+          [
+            -250,
+            "B-10"
+          ],
+          [
+            -250,
+            "B-11"
+          ],
+          [
+            -250,
+            "B-12"
+          ],
+          [
+            -250,
+            "B-13"
+          ],
+          [
+            -250,
+            "B-14"
+          ],
+          [
+            -250,
+            "B-15"
+          ],
+          [
+            -250,
+            "B-16"
+          ],
+          [
+            -240,
+            "C-04"
+          ],
+          [
+            -240,
+            "C-06"
+          ],
+          [
+            -240,
+            "C-07"
+          ],
+          [
+            -240,
+            "C-08"
+          ],
+          [
+            -240,
+            "C-09"
+          ],
+          [
+            -240,
+            "C-10"
+          ],
+          [
+            -240,
+            "C-11"
+          ],
+          [
+            -240,
+            "C-12"
+          ],
+          [
+            -240,
+            "C-13"
+          ],
+          [
+            -240,
+            "C-14"
+          ],
+          [
+            -240,
+            "C-15"
+          ],
+          [
+            -240,
+            "C-16"
+          ],
+          [
+            -240,
+            "D-04"
+          ],
+          [
+            -240,
+            "D-06"
+          ],
+          [
+            -240,
+            "D-07"
+          ],
+          [
+            -240,
+            "D-08"
+          ],
+          [
+            -240,
+            "D-09"
+          ],
+          [
+            -240,
+            "D-10"
+          ],
+          [
+            -240,
+            "D-11"
+          ],
+          [
+            -240,
+            "D-12"
+          ],
+          [
+            -240,
+            "D-13"
+          ],
+          [
+            -240,
+            "D-14"
+          ],
+          [
+            -240,
+            "D-15"
+          ],
+          [
+            -240,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-20T16:27:46.588589+05:30",
+          "msg": "selected C-04 (cat C / formula 3: Casual raw confession, rejections=18)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-20T16:27:54.635687+05:30",
+          "msg": "attempt 1 failed: base image failed QC: subject reaches into the text zone (top edge at 29% of frame, must be <= 42%); subject too tall (64% of frame height, must be <= 58%); pro"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-20T16:28:14.807552+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry aft"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-20T16:28:57.503990+05:30",
+          "msg": "attempt 3 failed: base image failed QC: subject reaches into the text zone (top edge at 15% of frame, must be <= 42%); subject too tall (73% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-20T16:29:55.225747+05:30",
+          "msg": "attempt 4 failed: base image failed QC: subject reaches into the text zone (top edge at 33% of frame, must be <= 42%); provider watermark detected in bottom-right zone"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-20T16:31:08.415639+05:30",
+          "msg": "attempt 5 failed: base image failed QC: subject reaches into the text zone (top edge at 10% of frame, must be <= 42%); subject too tall (83% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-20T16:32:36.160266+05:30",
+          "msg": "attempt 6 failed: base image failed QC: subject too high in frame (top-zone subject fraction 0.127 > 0.07); subject reaches into the text zone (top edge at 14% of frame, must be "
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-20T16:34:12.892707+05:30",
+          "msg": "attempt 7 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: subject reaches into the text zone (top edge at 29% of frame, must be <= 42%); subject too tall (64% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 18s, or get unlimited images with a Pollinations API key at ",
+        "image attempt 3: base image failed QC: subject reaches into the text zone (top edge at 15% of frame, must be <= 42%); subject too tall (73% of frame height, must be <= 58%)",
+        "image attempt 4: base image failed QC: subject reaches into the text zone (top edge at 33% of frame, must be <= 42%); provider watermark detected in bottom-right zone",
+        "image attempt 5: base image failed QC: subject reaches into the text zone (top edge at 10% of frame, must be <= 42%); subject too tall (83% of frame height, must be <= 58%)",
+        "image attempt 6: base image failed QC: subject too high in frame (top-zone subject fraction 0.127 > 0.07); subject reaches into the text zone (top edge at 14% of frame, must be <= 42%); subject too tall (81% of frame height, must be <= 58%); provider watermark detected in bottom-right zone",
+        "image attempt 7: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
