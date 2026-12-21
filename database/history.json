@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T16:34:12.908222+05:30",
-  "count": 99,
+  "updated": "2026-12-21T18:50:30.123838+05:30",
+  "count": 100,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -793,6 +793,14 @@
       "category": "C",
       "formula": 3,
       "hook": "i counted 14 apologies and zero changes."
+    },
+    {
+      "post_id": "wfB-20261221-001",
+      "date": "2026-12-21",
+      "status": "READY_TO_PUBLISH",
+      "category": "D",
+      "formula": 6,
+      "hook": "Life tip: ignored tea steeps the best."
     }
   ]
 }
