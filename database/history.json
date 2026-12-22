@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T18:50:30.123838+05:30",
-  "count": 100,
+  "updated": "2026-12-22T18:28:17.299404+05:30",
+  "count": 101,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -801,6 +801,14 @@
       "category": "D",
       "formula": 6,
       "hook": "Life tip: ignored tea steeps the best."
+    },
+    {
+      "post_id": "wfB-20261222-001",
+      "date": "2026-12-22",
+      "status": "FAILED",
+      "category": "A",
+      "formula": 6,
+      "hook": "Rule: rest is maintenance, not a reward."
     }
   ]
 }
