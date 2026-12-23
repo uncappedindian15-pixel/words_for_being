@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T18:28:17.299404+05:30",
-  "count": 101,
+  "updated": "2026-12-23T18:07:17.869190+05:30",
+  "count": 102,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -809,6 +809,14 @@
       "category": "A",
       "formula": 6,
       "hook": "Rule: rest is maintenance, not a reward."
+    },
+    {
+      "post_id": "wfB-20261223-001",
+      "date": "2026-12-23",
+      "status": "FAILED",
+      "category": "B",
+      "formula": 6,
+      "hook": "Rule: say it before it seasons."
     }
   ]
 }
