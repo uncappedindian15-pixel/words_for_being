@@ -34088,6 +34088,426 @@
         "image attempt 7: base image failed QC: background not off-white (avg corner luminance 154.0 < 190); subject too high in frame (top-zone subject fraction 0.485 > 0.07); subject reaches into the text zone (top edge at 5% of frame, must be <= 42%); subject too tall (94% of frame height, must be <= 58%)"
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261226-001",
+      "date": "2026-12-26",
+      "created": "2026-12-26T17:19:30.557433+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "A-01",
+        "formula": 5,
+        "emotional_core": "quiet self-reclamation after years of shrinking",
+        "visual_concept": "a green shoot cracking open a concrete block",
+        "physical_action": "a single shoot splitting a concrete block",
+        "hook": "You are the whole year, not a season.",
+        "subline": "spring never apologises for arriving late",
+        "cta": "Save this for later.",
+        "caption": "Somewhere along the way I started treating myself like a phase. A few hard months. A temporary version.\n\nBut you are not a season — you are the whole year, with every kind of weather in it. Late spring counts. Long winters count.\n\nThis one is for every version of you that is still growing.\n\nFollow @words.for.being for daily reminders that you are the long story, not a chapter.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#selfgrowth",
+          "#healingjourney",
+          "#growthmindset",
+          "#personaldevelopment"
+        ],
+        "image_prompt": "a single green shoot with two leaves cracking open the top of a small pale concrete block, the crack visible as a zigzag line, the block sitting alone on a plain surface",
+        "category": "A"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "A-01",
+          "formula": 5,
+          "emotional_core": "quiet self-reclamation after years of shrinking",
+          "visual_concept": "a green shoot cracking open a concrete block",
+          "physical_action": "a single shoot splitting a concrete block",
+          "hook": "You are the whole year, not a season.",
+          "subline": "spring never apologises for arriving late",
+          "cta": "Save this for later.",
+          "caption": "Somewhere along the way I started treating myself like a phase. A few hard months. A temporary version.\n\nBut you are not a season — you are the whole year, with every kind of weather in it. Late spring counts. Long winters count.\n\nThis one is for every version of you that is still growing.\n\nFollow @words.for.being for daily reminders that you are the long story, not a chapter.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#selfgrowth",
+            "#healingjourney",
+            "#growthmindset",
+            "#personaldevelopment"
+          ],
+          "image_prompt": "a single green shoot with two leaves cracking open the top of a small pale concrete block, the crack visible as a zigzag line, the block sitting alone on a plain surface",
+          "category": "A",
+          "_source": "A"
+        },
+        "score": -260,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "similar to A-05 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "similar to B-05 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "similar to C-05 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "similar to D-05 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -260,
+            "A-01"
+          ],
+          [
+            -260,
+            "A-06"
+          ],
+          [
+            -260,
+            "A-07"
+          ],
+          [
+            -260,
+            "A-08"
+          ],
+          [
+            -260,
+            "A-09"
+          ],
+          [
+            -260,
+            "A-10"
+          ],
+          [
+            -260,
+            "A-11"
+          ],
+          [
+            -260,
+            "A-12"
+          ],
+          [
+            -260,
+            "A-13"
+          ],
+          [
+            -260,
+            "A-14"
+          ],
+          [
+            -260,
+            "A-15"
+          ],
+          [
+            -260,
+            "A-16"
+          ],
+          [
+            -260,
+            "B-06"
+          ],
+          [
+            -260,
+            "B-07"
+          ],
+          [
+            -260,
+            "B-08"
+          ],
+          [
+            -260,
+            "B-09"
+          ],
+          [
+            -260,
+            "B-10"
+          ],
+          [
+            -260,
+            "B-11"
+          ],
+          [
+            -260,
+            "B-12"
+          ],
+          [
+            -260,
+            "B-13"
+          ],
+          [
+            -260,
+            "B-14"
+          ],
+          [
+            -260,
+            "B-15"
+          ],
+          [
+            -260,
+            "B-16"
+          ],
+          [
+            -260,
+            "C-06"
+          ],
+          [
+            -260,
+            "C-07"
+          ],
+          [
+            -260,
+            "C-08"
+          ],
+          [
+            -260,
+            "C-09"
+          ],
+          [
+            -260,
+            "C-10"
+          ],
+          [
+            -260,
+            "C-11"
+          ],
+          [
+            -260,
+            "C-12"
+          ],
+          [
+            -260,
+            "C-13"
+          ],
+          [
+            -260,
+            "C-14"
+          ],
+          [
+            -260,
+            "C-15"
+          ],
+          [
+            -260,
+            "C-16"
+          ],
+          [
+            -260,
+            "D-06"
+          ],
+          [
+            -260,
+            "D-07"
+          ],
+          [
+            -260,
+            "D-08"
+          ],
+          [
+            -260,
+            "D-09"
+          ],
+          [
+            -260,
+            "D-10"
+          ],
+          [
+            -260,
+            "D-11"
+          ],
+          [
+            -260,
+            "D-12"
+          ],
+          [
+            -260,
+            "D-13"
+          ],
+          [
+            -260,
+            "D-14"
+          ],
+          [
+            -260,
+            "D-15"
+          ],
+          [
+            -260,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-26T17:19:30.587832+05:30",
+          "msg": "selected A-01 (cat A / formula 5: One-line metaphor, rejections=19)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-26T17:19:35.715402+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 134.0 < 190); subject reaches into the text zone (top edge at 41% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-26T17:19:55.879251+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry aft"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-26T17:20:35.901834+05:30",
+          "msg": "attempt 3 failed: base image failed QC: background not off-white (avg corner luminance 141.0 < 190); subject reaches into the text zone (top edge at 9% of frame, must be <= 42%);"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-26T17:21:35.026407+05:30",
+          "msg": "attempt 4 failed: base image failed QC: subject reaches into the text zone (top edge at 19% of frame, must be <= 42%); subject too tall (66% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-26T17:22:44.113165+05:30",
+          "msg": "attempt 5 failed: base image failed QC: background not off-white (avg corner luminance 122.0 < 190); subject reaches into the text zone (top edge at 40% of frame, must be <= 42%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-26T17:24:04.320851+05:30",
+          "msg": "attempt 6 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry aft"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-26T17:25:39.490643+05:30",
+          "msg": "attempt 7 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry aft"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 134.0 < 190); subject reaches into the text zone (top edge at 41% of frame, must be <= 42%)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 21s, or get unlimited images with a Pollinations API key at ",
+        "image attempt 3: base image failed QC: background not off-white (avg corner luminance 141.0 < 190); subject reaches into the text zone (top edge at 9% of frame, must be <= 42%); subject too tall (90% of frame height, must be <= 58%)",
+        "image attempt 4: base image failed QC: subject reaches into the text zone (top edge at 19% of frame, must be <= 42%); subject too tall (66% of frame height, must be <= 58%)",
+        "image attempt 5: base image failed QC: background not off-white (avg corner luminance 122.0 < 190); subject reaches into the text zone (top edge at 40% of frame, must be <= 42%)",
+        "image attempt 6: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 29s, or get unlimited images with a Pollinations API key at ",
+        "image attempt 7: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 45s, or get unlimited images with a Pollinations API key at "
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {
