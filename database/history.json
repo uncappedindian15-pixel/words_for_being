@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T17:25:39.511238+05:30",
-  "count": 105,
+  "updated": "2026-12-27T17:26:08.862584+05:30",
+  "count": 106,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -841,6 +841,14 @@
       "category": "A",
       "formula": 5,
       "hook": "You are the whole year, not a season."
+    },
+    {
+      "post_id": "wfB-20261227-001",
+      "date": "2026-12-27",
+      "status": "READY_TO_PUBLISH",
+      "category": "B",
+      "formula": 5,
+      "hook": "Love is the umbrella, not the thunder."
     }
   ]
 }

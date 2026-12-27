@@ -34508,6 +34508,434 @@
         "image attempt 7: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 45s, or get unlimited images with a Pollinations API key at "
       ],
       "retries_total": 7
+    },
+    {
+      "post_id": "wfB-20261227-001",
+      "date": "2026-12-27",
+      "created": "2026-12-27T17:25:58.957028+05:30",
+      "status": "READY_TO_PUBLISH",
+      "concept": {
+        "id": "B-01",
+        "formula": 5,
+        "emotional_core": "love as steady presence",
+        "visual_concept": "a single open umbrella standing alone in light rain",
+        "physical_action": "an umbrella standing open in falling rain",
+        "hook": "Love is the umbrella, not the thunder.",
+        "subline": "it never leaves when it rains",
+        "cta": "",
+        "caption": "We fall in love with the thunder — the first spark, the chase, the fireworks.\n\nBut a relationship is built in the quiet: the umbrella that stays open on ordinary, grey, nothing-happening days. The person who never once asks you to perform being loved.\n\nIf you have someone who is your steady weather, this is for them. If you do not, this is the standard.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#lovelanguage",
+          "#relationships",
+          "#lovequotes",
+          "#longdistance"
+        ],
+        "image_prompt": "a single open umbrella lying on its side, a few thin minimal rain lines falling around it, isolated on plain white, soft light",
+        "category": "B"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "B-01",
+          "formula": 5,
+          "emotional_core": "love as steady presence",
+          "visual_concept": "a single open umbrella standing alone in light rain",
+          "physical_action": "an umbrella standing open in falling rain",
+          "hook": "Love is the umbrella, not the thunder.",
+          "subline": "it never leaves when it rains",
+          "cta": "",
+          "caption": "We fall in love with the thunder — the first spark, the chase, the fireworks.\n\nBut a relationship is built in the quiet: the umbrella that stays open on ordinary, grey, nothing-happening days. The person who never once asks you to perform being loved.\n\nIf you have someone who is your steady weather, this is for them. If you do not, this is the standard.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#lovelanguage",
+            "#relationships",
+            "#lovequotes",
+            "#longdistance"
+          ],
+          "image_prompt": "a single open umbrella lying on its side, a few thin minimal rain lines falling around it, isolated on plain white, soft light",
+          "category": "B",
+          "_source": "B"
+        },
+        "score": -260,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "similar to A-01 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "similar to B-05 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "similar to C-05 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "similar to D-05 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -270,
+            "A-06"
+          ],
+          [
+            -270,
+            "A-07"
+          ],
+          [
+            -270,
+            "A-08"
+          ],
+          [
+            -270,
+            "A-09"
+          ],
+          [
+            -270,
+            "A-10"
+          ],
+          [
+            -270,
+            "A-11"
+          ],
+          [
+            -270,
+            "A-12"
+          ],
+          [
+            -270,
+            "A-13"
+          ],
+          [
+            -270,
+            "A-14"
+          ],
+          [
+            -270,
+            "A-15"
+          ],
+          [
+            -270,
+            "A-16"
+          ],
+          [
+            -260,
+            "B-01"
+          ],
+          [
+            -260,
+            "B-06"
+          ],
+          [
+            -260,
+            "B-07"
+          ],
+          [
+            -260,
+            "B-08"
+          ],
+          [
+            -260,
+            "B-09"
+          ],
+          [
+            -260,
+            "B-10"
+          ],
+          [
+            -260,
+            "B-11"
+          ],
+          [
+            -260,
+            "B-12"
+          ],
+          [
+            -260,
+            "B-13"
+          ],
+          [
+            -260,
+            "B-14"
+          ],
+          [
+            -260,
+            "B-15"
+          ],
+          [
+            -260,
+            "B-16"
+          ],
+          [
+            -260,
+            "C-06"
+          ],
+          [
+            -260,
+            "C-07"
+          ],
+          [
+            -260,
+            "C-08"
+          ],
+          [
+            -260,
+            "C-09"
+          ],
+          [
+            -260,
+            "C-10"
+          ],
+          [
+            -260,
+            "C-11"
+          ],
+          [
+            -260,
+            "C-12"
+          ],
+          [
+            -260,
+            "C-13"
+          ],
+          [
+            -260,
+            "C-14"
+          ],
+          [
+            -260,
+            "C-15"
+          ],
+          [
+            -260,
+            "C-16"
+          ],
+          [
+            -260,
+            "D-06"
+          ],
+          [
+            -260,
+            "D-07"
+          ],
+          [
+            -260,
+            "D-08"
+          ],
+          [
+            -260,
+            "D-09"
+          ],
+          [
+            -260,
+            "D-10"
+          ],
+          [
+            -260,
+            "D-11"
+          ],
+          [
+            -260,
+            "D-12"
+          ],
+          [
+            -260,
+            "D-13"
+          ],
+          [
+            -260,
+            "D-14"
+          ],
+          [
+            -260,
+            "D-15"
+          ],
+          [
+            -260,
+            "D-16"
+          ]
+        ]
+      },
+      "image": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261227-001-base.jpg",
+        "final_path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261227-001.jpg",
+        "provider": "pollinations",
+        "retries": 0,
+        "bg_luminance_avg": 244.0,
+        "bg_corners": [
+          245.0,
+          244.0,
+          249.0,
+          255.0
+        ],
+        "subject_top_frac": 0.0,
+        "subject_bbox_top_frac": 0.541,
+        "subject_bbox_height_frac": 0.241,
+        "ocr_words": 0,
+        "watermark_zone_words": 0
+      },
+      "video": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/videos/wfB-20261227-001.mp4",
+        "duration": 5.0,
+        "width": 1080,
+        "height": 1920,
+        "vcodec": "h264",
+        "acodec": "aac",
+        "size_mb": 0.16
+      },
+      "caption": {
+        "path": "/home/runner/work/words_for_being/words_for_being/captions/wfB-20261227-001.txt",
+        "text": "We fall in love with the thunder — the first spark, the chase, the fireworks.\n\nBut a relationship is built in the quiet: the umbrella that stays open on ordinary, grey, nothing-happening days. The person who never once asks you to perform being loved.\n\nIf you have someone who is your steady weather, this is for them. If you do not, this is the standard.\n\n#wordsforbeing #lovelanguage #relationships #lovequotes #longdistance"
+      },
+      "quality": {
+        "content": "PASS",
+        "base_image": 244.0,
+        "ocr_words": 0,
+        "video": 5.0,
+        "checked_at": "2026-12-27T17:26:08.827369+05:30"
+      },
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-27T17:25:58.986980+05:30",
+          "msg": "selected B-01 (cat B / formula 5: One-line metaphor, rejections=19)"
+        },
+        {
+          "stage": "image",
+          "ok": true,
+          "ts": "2026-12-27T17:26:07.170813+05:30",
+          "msg": "image ready (retries=0, bg=244.0, ocr_words=0)"
+        },
+        {
+          "stage": "video",
+          "ok": true,
+          "ts": "2026-12-27T17:26:08.808557+05:30",
+          "msg": "video ready: 5.0s 1080x1920 0.16MB"
+        },
+        {
+          "stage": "caption",
+          "ok": true,
+          "ts": "2026-12-27T17:26:08.827389+05:30",
+          "msg": "caption ready (426 chars)"
+        },
+        {
+          "stage": "publish",
+          "ok": true,
+          "ts": "2026-12-27T17:26:08.845457+05:30",
+          "msg": "SAFE MODE: waiting for human review before publishing"
+        }
+      ],
+      "errors": [],
+      "retries_total": 0
     }
   ],
   "meta": {
