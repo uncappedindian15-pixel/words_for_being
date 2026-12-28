@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T17:26:08.862584+05:30",
-  "count": 106,
+  "updated": "2026-12-28T20:15:09.891593+05:30",
+  "count": 107,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -849,6 +849,14 @@
       "category": "B",
       "formula": 5,
       "hook": "Love is the umbrella, not the thunder."
+    },
+    {
+      "post_id": "wfB-20261228-001",
+      "date": "2026-12-28",
+      "status": "FAILED",
+      "category": "C",
+      "formula": 5,
+      "hook": "You do not owe strangers your best face."
     }
   ]
 }
