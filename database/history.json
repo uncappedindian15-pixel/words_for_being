@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T20:15:09.891593+05:30",
-  "count": 107,
+  "updated": "2026-12-29T19:23:14.060072+05:30",
+  "count": 108,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -857,6 +857,14 @@
       "category": "C",
       "formula": 5,
       "hook": "You do not owe strangers your best face."
+    },
+    {
+      "post_id": "wfB-20261229-001",
+      "date": "2026-12-29",
+      "status": "READY_TO_PUBLISH",
+      "category": "D",
+      "formula": 4,
+      "hook": "my bank account and i are toxic together."
     }
   ]
 }
