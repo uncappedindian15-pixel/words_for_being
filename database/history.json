@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T19:23:14.060072+05:30",
-  "count": 108,
+  "updated": "2026-12-30T18:29:21.286025+05:30",
+  "count": 109,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -865,6 +865,14 @@
       "category": "D",
       "formula": 4,
       "hook": "my bank account and i are toxic together."
+    },
+    {
+      "post_id": "wfB-20261230-001",
+      "date": "2026-12-30",
+      "status": "READY_TO_PUBLISH",
+      "category": "A",
+      "formula": 2,
+      "hook": "Discipline is self-respect showing up on time."
     }
   ]
 }

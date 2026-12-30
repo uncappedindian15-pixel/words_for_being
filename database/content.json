@@ -35827,6 +35827,436 @@
         "image attempt 6: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key"
       ],
       "retries_total": 6
+    },
+    {
+      "post_id": "wfB-20261230-001",
+      "date": "2026-12-30",
+      "created": "2026-12-30T18:29:10.240494+05:30",
+      "status": "READY_TO_PUBLISH",
+      "concept": {
+        "id": "A-06",
+        "formula": 2,
+        "emotional_core": "discipline as self-respect",
+        "visual_concept": "an alarm at 5, laced shoes waiting by the door",
+        "physical_action": "shoes laced and waiting by the doorway",
+        "hook": "Discipline is self-respect showing up on time.",
+        "subline": "the alarm does not care about your mood",
+        "cta": "",
+        "caption": "Hot take: nobody is born disciplined. You just stop negotiating with yourself at 5 AM.\n\nThe shoes are already laced. The clock is already ringing. The only variable in that equation is whether you respect yourself enough to meet both of them.\n\nConsistency is the quiet form of self-love.\n\nTag someone who needs this before their alarm goes off.",
+        "hashtags": [
+          "#wordsforbeing",
+          "#discipline",
+          "#selfrespect",
+          "#habits",
+          "#morningroutine"
+        ],
+        "image_prompt": "a small round alarm clock showing 5 o'clock, next to it a pair of neatly laced shoes placed side by side, soft warm morning tone, isolated on plain white",
+        "category": "A"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "A-06",
+          "formula": 2,
+          "emotional_core": "discipline as self-respect",
+          "visual_concept": "an alarm at 5, laced shoes waiting by the door",
+          "physical_action": "shoes laced and waiting by the doorway",
+          "hook": "Discipline is self-respect showing up on time.",
+          "subline": "the alarm does not care about your mood",
+          "cta": "",
+          "caption": "Hot take: nobody is born disciplined. You just stop negotiating with yourself at 5 AM.\n\nThe shoes are already laced. The clock is already ringing. The only variable in that equation is whether you respect yourself enough to meet both of them.\n\nConsistency is the quiet form of self-love.\n\nTag someone who needs this before their alarm goes off.",
+          "hashtags": [
+            "#wordsforbeing",
+            "#discipline",
+            "#selfrespect",
+            "#habits",
+            "#morningroutine"
+          ],
+          "image_prompt": "a small round alarm clock showing 5 o'clock, next to it a pair of neatly laced shoes placed side by side, soft warm morning tone, isolated on plain white",
+          "category": "A",
+          "_source": "A"
+        },
+        "score": -270,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "similar to A-01 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "A-02",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "similar to B-01 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "similar to C-01 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "similar to D-01 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -270,
+            "A-06"
+          ],
+          [
+            -270,
+            "A-07"
+          ],
+          [
+            -270,
+            "A-08"
+          ],
+          [
+            -270,
+            "A-09"
+          ],
+          [
+            -270,
+            "A-10"
+          ],
+          [
+            -270,
+            "A-11"
+          ],
+          [
+            -270,
+            "A-12"
+          ],
+          [
+            -270,
+            "A-13"
+          ],
+          [
+            -270,
+            "A-14"
+          ],
+          [
+            -270,
+            "A-15"
+          ],
+          [
+            -270,
+            "A-16"
+          ],
+          [
+            -270,
+            "B-06"
+          ],
+          [
+            -270,
+            "B-07"
+          ],
+          [
+            -270,
+            "B-08"
+          ],
+          [
+            -270,
+            "B-09"
+          ],
+          [
+            -270,
+            "B-10"
+          ],
+          [
+            -270,
+            "B-11"
+          ],
+          [
+            -270,
+            "B-12"
+          ],
+          [
+            -270,
+            "B-13"
+          ],
+          [
+            -270,
+            "B-14"
+          ],
+          [
+            -270,
+            "B-15"
+          ],
+          [
+            -270,
+            "B-16"
+          ],
+          [
+            -270,
+            "C-06"
+          ],
+          [
+            -270,
+            "C-07"
+          ],
+          [
+            -270,
+            "C-08"
+          ],
+          [
+            -270,
+            "C-09"
+          ],
+          [
+            -270,
+            "C-10"
+          ],
+          [
+            -270,
+            "C-11"
+          ],
+          [
+            -270,
+            "C-12"
+          ],
+          [
+            -270,
+            "C-13"
+          ],
+          [
+            -270,
+            "C-14"
+          ],
+          [
+            -270,
+            "C-15"
+          ],
+          [
+            -270,
+            "C-16"
+          ],
+          [
+            -270,
+            "D-06"
+          ],
+          [
+            -270,
+            "D-07"
+          ],
+          [
+            -270,
+            "D-08"
+          ],
+          [
+            -270,
+            "D-09"
+          ],
+          [
+            -270,
+            "D-10"
+          ],
+          [
+            -270,
+            "D-11"
+          ],
+          [
+            -270,
+            "D-12"
+          ],
+          [
+            -270,
+            "D-13"
+          ],
+          [
+            -270,
+            "D-14"
+          ],
+          [
+            -270,
+            "D-15"
+          ],
+          [
+            -270,
+            "D-16"
+          ]
+        ]
+      },
+      "image": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261230-001-base.jpg",
+        "final_path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20261230-001.jpg",
+        "provider": "pollinations",
+        "retries": 0,
+        "bg_luminance_avg": 243.0,
+        "bg_corners": [
+          243.0,
+          246.0,
+          255.0,
+          255.0
+        ],
+        "subject_top_frac": 0.0,
+        "subject_bbox_top_frac": 0.562,
+        "subject_bbox_height_frac": 0.429,
+        "ocr_words": 0,
+        "watermark_zone_words": 0
+      },
+      "video": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/videos/wfB-20261230-001.mp4",
+        "duration": 5.0,
+        "width": 1080,
+        "height": 1920,
+        "vcodec": "h264",
+        "acodec": "aac",
+        "size_mb": 0.12
+      },
+      "caption": {
+        "path": "/home/runner/work/words_for_being/words_for_being/captions/wfB-20261230-001.txt",
+        "text": "Hot take: nobody is born disciplined. You just stop negotiating with yourself at 5 AM.\n\nThe shoes are already laced. The clock is already ringing. The only variable in that equation is whether you respect yourself enough to meet both of them.\n\nConsistency is the quiet form of self-love.\n\nTag someone who needs this before their alarm goes off.\n\n#wordsforbeing #discipline #selfrespect #habits #morningroutine"
+      },
+      "quality": {
+        "content": "PASS",
+        "base_image": 243.0,
+        "ocr_words": 0,
+        "video": 5.0,
+        "checked_at": "2026-12-30T18:29:21.228040+05:30"
+      },
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-30T18:29:10.272184+05:30",
+          "msg": "selected A-06 (cat A / formula 2: Hot take/opinion, rejections=20)"
+        },
+        {
+          "stage": "image",
+          "ok": true,
+          "ts": "2026-12-30T18:29:19.891857+05:30",
+          "msg": "image ready (retries=0, bg=243.0, ocr_words=0)"
+        },
+        {
+          "stage": "video",
+          "ok": true,
+          "ts": "2026-12-30T18:29:21.203123+05:30",
+          "msg": "video ready: 5.0s 1080x1920 0.12MB"
+        },
+        {
+          "stage": "caption",
+          "ok": true,
+          "ts": "2026-12-30T18:29:21.228049+05:30",
+          "msg": "caption ready (409 chars)"
+        },
+        {
+          "stage": "publish",
+          "ok": true,
+          "ts": "2026-12-30T18:29:21.257553+05:30",
+          "msg": "SAFE MODE: waiting for human review before publishing"
+        }
+      ],
+      "errors": [],
+      "retries_total": 0
     }
   ],
   "meta": {
