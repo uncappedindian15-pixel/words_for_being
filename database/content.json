@@ -36257,6 +36257,428 @@
       ],
       "errors": [],
       "retries_total": 0
+    },
+    {
+      "post_id": "wfB-20261231-001",
+      "date": "2026-12-31",
+      "created": "2026-12-31T18:48:51.175439+05:30",
+      "status": "FAILED",
+      "concept": {
+        "id": "B-06",
+        "formula": 7,
+        "emotional_core": "love remembered in details",
+        "visual_concept": "a paper coffee cup with a small tag on its string",
+        "physical_action": "a tag tied to the cup lid, a doodle on it",
+        "hook": "He remembered the coffee from our first fight.",
+        "subline": "that, actually, is the whole relationship",
+        "cta": "Save this for later.",
+        "caption": "Not the bouquet. Not the anniversary dinner. The coffee order.\n\nThe exact way I take it, the one he got wrong in argument number one and never got wrong again.\n\nLove lives in the details you never asked to be remembered. That is the entire relationship, honestly — a thousand small I-was-paying-attention moments stacked until they become a life.\n\nWhat is the small detail your person remembers?",
+        "hashtags": [
+          "#wordsforbeing",
+          "#couples",
+          "#lovedetails",
+          "#relationshipgoals",
+          "#love"
+        ],
+        "image_prompt": "a paper coffee cup with a small blank tag tied to its lid with string, a tiny heart doodle on the tag, steam rising",
+        "category": "B"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "B-06",
+          "formula": 7,
+          "emotional_core": "love remembered in details",
+          "visual_concept": "a paper coffee cup with a small tag on its string",
+          "physical_action": "a tag tied to the cup lid, a doodle on it",
+          "hook": "He remembered the coffee from our first fight.",
+          "subline": "that, actually, is the whole relationship",
+          "cta": "Save this for later.",
+          "caption": "Not the bouquet. Not the anniversary dinner. The coffee order.\n\nThe exact way I take it, the one he got wrong in argument number one and never got wrong again.\n\nLove lives in the details you never asked to be remembered. That is the entire relationship, honestly — a thousand small I-was-paying-attention moments stacked until they become a life.\n\nWhat is the small detail your person remembers?",
+          "hashtags": [
+            "#wordsforbeing",
+            "#couples",
+            "#lovedetails",
+            "#relationshipgoals",
+            "#love"
+          ],
+          "image_prompt": "a paper coffee cup with a small blank tag tied to its lid with string, a tiny heart doodle on the tag, steam rising",
+          "category": "B",
+          "_source": "B"
+        },
+        "score": -270,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "A-06",
+            "reasons": [
+              "similar to A-06 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "similar to B-01 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "B-02",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "similar to C-01 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "C-02",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "similar to D-01 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -280,
+            "A-02"
+          ],
+          [
+            -280,
+            "A-07"
+          ],
+          [
+            -280,
+            "A-08"
+          ],
+          [
+            -280,
+            "A-09"
+          ],
+          [
+            -280,
+            "A-10"
+          ],
+          [
+            -280,
+            "A-11"
+          ],
+          [
+            -280,
+            "A-12"
+          ],
+          [
+            -280,
+            "A-13"
+          ],
+          [
+            -280,
+            "A-14"
+          ],
+          [
+            -280,
+            "A-15"
+          ],
+          [
+            -280,
+            "A-16"
+          ],
+          [
+            -270,
+            "B-06"
+          ],
+          [
+            -270,
+            "B-07"
+          ],
+          [
+            -270,
+            "B-08"
+          ],
+          [
+            -270,
+            "B-09"
+          ],
+          [
+            -270,
+            "B-10"
+          ],
+          [
+            -270,
+            "B-11"
+          ],
+          [
+            -270,
+            "B-12"
+          ],
+          [
+            -270,
+            "B-13"
+          ],
+          [
+            -270,
+            "B-14"
+          ],
+          [
+            -270,
+            "B-15"
+          ],
+          [
+            -270,
+            "B-16"
+          ],
+          [
+            -270,
+            "C-06"
+          ],
+          [
+            -270,
+            "C-07"
+          ],
+          [
+            -270,
+            "C-08"
+          ],
+          [
+            -270,
+            "C-09"
+          ],
+          [
+            -270,
+            "C-10"
+          ],
+          [
+            -270,
+            "C-11"
+          ],
+          [
+            -270,
+            "C-12"
+          ],
+          [
+            -270,
+            "C-13"
+          ],
+          [
+            -270,
+            "C-14"
+          ],
+          [
+            -270,
+            "C-15"
+          ],
+          [
+            -270,
+            "C-16"
+          ],
+          [
+            -270,
+            "D-06"
+          ],
+          [
+            -270,
+            "D-07"
+          ],
+          [
+            -270,
+            "D-08"
+          ],
+          [
+            -270,
+            "D-09"
+          ],
+          [
+            -270,
+            "D-10"
+          ],
+          [
+            -270,
+            "D-11"
+          ],
+          [
+            -270,
+            "D-12"
+          ],
+          [
+            -270,
+            "D-13"
+          ],
+          [
+            -270,
+            "D-14"
+          ],
+          [
+            -270,
+            "D-15"
+          ],
+          [
+            -270,
+            "D-16"
+          ]
+        ]
+      },
+      "image": null,
+      "video": null,
+      "caption": null,
+      "quality": null,
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2026-12-31T18:48:51.218696+05:30",
+          "msg": "selected B-06 (cat B / formula 7: Micro-story, rejections=20)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-31T18:48:56.443936+05:30",
+          "msg": "attempt 1 failed: base image failed QC: background not off-white (avg corner luminance 179.0 < 190)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-31T18:49:16.670957+05:30",
+          "msg": "attempt 2 failed: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry aft"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-31T18:50:02.062748+05:30",
+          "msg": "attempt 3 failed: base image failed QC: subject reaches into the text zone (top edge at 36% of frame, must be <= 42%); subject too tall (58% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-31T18:51:03.115017+05:30",
+          "msg": "attempt 4 failed: base image failed QC: provider watermark detected in bottom-right zone"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-31T18:52:18.211450+05:30",
+          "msg": "attempt 5 failed: base image failed QC: subject reaches into the text zone (top edge at 30% of frame, must be <= 42%); subject too tall (69% of frame height, must be <= 58%)"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-31T18:53:40.873625+05:30",
+          "msg": "attempt 6 failed: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s"
+        },
+        {
+          "stage": "image",
+          "ok": false,
+          "ts": "2026-12-31T18:55:25.927983+05:30",
+          "msg": "attempt 7 failed: base image failed QC: subject reaches into the text zone (top edge at 28% of frame, must be <= 42%); subject too tall (63% of frame height, must be <= 58%)"
+        }
+      ],
+      "errors": [
+        "image attempt 1: base image failed QC: background not off-white (avg corner luminance 179.0 < 190)",
+        "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 21s, or get unlimited images with a Pollinations API key at ",
+        "image attempt 3: base image failed QC: subject reaches into the text zone (top edge at 36% of frame, must be <= 42%); subject too tall (58% of frame height, must be <= 58%)",
+        "image attempt 4: base image failed QC: provider watermark detected in bottom-right zone",
+        "image attempt 5: base image failed QC: subject reaches into the text zone (top edge at 30% of frame, must be <= 42%); subject too tall (69% of frame height, must be <= 58%)",
+        "image attempt 6: pollinations HTTP 503: {\"status\":503,\"success\":false,\"error\":{\"code\":\"SERVICE_UNAVAILABLE\",\"message\":\"The Classic API is at its limit right now. Retry after 10s, or get full access to every model with a Pollinations API key",
+        "image attempt 7: base image failed QC: subject reaches into the text zone (top edge at 28% of frame, must be <= 42%); subject too tall (63% of frame height, must be <= 58%)"
+      ],
+      "retries_total": 7
     }
   ],
   "meta": {

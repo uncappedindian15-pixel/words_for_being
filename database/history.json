@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T18:29:21.286025+05:30",
-  "count": 109,
+  "updated": "2026-12-31T18:55:25.955357+05:30",
+  "count": 110,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -873,6 +873,14 @@
       "category": "A",
       "formula": 2,
       "hook": "Discipline is self-respect showing up on time."
+    },
+    {
+      "post_id": "wfB-20261231-001",
+      "date": "2026-12-31",
+      "status": "FAILED",
+      "category": "B",
+      "formula": 7,
+      "hook": "He remembered the coffee from our first fight."
     }
   ]
 }
