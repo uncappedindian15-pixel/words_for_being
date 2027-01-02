@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T19:21:38.066680+05:30",
-  "count": 111,
+  "updated": "2027-01-02T17:57:45.638198+05:30",
+  "count": 112,
   "posts": [
     {
       "post_id": "wfB-20260911-001",
@@ -889,6 +889,14 @@
       "category": "C",
       "formula": 7,
       "hook": "He said it is the timing."
+    },
+    {
+      "post_id": "wfB-20270102-001",
+      "date": "2027-01-02",
+      "status": "READY_TO_PUBLISH",
+      "category": "D",
+      "formula": 2,
+      "hook": "Hot take: Tuesdays are the plot twist."
     }
   ]
 }

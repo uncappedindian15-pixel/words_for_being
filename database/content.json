@@ -37124,6 +37124,436 @@
         "image attempt 2: pollinations HTTP 402: {\"status\":402,\"success\":false,\"error\":{\"code\":\"FREE_LIMIT\",\"message\":\"Free limit reached: 1 image every 45 seconds per network. Retry after 12s, or get unlimited images with a Pollinations API key at "
       ],
       "retries_total": 2
+    },
+    {
+      "post_id": "wfB-20270102-001",
+      "date": "2027-01-02",
+      "created": "2027-01-02T17:57:32.421483+05:30",
+      "status": "READY_TO_PUBLISH",
+      "concept": {
+        "id": "D-06",
+        "formula": 2,
+        "emotional_core": "Tuesday as plot twist",
+        "visual_concept": "a calendar page with one day circled, confetti around",
+        "physical_action": "one day circled in red on the calendar",
+        "hook": "Hot take: Tuesdays are the plot twist.",
+        "subline": "no arc needed",
+        "cta": "",
+        "caption": "Hot take: we are all waiting for the big plot twist — the promotion, the confession, the grand gesture.\n\nBut the best twist I have had this year was a Tuesday. Coffee was good. The call went well. The evening had no agenda. Nothing happened, and everything was fine.\n\nNo arc. No lesson. Just a Tuesday that went right, and I still think about it.\n\nSome plot twists are quiet. They do not need a three-act structure. They just need a day.\n\nWhen was your best nothing-happened day?",
+        "hashtags": [
+          "#wordsforbeing",
+          "#tuesday",
+          "#relatable",
+          "#goodvibes",
+          "#everydaylife"
+        ],
+        "image_prompt": "a small calendar page with one day circled in red, a few minimal confetti shapes around it, a calm surface",
+        "category": "D"
+      },
+      "originality_report": {
+        "chosen": {
+          "id": "D-06",
+          "formula": 2,
+          "emotional_core": "Tuesday as plot twist",
+          "visual_concept": "a calendar page with one day circled, confetti around",
+          "physical_action": "one day circled in red on the calendar",
+          "hook": "Hot take: Tuesdays are the plot twist.",
+          "subline": "no arc needed",
+          "cta": "",
+          "caption": "Hot take: we are all waiting for the big plot twist — the promotion, the confession, the grand gesture.\n\nBut the best twist I have had this year was a Tuesday. Coffee was good. The call went well. The evening had no agenda. Nothing happened, and everything was fine.\n\nNo arc. No lesson. Just a Tuesday that went right, and I still think about it.\n\nSome plot twists are quiet. They do not need a three-act structure. They just need a day.\n\nWhen was your best nothing-happened day?",
+          "hashtags": [
+            "#wordsforbeing",
+            "#tuesday",
+            "#relatable",
+            "#goodvibes",
+            "#everydaylife"
+          ],
+          "image_prompt": "a small calendar page with one day circled in red, a few minimal confetti shapes around it, a calm surface",
+          "category": "D",
+          "_source": "D"
+        },
+        "score": -270,
+        "cycle_reset": true,
+        "rejections": [
+          {
+            "id": "A-01",
+            "reasons": [
+              "action reused 7d ago"
+            ]
+          },
+          {
+            "id": "A-03",
+            "reasons": [
+              "action reused 19d ago"
+            ]
+          },
+          {
+            "id": "A-04",
+            "reasons": [
+              "action reused 15d ago"
+            ]
+          },
+          {
+            "id": "A-05",
+            "reasons": [
+              "action reused 11d ago"
+            ]
+          },
+          {
+            "id": "A-06",
+            "reasons": [
+              "similar to A-06 (sim=1.00)",
+              "action reused 3d ago"
+            ]
+          },
+          {
+            "id": "B-01",
+            "reasons": [
+              "action reused 6d ago"
+            ]
+          },
+          {
+            "id": "B-03",
+            "reasons": [
+              "action reused 18d ago"
+            ]
+          },
+          {
+            "id": "B-04",
+            "reasons": [
+              "action reused 14d ago"
+            ]
+          },
+          {
+            "id": "B-05",
+            "reasons": [
+              "action reused 10d ago"
+            ]
+          },
+          {
+            "id": "B-06",
+            "reasons": [
+              "similar to B-06 (sim=1.00)",
+              "action reused 2d ago"
+            ]
+          },
+          {
+            "id": "C-01",
+            "reasons": [
+              "action reused 5d ago"
+            ]
+          },
+          {
+            "id": "C-03",
+            "reasons": [
+              "action reused 17d ago"
+            ]
+          },
+          {
+            "id": "C-04",
+            "reasons": [
+              "action reused 13d ago"
+            ]
+          },
+          {
+            "id": "C-05",
+            "reasons": [
+              "action reused 9d ago"
+            ]
+          },
+          {
+            "id": "C-06",
+            "reasons": [
+              "similar to C-06 (sim=1.00)",
+              "action reused 1d ago"
+            ]
+          },
+          {
+            "id": "D-01",
+            "reasons": [
+              "similar to D-01 (sim=1.00)",
+              "action reused 4d ago"
+            ]
+          },
+          {
+            "id": "D-02",
+            "reasons": [
+              "action reused 20d ago"
+            ]
+          },
+          {
+            "id": "D-03",
+            "reasons": [
+              "action reused 16d ago"
+            ]
+          },
+          {
+            "id": "D-04",
+            "reasons": [
+              "action reused 12d ago"
+            ]
+          },
+          {
+            "id": "D-05",
+            "reasons": [
+              "action reused 8d ago"
+            ]
+          }
+        ],
+        "candidates": 64,
+        "errors": [],
+        "scores": [
+          [
+            -280,
+            "A-02"
+          ],
+          [
+            -280,
+            "A-07"
+          ],
+          [
+            -280,
+            "A-08"
+          ],
+          [
+            -280,
+            "A-09"
+          ],
+          [
+            -280,
+            "A-10"
+          ],
+          [
+            -280,
+            "A-11"
+          ],
+          [
+            -280,
+            "A-12"
+          ],
+          [
+            -280,
+            "A-13"
+          ],
+          [
+            -280,
+            "A-14"
+          ],
+          [
+            -280,
+            "A-15"
+          ],
+          [
+            -280,
+            "A-16"
+          ],
+          [
+            -280,
+            "B-02"
+          ],
+          [
+            -280,
+            "B-07"
+          ],
+          [
+            -280,
+            "B-08"
+          ],
+          [
+            -280,
+            "B-09"
+          ],
+          [
+            -280,
+            "B-10"
+          ],
+          [
+            -280,
+            "B-11"
+          ],
+          [
+            -280,
+            "B-12"
+          ],
+          [
+            -280,
+            "B-13"
+          ],
+          [
+            -280,
+            "B-14"
+          ],
+          [
+            -280,
+            "B-15"
+          ],
+          [
+            -280,
+            "B-16"
+          ],
+          [
+            -280,
+            "C-02"
+          ],
+          [
+            -280,
+            "C-07"
+          ],
+          [
+            -280,
+            "C-08"
+          ],
+          [
+            -280,
+            "C-09"
+          ],
+          [
+            -280,
+            "C-10"
+          ],
+          [
+            -280,
+            "C-11"
+          ],
+          [
+            -280,
+            "C-12"
+          ],
+          [
+            -280,
+            "C-13"
+          ],
+          [
+            -280,
+            "C-14"
+          ],
+          [
+            -280,
+            "C-15"
+          ],
+          [
+            -280,
+            "C-16"
+          ],
+          [
+            -270,
+            "D-06"
+          ],
+          [
+            -270,
+            "D-07"
+          ],
+          [
+            -270,
+            "D-08"
+          ],
+          [
+            -270,
+            "D-09"
+          ],
+          [
+            -270,
+            "D-10"
+          ],
+          [
+            -270,
+            "D-11"
+          ],
+          [
+            -270,
+            "D-12"
+          ],
+          [
+            -270,
+            "D-13"
+          ],
+          [
+            -270,
+            "D-14"
+          ],
+          [
+            -270,
+            "D-15"
+          ],
+          [
+            -270,
+            "D-16"
+          ]
+        ]
+      },
+      "image": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20270102-001-base.jpg",
+        "final_path": "/home/runner/work/words_for_being/words_for_being/generated/images/wfB-20270102-001.jpg",
+        "provider": "pollinations",
+        "retries": 0,
+        "bg_luminance_avg": 247.0,
+        "bg_corners": [
+          251.0,
+          249.0,
+          247.0,
+          249.0
+        ],
+        "subject_top_frac": 0.0,
+        "subject_bbox_top_frac": 0.801,
+        "subject_bbox_height_frac": 0.036,
+        "ocr_words": 0,
+        "watermark_zone_words": 0
+      },
+      "video": {
+        "path": "/home/runner/work/words_for_being/words_for_being/generated/videos/wfB-20270102-001.mp4",
+        "duration": 5.0,
+        "width": 1080,
+        "height": 1920,
+        "vcodec": "h264",
+        "acodec": "aac",
+        "size_mb": 0.15
+      },
+      "caption": {
+        "path": "/home/runner/work/words_for_being/words_for_being/captions/wfB-20270102-001.txt",
+        "text": "Hot take: we are all waiting for the big plot twist — the promotion, the confession, the grand gesture.\n\nBut the best twist I have had this year was a Tuesday. Coffee was good. The call went well. The evening had no agenda. Nothing happened, and everything was fine.\n\nNo arc. No lesson. Just a Tuesday that went right, and I still think about it.\n\nSome plot twists are quiet. They do not need a three-act structure. They just need a day.\n\nWhen was your best nothing-happened day?\n\n#wordsforbeing #tuesday #relatable #goodvibes #everydaylife"
+      },
+      "quality": {
+        "content": "PASS",
+        "base_image": 247.0,
+        "ocr_words": 0,
+        "video": 5.0,
+        "checked_at": "2027-01-02T17:57:45.507835+05:30"
+      },
+      "publish": null,
+      "timeline": [
+        {
+          "stage": "concept",
+          "ok": true,
+          "ts": "2027-01-02T17:57:32.464764+05:30",
+          "msg": "selected D-06 (cat D / formula 2: Hot take/opinion, rejections=20)"
+        },
+        {
+          "stage": "image",
+          "ok": true,
+          "ts": "2027-01-02T17:57:43.282701+05:30",
+          "msg": "image ready (retries=0, bg=247.0, ocr_words=0)"
+        },
+        {
+          "stage": "video",
+          "ok": true,
+          "ts": "2027-01-02T17:57:45.454062+05:30",
+          "msg": "video ready: 5.0s 1080x1920 0.15MB"
+        },
+        {
+          "stage": "caption",
+          "ok": true,
+          "ts": "2027-01-02T17:57:45.507854+05:30",
+          "msg": "caption ready (540 chars)"
+        },
+        {
+          "stage": "publish",
+          "ok": true,
+          "ts": "2027-01-02T17:57:45.588147+05:30",
+          "msg": "SAFE MODE: waiting for human review before publishing"
+        }
+      ],
+      "errors": [],
+      "retries_total": 0
     }
   ],
   "meta": {
